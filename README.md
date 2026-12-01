@@ -1,3 +1,6 @@
+> [!WARNING]
+> This (super simple and designed like this) app is considered as feature complete, not planning to do any changes on it.
+
 # Noise Timer
 
 A small, open-source Android app that plays white / pink / brown noise
