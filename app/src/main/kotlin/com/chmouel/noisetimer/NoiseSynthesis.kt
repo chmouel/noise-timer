@@ -59,3 +59,12 @@ fun fadeGainFor(remainingMillis: Long, fadeSeconds: Int, fadeEnabled: Boolean): 
     if (remainingMillis <= 0 || remainingMillis > fadeWindowMillis) return 1f
     return max(0f, remainingMillis / fadeWindowMillis)
 }
+
+/** One four-second rise and six-second fall, from -6.5 dB up to unity. */
+internal fun breathingGain(seconds: Double): Double {
+    if (seconds >= 300.0) return 1.0
+    val cycle = seconds % 10
+    val phase = if (cycle < 4) cycle / 4 else (10 - cycle) / 6
+    val depth = 0.527 * minOf(1.0, (300 - seconds) / 180)
+    return 1 - depth * (1 + kotlin.math.cos(Math.PI * phase)) / 2
+}

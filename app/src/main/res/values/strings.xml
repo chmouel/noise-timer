@@ -12,6 +12,12 @@
 
     <string name="media_controls">System media controls</string>
     <string name="volume">Volume</string>
+    <string name="sleep_guide">Sleep guide</string>
+    <string name="breathing">Breathing</string>
+    <string name="breathing_hint">Follow the rise and fall of the sound.</string>
+    <string name="word_shuffle">Word shuffle</string>
+    <string name="shuffle_hint">Picture each word you hear.</string>
+    <string name="done">Done</string>
     <string name="sleep_timer">Sleep timer</string>
     <string name="timer_off">Off</string>
     <string name="fade_out_label">Fade out over last 20s</string>

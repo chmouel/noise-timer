@@ -27,6 +27,7 @@ data class NoisePlayerState(
     val status: PlaybackStatus = PlaybackStatus.STOPPED,
     val noiseType: NoiseType = NoiseType.WHITE,
     val volume: Float = 0.6f,
+    val guide: SleepGuide = SleepGuide.OFF,
     val timerMinutes: Int = 0,
     val fadeOutEnabled: Boolean = true,
     val mediaControlsEnabled: Boolean = true,
@@ -56,6 +57,7 @@ object NoiseEngine {
 
     private const val PREFS_NAME = "noise_timer_prefs"
     private const val KEY_NOISE_TYPE = "noise_type"
+    private const val KEY_GUIDE = "sleep_guide"
     private const val KEY_VOLUME = "volume"
     private const val KEY_TIMER_MINUTES = "timer_minutes"
     private const val KEY_FADE_OUT = "fade_out"
@@ -72,6 +74,7 @@ object NoiseEngine {
     private val timerGenerations = GenerationCounter()
     private val lock = Any()
 
+    @Volatile private var guideSession = GuideSession(SleepGuide.OFF)
     @Volatile private var masterVolume = 0.6f
     @Volatile private var fadeGain = 1f
     @Volatile private var noiseType = NoiseType.WHITE
@@ -90,12 +93,15 @@ object NoiseEngine {
         val savedTimer = prefs.getInt(KEY_TIMER_MINUTES, 0)
         val savedFade = prefs.getBoolean(KEY_FADE_OUT, true)
         val savedControls = prefs.getBoolean(KEY_MEDIA_CONTROLS, true)
+        val mode = prefs.getString(KEY_GUIDE, null)
+        guideSession = GuideSession(SleepGuide.entries.find { it.name == mode } ?: SleepGuide.OFF)
         noiseType = savedType
         masterVolume = savedVolume
         _state.update {
             it.withTimer(savedTimer).copy(
                 noiseType = savedType,
                 volume = savedVolume,
+                guide = guideSession.mode,
                 mediaControlsEnabled = savedControls,
                 fadeOutEnabled = savedFade,
             )
@@ -108,6 +114,14 @@ object NoiseEngine {
         noiseType = type
         _state.update { it.copy(noiseType = type) }
         prefs().edit { putInt(KEY_NOISE_TYPE, type.ordinal) }
+    }
+
+    fun setGuide(mode: SleepGuide) {
+        synchronized(lock) {
+            if (mode != guideSession.mode) guideSession = GuideSession(mode)
+            _state.update { it.copy(guide = mode) }
+        }
+        prefs().edit { putString(KEY_GUIDE, mode.name) }
     }
 
     fun setVolume(volume: Float) {
@@ -239,6 +253,7 @@ object NoiseEngine {
         return synchronized(lock) {
             if (expectedGeneration != null && !playbackGenerations.isCurrent(expectedGeneration)) return null
             running = false
+            if (!paused) guideSession = GuideSession(guideSession.mode)
             playbackGenerations.advance()
             timerGenerations.advance()
             timerJob?.cancel()
@@ -262,10 +277,17 @@ object NoiseEngine {
             return
         }
 
+        val sampleRate = track.sampleRate
+        var modulation = guideSession.advance(0, sampleRate)
         track.play()
         try {
             while (running && playbackGenerations.isCurrent(generation)) {
                 val type = noiseType
+                // Interpolate between buffer endpoints. Switching modes also
+                // ramps from the current gain instead of stepping mid-stream.
+                val target = guideSession.advance(framesPerBuffer, sampleRate)
+                val step = ((target - modulation) / framesPerBuffer)
+                    .coerceIn(-1.0 / sampleRate, 1.0 / sampleRate)
                 for (i in 0 until framesPerBuffer) {
                     val white = Random.nextDouble(-1.0, 1.0)
                     val sample = when (type) {
@@ -276,7 +298,8 @@ object NoiseEngine {
                             brown * 3.5
                         }
                     }
-                    val gain = masterVolume * fadeGain
+                    modulation += step
+                    val gain = masterVolume * fadeGain * modulation
                     val clamped = (sample * gain).coerceIn(-1.0, 1.0)
                     shortBuffer[i] = (clamped * Short.MAX_VALUE).toInt().toShort()
                 }
