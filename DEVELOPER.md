@@ -67,10 +67,10 @@ job, so the script does not create duplicate update merge requests. Use
   `MODE_STREAM`. It owns all playback state (noise type, volume, timer,
   fade-out) as a `StateFlow`, persisted via `SharedPreferences`. It's
   independent of any Activity/Service lifecycle.
-- `NoiseService` — a foreground `Service` that exists only to keep the
-  process alive (with a notification) while audio is playing. It starts
-  when playback starts and stops itself once `NoiseEngine` reports
-  playback has stopped (including when the sleep timer finishes).
+- `NoiseService` runs in the foreground during playback. With system media
+  controls enabled, it keeps the session available for ten minutes after
+  pausing. The app can still resume the countdown after the service exits.
+  Stop and timer expiry reset the countdown and end the session.
 - `MainActivity` — Jetpack Compose UI. It talks to `NoiseEngine` directly
   for settings changes (noise type, volume, timer, fade-out), and only
   goes through `NoiseService` for the actual play/pause action, since

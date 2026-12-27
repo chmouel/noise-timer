@@ -21,14 +21,27 @@ import kotlin.random.Random
 
 enum class NoiseType { WHITE, PINK, BROWN }
 
+enum class PlaybackStatus { STOPPED, PLAYING, PAUSED }
+
 data class NoisePlayerState(
-    val isPlaying: Boolean = false,
+    val status: PlaybackStatus = PlaybackStatus.STOPPED,
     val noiseType: NoiseType = NoiseType.WHITE,
     val volume: Float = 0.6f,
     val timerMinutes: Int = 0,
     val fadeOutEnabled: Boolean = true,
-    val remainingMillis: Long = 0L,
-)
+    val mediaControlsEnabled: Boolean = true,
+    val remainingMillis: Long = timerMinutes * 60_000L,
+) {
+    val isPlaying get() = status == PlaybackStatus.PLAYING
+
+    fun withTimer(minutes: Int) = copy(timerMinutes = minutes, remainingMillis = minutes * 60_000L)
+
+    fun withStatus(next: PlaybackStatus) = when (next) {
+        PlaybackStatus.STOPPED -> copy(status = next, remainingMillis = timerMinutes * 60_000L)
+        PlaybackStatus.PAUSED -> if (isPlaying) copy(status = next) else this
+        PlaybackStatus.PLAYING -> copy(status = next)
+    }
+}
 
 /**
  * Singleton real-time noise generator.
@@ -37,8 +50,7 @@ data class NoisePlayerState(
  * into an [AudioTrack] in [AudioTrack.MODE_STREAM] - there is no pre-baked
  * loop, so playback is endless and click-free by construction. The engine
  * is independent of any Activity/Service lifecycle: [MainActivity] observes
- * [state] directly, and [NoiseService] only exists to keep the process
- * alive (with a notification) while audio is playing.
+ * [state] directly, and [NoiseService] publishes the system playback controls.
  */
 object NoiseEngine {
 
@@ -47,6 +59,7 @@ object NoiseEngine {
     private const val KEY_VOLUME = "volume"
     private const val KEY_TIMER_MINUTES = "timer_minutes"
     private const val KEY_FADE_OUT = "fade_out"
+    private const val KEY_MEDIA_CONTROLS = "media_controls"
 
     private const val FADE_SECONDS = 20
 
@@ -76,13 +89,14 @@ object NoiseEngine {
         val savedVolume = prefs.getFloat(KEY_VOLUME, 0.6f)
         val savedTimer = prefs.getInt(KEY_TIMER_MINUTES, 0)
         val savedFade = prefs.getBoolean(KEY_FADE_OUT, true)
+        val savedControls = prefs.getBoolean(KEY_MEDIA_CONTROLS, true)
         noiseType = savedType
         masterVolume = savedVolume
         _state.update {
-            it.copy(
+            it.withTimer(savedTimer).copy(
                 noiseType = savedType,
                 volume = savedVolume,
-                timerMinutes = savedTimer,
+                mediaControlsEnabled = savedControls,
                 fadeOutEnabled = savedFade,
             )
         }
@@ -108,57 +122,57 @@ object NoiseEngine {
         prefs().edit { putBoolean(KEY_FADE_OUT, enabled) }
     }
 
+    fun setMediaControlsEnabled(enabled: Boolean) {
+        _state.update { it.copy(mediaControlsEnabled = enabled) }
+        prefs().edit { putBoolean(KEY_MEDIA_CONTROLS, enabled) }
+    }
+
     fun setTimerMinutes(minutes: Int) {
-        _state.update { it.copy(timerMinutes = minutes) }
-        prefs().edit { putInt(KEY_TIMER_MINUTES, minutes) }
-        if (_state.value.isPlaying) {
-            restartTimer(minutes)
+        synchronized(lock) {
+            _state.update { it.withTimer(minutes) }
+            if (_state.value.isPlaying) restartTimer()
         }
+        prefs().edit { putInt(KEY_TIMER_MINUTES, minutes) }
     }
 
     fun play() {
-        val generation = synchronized(lock) {
+        synchronized(lock) {
             if (running) return
             running = true
-            fadeGain = 1f
-            playbackGenerations.advance()
+            _state.update { it.withStatus(PlaybackStatus.PLAYING) }
+            restartTimer()
+            startAudioThread(playbackGenerations.advance())
         }
-        startAudioThread(generation)
-        _state.update { it.copy(isPlaying = true) }
-        restartTimer(_state.value.timerMinutes)
     }
 
     fun pause() {
-        val threadToJoin = stopPlayback()
-        if (threadToJoin != null && threadToJoin !== Thread.currentThread()) {
-            threadToJoin.join(500)
-        }
+        stopPlayback(paused = true)?.join(500)
     }
 
-    fun stop() = pause()
+    fun stop() {
+        stopPlayback()?.join(500)
+    }
 
-    private fun restartTimer(minutes: Int) {
-        val generation = synchronized(lock) {
-            timerJob?.cancel()
-            fadeGain = 1f
-            timerGenerations.advance()
-        }
-        if (minutes <= 0) {
-            _state.update { it.copy(remainingMillis = 0L) }
-            return
-        }
-        val endAt = SystemClock.elapsedRealtime() + minutes * 60_000L
+    private fun restartTimer() {
+        timerJob?.cancel()
+        val generation = timerGenerations.advance()
+        val duration = _state.value.remainingMillis
+        fadeGain = fadeGainFor(duration, FADE_SECONDS, _state.value.fadeOutEnabled)
+        if (duration <= 0) return
+
+        val endAt = SystemClock.elapsedRealtime() + duration
         timerJob = engineScope.launch {
-            while (isActive && timerGenerations.isCurrent(generation)) {
-                val remaining = endAt - SystemClock.elapsedRealtime()
-                if (remaining <= 0) {
-                    if (stopPlayback(expectedTimerGeneration = generation) == null) {
-                        break
+            while (isActive) {
+                synchronized(lock) {
+                    if (!timerGenerations.isCurrent(generation)) return@launch
+                    val remaining = endAt - SystemClock.elapsedRealtime()
+                    if (remaining <= 0) {
+                        stopPlayback()
+                        return@launch
                     }
-                    break
+                    _state.update { it.copy(remainingMillis = remaining) }
+                    fadeGain = fadeGainFor(remaining, FADE_SECONDS, _state.value.fadeOutEnabled)
                 }
-                _state.update { it.copy(remainingMillis = remaining) }
-                fadeGain = fadeGainFor(remaining, FADE_SECONDS, _state.value.fadeOutEnabled)
                 delay(200)
             }
         }
@@ -208,9 +222,7 @@ object NoiseEngine {
 
             if (track.state != AudioTrack.STATE_INITIALIZED) {
                 track.release()
-                if (playbackGenerations.isCurrent(generation)) {
-                    stopPlayback()
-                }
+                stopPlayback(expectedGeneration = generation)
                 return@Thread
             }
 
@@ -223,11 +235,9 @@ object NoiseEngine {
         }.apply { start() }
     }
 
-    private fun stopPlayback(expectedTimerGeneration: Int? = null): Thread? {
-        val threadToJoin = synchronized(lock) {
-            if (expectedTimerGeneration != null && !timerGenerations.isCurrent(expectedTimerGeneration)) {
-                return null
-            }
+    private fun stopPlayback(paused: Boolean = false, expectedGeneration: Int? = null): Thread? {
+        return synchronized(lock) {
+            if (expectedGeneration != null && !playbackGenerations.isCurrent(expectedGeneration)) return null
             running = false
             playbackGenerations.advance()
             timerGenerations.advance()
@@ -235,10 +245,9 @@ object NoiseEngine {
             timerJob = null
             val thread = audioThread
             audioThread = null
+            _state.update { it.withStatus(if (paused) PlaybackStatus.PAUSED else PlaybackStatus.STOPPED) }
             thread
         }
-        _state.update { it.copy(isPlaying = false, remainingMillis = 0L) }
-        return threadToJoin
     }
 
     private fun runGeneratorLoop(track: AudioTrack, bufferSize: Int, generation: Int) {
@@ -272,10 +281,8 @@ object NoiseEngine {
                     shortBuffer[i] = (clamped * Short.MAX_VALUE).toInt().toShort()
                 }
                 val written = track.write(shortBuffer, 0, framesPerBuffer)
-                if (written <= 0 || !playbackGenerations.isCurrent(generation) || !running) {
-                    if (playbackGenerations.isCurrent(generation) && running) {
-                        stopPlayback()
-                    }
+                if (written <= 0) {
+                    stopPlayback(expectedGeneration = generation)
                     break
                 }
             }

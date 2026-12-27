@@ -155,12 +155,12 @@ fun NoiseTimerScreen(onOpenAbout: () -> Unit) {
     val volumeLabel = stringResource(R.string.volume)
     val volumePercent = NumberFormat.getPercentInstance().format(state.volume)
     val editTimerLabel = stringResource(R.string.edit_timer)
-    val timerMillis = if (state.isPlaying) state.remainingMillis else state.timerMinutes * 60_000L
+    val timerMillis = state.remainingMillis
     val timerDescription = if (state.timerMinutes == 0) {
         stringResource(R.string.timer_status_off)
     } else {
         stringResource(
-            if (state.isPlaying) R.string.timer_remaining else R.string.timer_duration,
+            if (state.status == PlaybackStatus.STOPPED) R.string.timer_duration else R.string.timer_remaining,
             spokenDuration(timerMillis),
         )
     }
@@ -343,6 +343,22 @@ fun NoiseTimerScreen(onOpenAbout: () -> Unit) {
                         stateDescription = volumePercent
                     },
                 )
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(16.dp),
+                    modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).toggleable(
+                        value = state.mediaControlsEnabled,
+                        role = Role.Switch,
+                        onValueChange = NoiseEngine::setMediaControlsEnabled,
+                    ),
+                ) {
+                    Text(
+                        stringResource(R.string.media_controls),
+                        style = MaterialTheme.typography.bodyMedium,
+                        modifier = Modifier.weight(1f),
+                    )
+                    Switch(checked = state.mediaControlsEnabled, onCheckedChange = null)
+                }
             }
         }
     }
@@ -500,7 +516,7 @@ private fun TimerSheet(
                 )
                 Switch(checked = fadeOutEnabled, onCheckedChange = null, enabled = selectedMinutes != 0)
             }
-            if (state.isPlaying && state.timerMinutes > 0 && minutes != null && minutes > 0 && minutes != state.timerMinutes) {
+            if (state.status != PlaybackStatus.STOPPED && state.timerMinutes > 0 && minutes != null && minutes > 0 && minutes != state.timerMinutes) {
                 Spacer(Modifier.height(12.dp))
                 Text(stringResource(R.string.timer_restart_notice), color = MaterialTheme.colorScheme.onSurfaceVariant)
             }

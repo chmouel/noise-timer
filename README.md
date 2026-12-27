@@ -22,10 +22,10 @@ super simple and will be kept it that way.
 - Adjustable volume.
 - Sleep timer with presets (5/15/30/45/60/90/120 minutes) or a custom
   duration, with an optional 20-second fade-out before it stops.
-- Playback continues in the background via a foreground service, with
-  play/pause/stop controls in the notification.
-- Settings (noise type, volume, timer, fade-out) are remembered between
-  launches.
+- Pause and resume the noise and sleep timer from your lock screen or
+  headphones. System media controls are on by default and can be turned off.
+- Playback continues in the background, and the app remembers your settings
+  between launches.
 
 ## Installation
 

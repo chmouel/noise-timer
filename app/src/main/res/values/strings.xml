@@ -10,6 +10,7 @@
     <string name="pause">Pause</string>
     <string name="stop">Stop</string>
 
+    <string name="media_controls">System media controls</string>
     <string name="volume">Volume</string>
     <string name="sleep_timer">Sleep timer</string>
     <string name="timer_off">Off</string>
@@ -40,6 +41,7 @@
     </plurals>
 
     <string name="notification_channel_name">Noise playback</string>
+    <string name="noise_title">%1$s noise</string>
     <string name="notification_playing">Playing %1$s noise</string>
 
     <string name="about_title">About</string>
