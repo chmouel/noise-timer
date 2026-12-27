@@ -1,0 +1,501 @@
+id	en	fr
+object_001	A wooden chair	Une chaise en bois
+object_002	A blue umbrella	Un parapluie bleu
+object_003	A bicycle	Un vélo
+object_004	A paper envelope	Une enveloppe en papier
+object_005	A ceramic bowl	Un bol en céramique
+object_006	A garden gate	Un portail de jardin
+object_007	A small wooden boat	Une petite barque
+object_008	A cotton blanket	Une couverture en coton
+object_009	A wicker basket	Un panier en osier
+object_010	A round mirror	Un miroir rond
+object_011	A striped sock	Une chaussette rayée
+object_012	A teapot	Une théière
+object_013	A brass bell	Une clochette en laiton
+object_014	A straw hat	Un chapeau de paille
+object_015	An open book	Un livre ouvert
+object_016	A rocking chair	Un fauteuil à bascule
+object_017	A glass vase	Un vase en verre
+object_018	A red kite	Un cerf-volant rouge
+object_019	A cushion	Un coussin
+object_020	A postcard	Une carte postale
+object_021	A yellow pencil	Un crayon jaune
+object_022	A watering can	Un arrosoir
+object_023	A silver spoon	Une cuillère en argent
+object_024	A wooden spoon	Une cuillère en bois
+object_025	A tiny button	Un petit bouton
+object_026	A spool of thread	Une bobine de fil
+object_027	A woolly scarf	Une écharpe en laine
+object_028	A toy train	Un petit train en bois
+object_029	A blue mug	Une tasse bleue
+object_030	A picture frame	Un cadre photo
+object_031	A pair of slippers	Une paire de chaussons
+object_032	A white curtain	Un rideau blanc
+object_033	A lantern	Une lanterne
+object_034	A rolling pin	Un rouleau à pâtisserie
+object_035	A picnic rug	Une nappe de pique-nique
+object_036	A sketchbook	Un carnet de croquis
+object_037	A paintbrush	Un pinceau
+object_038	A guitar	Une guitare
+object_039	A little drum	Un petit tambour
+object_040	A piano	Un piano
+object_041	A linen napkin	Une serviette en lin
+object_042	A soap bubble	Une bulle de savon
+object_043	A comb	Un peigne
+object_044	A wooden stool	Un tabouret en bois
+object_045	A garden bench	Un banc de jardin
+object_046	A red balloon	Un ballon rouge
+object_047	A paper fan	Un éventail en papier
+object_048	A canvas bag	Un sac en toile
+object_049	A chessboard	Un échiquier
+object_050	A sandcastle	Un château de sable
+object_051	A bucket	Un seau
+object_052	A sun hat	Un chapeau de soleil
+object_053	A deckchair	Un transat
+object_054	A hammock	Un hamac
+object_055	A wooden oar	Une rame en bois
+object_056	A pair of mittens	Des moufles
+object_057	A postcard album	Un album de cartes postales
+object_058	A fountain pen	Un stylo plume
+object_059	A lampshade	Un abat-jour
+object_060	A patchwork quilt	Un édredon en patchwork
+object_061	A saucer	Une soucoupe
+object_062	A sugar bowl	Un sucrier
+object_063	A milk jug	Un pot à lait
+object_064	A fruit bowl	Une coupe à fruits
+object_065	A green bottle	Une bouteille verte
+object_066	A jam jar	Un pot de confiture
+object_067	A cork	Un bouchon de liège
+object_068	A copper pan	Une casserole en cuivre
+object_069	A striped apron	Un tablier rayé
+object_070	A mixing bowl	Un saladier
+object_071	A cake tin	Un moule à gâteau
+object_072	An egg cup	Un coquetier
+object_073	A glass marble	Une bille en verre
+object_074	A spinning top	Une toupie
+object_075	A teddy bear	Un ours en peluche
+object_076	A rocking horse	Un cheval à bascule
+object_077	A jigsaw piece	Une pièce de puzzle
+object_078	A beach ball	Un ballon de plage
+object_079	A paper aeroplane	Un avion en papier
+object_080	A model ship	Une maquette de bateau
+object_081	A kite string	Une ficelle de cerf-volant
+object_082	A tennis racket	Une raquette de tennis
+object_083	A paddle	Une pagaie
+object_084	A canoe	Un canoë
+object_085	A sailboat	Un voilier
+object_086	A blue sail	Une voile bleue
+object_087	A hot air balloon	Une montgolfière
+object_088	A telescope	Un télescope
+object_089	A pair of binoculars	Des jumelles
+object_090	A magnifying glass	Une loupe
+object_091	A compass	Une boussole
+object_092	A globe	Un globe terrestre
+object_093	A folded map	Une carte pliée
+object_094	A camera	Un appareil photo
+object_095	A bookmark	Un marque-page
+object_096	A paper lantern	Un lampion
+object_097	A music box	Une boîte à musique
+object_098	A tambourine	Un tambourin
+object_099	A violin	Un violon
+object_100	A silver flute	Une flûte argentée
+object_101	A harp	Une harpe
+object_102	A hair ribbon	Un ruban pour les cheveux
+object_103	A straw basket	Une corbeille de paille
+object_104	A coat hanger	Un cintre
+object_105	A pair of sandals	Des sandales
+object_106	A knitted jumper	Un pull en tricot
+object_107	A sun umbrella	Un parasol
+object_108	A rocking cradle	Un berceau à bascule
+object_109	A floor lamp	Un lampadaire
+object_110	A round table	Une table ronde
+object_111	A bookshelf	Une étagère de livres
+object_112	An armchair	Un fauteuil
+object_113	A striped rug	Un tapis rayé
+object_114	A flowerpot	Un pot de fleurs
+object_115	A bird bath	Un abreuvoir à oiseaux
+object_116	A birdhouse	Un nichoir
+object_117	A wind chime	Un carillon à vent
+object_118	A weather vane	Une girouette
+object_119	A window box	Une jardinière
+object_120	A garden swing	Une balançoire
+object_121	A wooden wheel	Une roue en bois
+object_122	A clay pot	Un pot en terre cuite
+object_123	A sundial	Un cadran solaire
+object_124	A porcelain plate	Une assiette en porcelaine
+object_125	A yellow towel	Une serviette jaune
+nature_001	A sunflower	Un tournesol
+nature_002	A feather	Une plume
+nature_003	A cloud	Un nuage
+nature_004	A smooth pebble	Un galet lisse
+nature_005	A maple leaf	Une feuille d'érable
+nature_006	A pine cone	Une pomme de pin
+nature_007	A fern	Une fougère
+nature_008	A daisy	Une marguerite
+nature_009	A tall oak	Un grand chêne
+nature_010	A weeping willow	Un saule pleureur
+nature_011	A birch tree	Un bouleau
+nature_012	A cedar	Un cèdre
+nature_013	A chestnut tree	Un châtaignier
+nature_014	An olive tree	Un olivier
+nature_015	A palm tree	Un palmier
+nature_016	An apple tree	Un pommier
+nature_017	Cherry blossom	Des fleurs de cerisier
+nature_018	An orange tree	Un oranger
+nature_019	A magnolia	Un magnolia
+nature_020	A fig tree	Un figuier
+nature_021	A pine tree	Un pin
+nature_022	A silver fir	Un sapin blanc
+nature_023	A redwood	Un séquoia
+nature_024	A beech tree	Un hêtre
+nature_025	A cypress	Un cyprès
+nature_026	A poplar	Un peuplier
+nature_027	A lemon tree	Un citronnier
+nature_028	A lilac bush	Un lilas
+nature_029	A climbing rose	Un rosier grimpant
+nature_030	White jasmine	Du jasmin blanc
+nature_031	A purple iris	Un iris violet
+nature_032	A dandelion	Un pissenlit
+nature_033	A yellow tulip	Une tulipe jaune
+nature_034	A poppy	Un coquelicot
+nature_035	A daffodil	Une jonquille
+nature_036	A bluebell	Une jacinthe des bois
+nature_037	A violet	Une violette
+nature_038	A pink peony	Une pivoine rose
+nature_039	A water lily	Un nénuphar
+nature_040	A lotus flower	Une fleur de lotus
+nature_041	A buttercup	Un bouton d'or
+nature_042	A snowdrop	Un perce-neige
+nature_043	A primrose	Une primevère
+nature_044	A hydrangea	Un hortensia
+nature_045	A sprig of lavender	Un brin de lavande
+nature_046	A cornflower	Un bleuet
+nature_047	A white orchid	Une orchidée blanche
+nature_048	A geranium	Un géranium
+nature_049	A pansy	Une pensée violette
+nature_050	A pink camellia	Un camélia rose
+nature_051	A marigold	Un œillet d'Inde
+nature_052	A hibiscus flower	Une fleur d'hibiscus
+nature_053	A crocus	Un crocus
+nature_054	A blue forget-me-not	Un myosotis bleu
+nature_055	A sprig of mint	Un brin de menthe
+nature_056	A basil leaf	Une feuille de basilic
+nature_057	A sprig of thyme	Une branche de thym
+nature_058	Rosemary	Du romarin
+nature_059	A clover leaf	Une feuille de trèfle
+nature_060	A blade of grass	Un brin d'herbe
+nature_061	An ear of wheat	Un épi de blé
+nature_062	A bamboo stem	Une tige de bambou
+nature_063	A reed	Un roseau
+nature_064	Green moss	De la mousse verte
+nature_065	A trail of ivy	Une branche de lierre
+nature_066	A vine leaf	Une feuille de vigne
+nature_067	A seedling	Une jeune pousse
+nature_068	A flower bud	Un bouton de fleur
+nature_069	A pink petal	Un pétale rose
+nature_070	A little acorn	Un petit gland
+nature_071	A sycamore seed	Une graine d'érable
+nature_072	A handful of seeds	Une poignée de graines
+nature_073	A piece of bark	Un morceau d'écorce
+nature_074	A curved branch	Une branche courbée
+nature_075	A hollow tree	Un arbre creux
+nature_076	An autumn leaf	Une feuille d'automne
+nature_077	A seashell	Un coquillage
+nature_078	A spiral shell	Une coquille en spirale
+nature_079	A piece of driftwood	Un morceau de bois flotté
+nature_080	Green seaweed	Des algues vertes
+nature_081	A drop of dew	Une goutte de rosée
+nature_082	A snowflake	Un flocon de neige
+nature_083	A raindrop	Une goutte de pluie
+nature_084	A rainbow	Un arc-en-ciel
+nature_085	A crescent moon	Un croissant de lune
+nature_086	A bright star	Une étoile brillante
+nature_087	A ray of sunlight	Un rayon de soleil
+nature_088	Soft morning mist	Une légère brume matinale
+nature_089	A ripple on the water	Une ride à la surface de l'eau
+nature_090	Sea foam	De l'écume
+nature_091	A small wave	Une petite vague
+nature_092	A shallow pool	Une flaque d'eau
+nature_093	A sunbeam on a leaf	Un rayon de soleil sur une feuille
+nature_094	A ring of mushrooms	Un cercle de champignons
+nature_095	A tree stump	Une souche d'arbre
+nature_096	A cluster of berries	Une grappe de baies
+nature_097	A tuft of heather	Une touffe de bruyère
+nature_098	A mossy stone	Une pierre couverte de mousse
+nature_099	A sprig of holly	Une branche de houx
+nature_100	A bunch of wildflowers	Un bouquet de fleurs sauvages
+landscape_001	A sandy beach	Une plage de sable
+landscape_002	A mountain	Une montagne
+landscape_003	A green meadow	Une prairie verdoyante
+landscape_004	A stone bridge	Un pont en pierre
+landscape_005	A lighthouse	Un phare
+landscape_006	A quiet bay	Une baie tranquille
+landscape_007	A winding river	Une rivière sinueuse
+landscape_008	A still lake	Un lac paisible
+landscape_009	A forest path	Un sentier en forêt
+landscape_010	A hillside	Une colline
+landscape_011	A valley in the mist	Une vallée dans la brume
+landscape_012	A field of flowers	Un champ de fleurs
+landscape_013	A lavender field	Un champ de lavande
+landscape_014	Rolling hills	Des collines ondulantes
+landscape_015	A woodland clearing	Une clairière
+landscape_016	A grove of trees	Un bosquet
+landscape_017	A pine forest	Une forêt de pins
+landscape_018	A row of poplars	Une rangée de peupliers
+landscape_019	A woodland pond	Un étang en forêt
+landscape_020	A mountain stream	Un ruisseau de montagne
+landscape_021	A little waterfall	Une petite cascade
+landscape_022	A spring in the woods	Une source dans les bois
+landscape_023	A riverbank	Une berge
+landscape_024	A grassy slope	Une pente herbeuse
+landscape_025	A shaded lane	Un chemin ombragé
+landscape_026	A country road	Une route de campagne
+landscape_027	A stone wall	Un muret en pierre
+landscape_028	A vineyard	Un vignoble
+landscape_029	An orchard	Un verger
+landscape_030	A wheat field	Un champ de blé
+landscape_031	A haystack	Une meule de foin
+landscape_032	An open pasture	Un grand pâturage
+landscape_033	A windmill	Un moulin à vent
+landscape_034	A watermill	Un moulin à eau
+landscape_035	A wooden footbridge	Une passerelle en bois
+landscape_036	A towpath	Un chemin de halage
+landscape_037	A canal	Un canal
+landscape_038	A sheltered harbour	Un port abrité
+landscape_039	A wooden jetty	Un ponton en bois
+landscape_040	A pebbly shore	Une plage de galets
+landscape_041	A sand dune	Une dune de sable
+landscape_042	An island	Une île
+landscape_043	A coral reef	Un récif de corail
+landscape_044	A turquoise lagoon	Un lagon turquoise
+landscape_045	A palm grove	Une palmeraie
+landscape_046	A rocky cove	Une crique rocheuse
+landscape_047	A line of fishing boats	Une rangée de bateaux de pêche
+landscape_048	The sea at sunset	La mer au coucher du soleil
+landscape_049	A distant headland	Un cap au loin
+landscape_050	A stretch of golden sand	Une étendue de sable doré
+landscape_051	A rock pool	Une petite mare entre les rochers
+landscape_052	A blue horizon	Un horizon bleu
+landscape_053	A snowy peak	Un sommet enneigé
+landscape_054	A mountain pass	Un col de montagne
+landscape_055	A mountain lake	Un lac de montagne
+landscape_056	A high plateau	Un haut plateau
+landscape_057	A snowy forest	Une forêt enneigée
+landscape_058	A hillside village	Un village à flanc de colline
+landscape_059	A field at dawn	Un champ à l'aube
+landscape_060	A path through the ferns	Un sentier parmi les fougères
+landscape_061	A valley of wildflowers	Une vallée de fleurs sauvages
+landscape_062	A bamboo forest	Une forêt de bambous
+landscape_063	A sandy trail	Un chemin de sable
+landscape_064	A patch of reeds	Une roselière
+landscape_065	A bend in the river	Un méandre
+landscape_066	A small sandbank	Un petit banc de sable
+landscape_067	A field of sunflowers	Un champ de tournesols
+landscape_068	An olive grove	Une oliveraie
+landscape_069	A desert oasis	Une oasis dans le désert
+landscape_070	A long hedgerow	Une longue haie
+landscape_071	A meadow in bloom	Une prairie fleurie
+landscape_072	A lake in moonlight	Un lac au clair de lune
+landscape_073	A starry sky	Un ciel étoilé
+landscape_074	A line of clouds	Une rangée de nuages
+landscape_075	A garden in the snow	Un jardin sous la neige
+animal_001	A rabbit	Un lapin
+animal_002	A kitten	Un chaton
+animal_003	A little dog	Un petit chien
+animal_004	A pony	Un poney
+animal_005	A donkey	Un âne
+animal_006	A lamb	Un agneau
+animal_007	A calf	Un veau
+animal_008	A goat	Une chèvre
+animal_009	A brown cow	Une vache brune
+animal_010	A woolly sheep	Un mouton laineux
+animal_011	A duckling	Un caneton
+animal_012	A white swan	Un cygne blanc
+animal_013	A yellow chick	Un poussin jaune
+animal_014	A robin	Un rouge-gorge
+animal_015	A sparrow	Un moineau
+animal_016	A blue tit	Une mésange bleue
+animal_017	A blackbird	Un merle
+animal_018	A dove	Une colombe
+animal_019	A swallow	Une hirondelle
+animal_020	A little owl	Une petite chouette
+animal_021	A hummingbird	Un colibri
+animal_022	A puffin	Un macareux
+animal_023	A penguin	Un manchot
+animal_024	A pink flamingo	Un flamant rose
+animal_025	A heron	Un héron
+animal_026	A peacock	Un paon
+animal_027	A parrot	Un perroquet
+animal_028	A squirrel	Un écureuil
+animal_029	A field mouse	Un mulot
+animal_030	A hamster	Un hamster
+animal_031	A guinea pig	Un cochon d'Inde
+animal_032	A hedgehog	Un hérisson
+animal_033	A fawn	Un faon
+animal_034	A red panda	Un panda roux
+animal_035	A koala	Un koala
+animal_036	An alpaca	Un alpaga
+animal_037	A giraffe	Une girafe
+animal_038	A zebra	Un zèbre
+animal_039	An otter	Une loutre
+animal_040	A seal	Un phoque
+animal_041	A dolphin	Un dauphin
+animal_042	A seahorse	Un hippocampe
+animal_043	A goldfish	Un poisson rouge
+animal_044	A sea turtle	Une tortue de mer
+animal_045	A starfish	Une étoile de mer
+animal_046	A green frog	Une grenouille verte
+animal_047	A snail	Un escargot
+animal_048	A ladybird	Une coccinelle
+animal_049	A butterfly	Un papillon
+animal_050	A dragonfly	Une libellule
+food_001	A lemon	Un citron
+food_002	A red apple	Une pomme rouge
+food_003	A glass of water	Un verre d'eau
+food_004	A ripe pear	Une poire mûre
+food_005	A peach	Une pêche
+food_006	An apricot	Un abricot
+food_007	A purple plum	Une prune violette
+food_008	A bowl of cherries	Un bol de cerises
+food_009	A strawberry	Une fraise
+food_010	A raspberry	Une framboise
+food_011	A handful of blueberries	Une poignée de myrtilles
+food_012	A bunch of grapes	Une grappe de raisin
+food_013	An orange	Une orange
+food_014	A clementine	Une clémentine
+food_015	A grapefruit	Un pamplemousse
+food_016	A slice of melon	Une tranche de melon
+food_017	A watermelon	Une pastèque
+food_018	A pineapple	Un ananas
+food_019	A mango	Une mangue
+food_020	A banana	Une banane
+food_021	A kiwi fruit	Un kiwi
+food_022	A coconut	Une noix de coco
+food_023	A fresh fig	Une figue fraîche
+food_024	A walnut	Une noix
+food_025	A hazelnut	Une noisette
+food_026	An almond	Une amande
+food_027	A carrot	Une carotte
+food_028	A tomato	Une tomate
+food_029	A cucumber	Un concombre
+food_030	A pumpkin	Une citrouille
+food_031	A green pepper	Un poivron vert
+food_032	A radish	Un radis
+food_033	A pea pod	Une cosse de petits pois
+food_034	An ear of sweetcorn	Un épi de maïs
+food_035	A loaf of bread	Une miche de pain
+food_036	A croissant	Un croissant
+food_037	A bread roll	Un petit pain
+food_038	A slice of toast	Une tartine grillée
+food_039	A pot of honey	Un pot de miel
+food_040	A bowl of rice	Un bol de riz
+food_041	A slice of cheese	Une tranche de fromage
+food_042	A bowl of soup	Un bol de soupe
+food_043	A pancake	Une crêpe
+food_044	A waffle	Une gaufre
+food_045	A vanilla pod	Une gousse de vanille
+food_046	A cinnamon stick	Un bâton de cannelle
+food_047	A square of chocolate	Un carré de chocolat
+food_048	An apple tart	Une tarte aux pommes
+food_049	A cup of tea	Une tasse de thé
+food_050	A glass of milk	Un verre de lait
+place_001	A cottage	Une chaumière
+place_002	A garden shed	Un cabanon de jardin
+place_003	A greenhouse	Une serre
+place_004	A village square	Une place de village
+place_005	A bakery	Une boulangerie
+place_006	A bookshop	Une librairie
+place_007	A library	Une bibliothèque
+place_008	A small café	Un petit café
+place_009	A flower shop	Une boutique de fleurs
+place_010	A fruit stall	Un étal de fruits
+place_011	A covered market	Un marché couvert
+place_012	A fountain	Une fontaine
+place_013	A cobbled street	Une rue pavée
+place_014	A courtyard	Une cour intérieure
+place_015	A balcony	Un balcon
+place_016	A sunny terrace	Une terrasse ensoleillée
+place_017	A veranda	Une véranda
+place_018	A kitchen	Une cuisine
+place_019	A sitting room	Un salon
+place_020	A reading nook	Un coin lecture
+place_021	A window seat	Une banquette près de la fenêtre
+place_022	An attic	Un grenier
+place_023	A spiral staircase	Un escalier en colimaçon
+place_024	A blue doorway	Une porte bleue
+place_025	A garden arch	Une arche de jardin
+place_026	A rose garden	Une roseraie
+place_027	A vegetable patch	Un potager
+place_028	A botanical garden	Un jardin botanique
+place_029	A city park	Un parc en ville
+place_030	A bandstand	Un kiosque à musique
+place_031	A gazebo	Une gloriette
+place_032	A picnic spot	Un coin de pique-nique
+place_033	A playground	Une aire de jeux
+place_034	A carousel	Un manège
+place_035	A puppet theatre	Un théâtre de marionnettes
+place_036	A cinema	Un cinéma
+place_037	A museum	Un musée
+place_038	An art gallery	Une galerie d'art
+place_039	An aquarium	Un aquarium
+place_040	A swimming pool	Une piscine
+place_041	A tennis court	Un court de tennis
+place_042	A seaside promenade	Une promenade en bord de mer
+place_043	A beach hut	Une cabine de plage
+place_044	A boathouse	Un hangar à bateaux
+place_045	A campsite	Un camping
+place_046	A wooden chalet	Un chalet en bois
+place_047	A tree house	Une cabane dans un arbre
+place_048	A red barn	Une grange rouge
+place_049	A farmhouse	Une ferme
+place_050	A little village station	Une petite gare de village
+texture_001	Soft velvet	Du velours doux
+texture_002	White cotton	Du coton blanc
+texture_003	Blue linen	Du lin bleu
+texture_004	A silk ribbon	Un ruban de soie
+texture_005	A ball of wool	Une pelote de laine
+texture_006	A piece of felt	Un morceau de feutre
+texture_007	Fine lace	De la dentelle fine
+texture_008	Cream satin	Du satin couleur crème
+texture_009	A square of denim	Un carré de jean
+texture_010	Striped fabric	Du tissu rayé
+texture_011	Red gingham	Du vichy rouge
+texture_012	A floral pattern	Un motif fleuri
+texture_013	Blue polka dots	Des pois bleus
+texture_014	Golden threads	Des fils dorés
+texture_015	A woven mat	Une natte tressée
+texture_016	Smooth wood	Du bois lisse
+texture_017	Pale oak	Du chêne clair
+texture_018	Polished bamboo	Du bambou poli
+texture_019	A slice of cork	Une rondelle de liège
+texture_020	A coil of rope	Une corde enroulée
+texture_021	A sheet of paper	Une feuille de papier
+texture_022	Folded cardboard	Du carton plié
+texture_023	A wax seal	Un cachet de cire
+texture_024	Soft clay	De l'argile souple
+texture_025	A glazed tile	Un carreau émaillé
+texture_026	A blue mosaic	Une mosaïque bleue
+texture_027	White marble	Du marbre blanc
+texture_028	A slab of slate	Une plaque d'ardoise
+texture_029	Speckled granite	Du granit moucheté
+texture_030	Pink sandstone	Du grès rose
+texture_031	A piece of chalk	Un morceau de craie
+texture_032	Fine sand	Du sable fin
+texture_033	A quartz crystal	Un cristal de quartz
+texture_034	A pearl	Une perle
+texture_035	Mother of pearl	De la nacre
+texture_036	A piece of amber	Un morceau d'ambre
+texture_037	Frosted glass	Du verre dépoli
+texture_038	Coloured glass	Du verre coloré
+texture_039	Polished copper	Du cuivre poli
+texture_040	A bronze disc	Un disque en bronze
+texture_041	A silver bead	Une perle argentée
+texture_042	A golden circle	Un cercle doré
+texture_043	A pale blue square	Un carré bleu pâle
+texture_044	A green stripe	Une bande verte
+texture_045	A lavender ribbon	Un ruban couleur lavande
+texture_046	A pink spiral	Une spirale rose
+texture_047	An orange triangle	Un triangle orange
+texture_048	A tiny red dot	Un petit point rouge
+texture_049	A turquoise oval	Un ovale turquoise
+texture_050	A yellow crescent	Un croissant jaune

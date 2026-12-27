@@ -1,7 +1,9 @@
 package com.chmouel.noisetimer
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
@@ -9,8 +11,18 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.VolumeUp
+import androidx.compose.material.icons.filled.ArrowDropDown
 import androidx.compose.material3.Button
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Slider
+import androidx.compose.material3.Switch
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
@@ -19,7 +31,9 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -28,7 +42,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import java.text.NumberFormat
 
 @Composable
 internal fun SleepGuide.label() = stringResource(
@@ -41,8 +58,15 @@ internal fun SleepGuide.label() = stringResource(
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-internal fun GuideSheet(guide: SleepGuide, accent: Color, onDismiss: () -> Unit) {
+internal fun GuideSheet(guide: SleepGuide, voice: VoiceSettings, accent: Color, onDismiss: () -> Unit) {
     var selected by rememberSaveable { mutableStateOf(guide) }
+    var cues by rememberSaveable { mutableStateOf(voice.cues) }
+    var language by rememberSaveable { mutableStateOf(voice.language) }
+    var volume by rememberSaveable { mutableFloatStateOf(voice.volume) }
+    val pending = VoiceSettings(cues, language, volume)
+    DisposableEffect(selected, cues, language) {
+        onDispose { NoiseEngine.stopPreview() }
+    }
     MaterialTheme(colorScheme = MaterialTheme.colorScheme.copy(primary = accent)) {
         ModalBottomSheet(
             onDismissRequest = onDismiss,
@@ -92,9 +116,32 @@ internal fun GuideSheet(guide: SleepGuide, accent: Color, onDismiss: () -> Unit)
                         }
                     }
                 }
+                if (selected != SleepGuide.OFF) {
+                    HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.4f))
+                }
+                if (selected == SleepGuide.BREATHING) {
+                    Row(
+                        Modifier.fillMaxWidth().toggleable(cues, role = Role.Switch) { cues = it }
+                            .heightIn(min = 48.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Column(Modifier.weight(1f)) {
+                            Text(stringResource(R.string.spoken_cues))
+                            Text(
+                                stringResource(R.string.cues_hint),
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
+                        Switch(checked = cues, onCheckedChange = null)
+                    }
+                }
+                if (selected == SleepGuide.WORD_SHUFFLE || pending.enabled(selected)) {
+                    VoiceControls(pending, onLanguage = { language = it }, onVolume = { volume = it })
+                }
                 Button(
                     onClick = {
-                        NoiseEngine.setGuide(selected)
+                        NoiseEngine.setGuide(selected, pending)
                         onDismiss()
                     },
                     modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
@@ -103,3 +150,64 @@ internal fun GuideSheet(guide: SleepGuide, accent: Color, onDismiss: () -> Unit)
         }
     }
 }
+
+@Composable
+private fun VoiceControls(
+    settings: VoiceSettings,
+    onLanguage: (VoiceLanguage) -> Unit,
+    onVolume: (Float) -> Unit,
+) {
+    var expanded by rememberSaveable { mutableStateOf(false) }
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Text(stringResource(R.string.voice_language), modifier = Modifier.weight(1f))
+        Box {
+            TextButton(onClick = { expanded = true }) {
+                Text(settings.language.label())
+                Icon(Icons.Filled.ArrowDropDown, contentDescription = null)
+            }
+            DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {
+                VoiceLanguage.entries.forEach { language ->
+                    DropdownMenuItem(
+                        text = { Text(language.label()) },
+                        onClick = {
+                            onLanguage(language)
+                            expanded = false
+                        },
+                    )
+                }
+            }
+        }
+    }
+    Column {
+        val label = stringResource(R.string.voice_volume)
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+            Text(label, modifier = Modifier.weight(1f))
+            Text(NumberFormat.getPercentInstance().format(settings.volume))
+        }
+        Slider(
+            value = settings.volume,
+            onValueChange = onVolume,
+            modifier = Modifier.fillMaxWidth().semantics { contentDescription = label },
+        )
+    }
+    FlowRow(
+        Modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.SpaceBetween,
+        itemVerticalAlignment = Alignment.CenterVertically,
+    ) {
+        TextButton(onClick = { NoiseEngine.previewVoice(settings) }) {
+            Icon(Icons.AutoMirrored.Filled.VolumeUp, contentDescription = null)
+            Text(stringResource(R.string.preview), modifier = Modifier.padding(start = 8.dp))
+        }
+        Text(
+            stringResource(R.string.ai_voice),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+}
+
+@Composable
+private fun VoiceLanguage.label() = stringResource(
+    if (this == VoiceLanguage.FRENCH) R.string.french else R.string.english,
+)

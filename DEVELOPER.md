@@ -75,3 +75,39 @@ job, so the script does not create duplicate update merge requests. Use
   for settings changes (noise type, volume, timer, fade-out), and only
   goes through `NoiseService` for the actual play/pause action, since
   starting/stopping the foreground service is the service's job.
+
+## Sleep guide audio
+
+The noise thread advances the guide clock in audio frames. It interpolates
+between breathing gains for each buffer. Pausing keeps the clock, while
+stopping or switching guides starts a new one. The sleep timer is separate.
+A native MediaPlayer prepares one bundled clip at a time on the main looper
+with prepareAsync. Both audio paths use the same master volume and timer fade.
+
+### Regenerating voices (optional)
+
+Gradle packages the checked-in Ogg Opus files as they are. Builds and
+playback need no API key or voice service.
+
+For new recordings, install FFmpeg with libopus and the Python package
+`websocket-client`. Export `OPENAI_API_KEY` in your shell. Edit the paired
+English and French texts in `hack/voices/*.tsv` and the voice direction in
+`hack/voices/{en,fr}.txt`. Keep IDs stable across languages.
+
+```sh
+hack/generate-voices --dry-run
+hack/generate-voices --audition --output /tmp/audition
+hack/generate-voices --language fr --recording breathing/in --regenerate
+hack/generate-voices --jobs 4
+```
+
+Listen to the audition before generating a batch. The script uses Marin
+with OpenAI Realtime by default. Override either with `--voice` or `--model`.
+The cost estimate uses typical clip length and Realtime 2.1 mini token
+prices. It excludes retries. Only the generation script sends text to OpenAI.
+
+The script rejects incomplete responses and compares the full output
+transcript with the requested words, ignoring case and punctuation. Review
+pronunciation by ear. FFmpeg trims silence, normalises loudness and encodes
+24 kHz mono source audio at 24 kbps. Rerun after interruption to fill missing
+files. Use `--regenerate` when changing text or delivery for an existing ID.

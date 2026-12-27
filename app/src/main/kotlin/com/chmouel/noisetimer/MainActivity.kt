@@ -382,7 +382,7 @@ fun NoiseTimerScreen(onOpenAbout: () -> Unit) {
     }
 
     if (showGuideSheet) {
-        GuideSheet(state.guide, accent, onDismiss = { showGuideSheet = false })
+        GuideSheet(state.guide, state.voice, accent, onDismiss = { showGuideSheet = false })
     }
 
     if (showTimerSheet) {

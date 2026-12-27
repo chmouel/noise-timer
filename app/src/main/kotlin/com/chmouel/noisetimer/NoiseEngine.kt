@@ -19,6 +19,8 @@ import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlin.random.Random
 
+internal const val FADE_SECONDS = 20
+
 enum class NoiseType { WHITE, PINK, BROWN }
 
 enum class PlaybackStatus { STOPPED, PLAYING, PAUSED }
@@ -28,6 +30,7 @@ data class NoisePlayerState(
     val noiseType: NoiseType = NoiseType.WHITE,
     val volume: Float = 0.6f,
     val guide: SleepGuide = SleepGuide.OFF,
+    val voice: VoiceSettings = VoiceSettings(),
     val timerMinutes: Int = 0,
     val fadeOutEnabled: Boolean = true,
     val mediaControlsEnabled: Boolean = true,
@@ -63,7 +66,11 @@ object NoiseEngine {
     private const val KEY_FADE_OUT = "fade_out"
     private const val KEY_MEDIA_CONTROLS = "media_controls"
 
-    private const val FADE_SECONDS = 20
+    private const val KEY_CUES = "spoken_cues"
+    private const val KEY_LANGUAGE = "voice_language"
+    private const val KEY_VOICE_VOLUME = "voice_volume"
+
+    private lateinit var voices: VoicePlayer
 
     private val _state = MutableStateFlow(NoisePlayerState())
     val state: StateFlow<NoisePlayerState> = _state
@@ -102,9 +109,20 @@ object NoiseEngine {
                 noiseType = savedType,
                 volume = savedVolume,
                 guide = guideSession.mode,
+                voice = VoiceSettings(
+                    cues = prefs.getBoolean(KEY_CUES, false),
+                    language = VoiceLanguage.entries.find { it.code == prefs.getString(KEY_LANGUAGE, null) }
+                        ?: VoiceLanguage.deviceDefault(),
+                    volume = prefs.getFloat(KEY_VOICE_VOLUME, 0.4f),
+                ),
                 mediaControlsEnabled = savedControls,
                 fadeOutEnabled = savedFade,
             )
+        }
+        val main = CoroutineScope(Dispatchers.Main.immediate)
+        voices = VoicePlayer(context.applicationContext.assets, main)
+        main.launch {
+            state.collect { voices.sync(it, guideSession) }
         }
     }
 
@@ -116,12 +134,21 @@ object NoiseEngine {
         prefs().edit { putInt(KEY_NOISE_TYPE, type.ordinal) }
     }
 
-    fun setGuide(mode: SleepGuide) {
+    fun previewVoice(settings: VoiceSettings) = voices.preview(settings)
+
+    fun stopPreview() = voices.stopPreview()
+
+    fun setGuide(mode: SleepGuide, voice: VoiceSettings) {
         synchronized(lock) {
             if (mode != guideSession.mode) guideSession = GuideSession(mode)
-            _state.update { it.copy(guide = mode) }
+            _state.update { it.copy(guide = mode, voice = voice) }
         }
-        prefs().edit { putString(KEY_GUIDE, mode.name) }
+        prefs().edit {
+            putString(KEY_GUIDE, mode.name)
+            putBoolean(KEY_CUES, voice.cues)
+            putString(KEY_LANGUAGE, voice.language.code)
+            putFloat(KEY_VOICE_VOLUME, voice.volume)
+        }
     }
 
     fun setVolume(volume: Float) {

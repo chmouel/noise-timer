@@ -18,6 +18,14 @@
     <string name="word_shuffle">Word shuffle</string>
     <string name="shuffle_hint">Picture each word you hear.</string>
     <string name="done">Done</string>
+    <string name="spoken_cues">Spoken cues</string>
+    <string name="cues_hint">Only for the first few breaths.</string>
+    <string name="voice_language">Voice language</string>
+    <string name="voice_volume">Voice volume</string>
+    <string name="english" translatable="false">English</string>
+    <string name="french" translatable="false">Français</string>
+    <string name="preview">Preview</string>
+    <string name="ai_voice">AI-generated voice</string>
     <string name="sleep_timer">Sleep timer</string>
     <string name="timer_off">Off</string>
     <string name="fade_out_label">Fade out over last 20s</string>

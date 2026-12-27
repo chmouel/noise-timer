@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Generate and validate the bundled speech with OpenAI Realtime and FFmpeg."""
+
+import argparse
+import base64
+import csv
+import json
+import os
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from contextlib import closing
+from pathlib import Path
+import re
+import subprocess
+import tempfile
+import time
+from urllib.parse import urlencode
+
+HERE = Path(__file__).resolve().parent
+DATA = HERE / "voices"
+ASSETS = HERE.parent / "app/src/main/assets/voices"
+AUDITION = {"breathing/slow_in", "breathing/shoulders", "introductions/picture",
+            "shuffle/object_001", "shuffle/food_001"}
+
+
+def words(text):
+    return re.findall(r"\w+", text.casefold())
+
+
+def speak(model, voice, direction, text):
+    import websocket
+
+    url = "wss://api.openai.com/v1/realtime?" + urlencode({"model": model})
+    headers = {"Authorization": "Bearer " + os.environ["OPENAI_API_KEY"]}
+    with closing(websocket.create_connection(url, header=headers, timeout=30)) as ws:
+        ws.send(json.dumps({"type": "response.create", "response": {
+            "instructions": direction, "output_modalities": ["audio"],
+            "audio": {"output": {"voice": voice, "format": {"type": "audio/pcm", "rate": 24000}}},
+            "input": [{"type": "message", "role": "user",
+                       "content": [{"type": "input_text", "text": text}]}],
+            "max_output_tokens": 512,
+        }}))
+        pcm = bytearray()
+        transcript = ""
+        while True:
+            event = json.loads(ws.recv())
+            kind = event["type"]
+            if kind == "error":
+                raise RuntimeError(event["error"]["code"])
+            if kind == "response.output_audio.delta":
+                pcm.extend(base64.b64decode(event["delta"]))
+            if kind == "response.output_audio_transcript.done":
+                transcript += event["transcript"]
+            if kind == "response.done":
+                if event["response"]["status"] != "completed" or not pcm:
+                    raise RuntimeError("incomplete response")
+                if words(transcript) != words(text):
+                    raise ValueError(f"expected {text!r}, heard {transcript!r}")
+                return pcm
+
+
+def encode(pcm, path):
+    trim = "silenceremove=start_periods=1:start_threshold=-48dB:start_silence=0.07"
+    filters = (f"{trim},areverse,{trim},areverse,loudnorm=I=-19:TP=-3:LRA=7,"
+               "aresample=24000,afade=t=in:d=0.012,areverse,afade=t=in:d=0.02,areverse")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=path.parent, prefix=".encode-") as directory:
+        tmp = Path(directory) / "clip.ogg"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", "24000",
+                        "-ac", "1", "-i", "-", "-af", filters, "-ar", "24000", "-ac", "1",
+                        "-c:a", "libopus", "-b:a", "24k", tmp], input=pcm, check=True)
+        # Short clips can hit the peak limit before reaching target loudness.
+        analysis = subprocess.run(
+            ["ffmpeg", "-hide_banner", "-xerror", "-i", tmp, "-af", "ebur128=peak=true",
+             "-f", "null", "-"], capture_output=True, text=True, check=True,
+        ).stderr.split("Summary:")[-1]
+        loudness = re.search(r"I:\s+([-0-9.]+) LUFS", analysis)
+        peak = re.search(r"Peak:\s+([-0-9.]+) dBFS", analysis)
+        if not loudness or not peak or not -21 <= float(loudness[1]) <= -17 or float(peak[1]) > -1:
+            raise ValueError("recording outside loudness or peak limits")
+        os.replace(tmp, path)
+        path.chmod(0o644)
+
+
+def generate(args, path, text, direction):
+    for attempt in range(args.retries + 1):
+        try:
+            encode(speak(args.model, args.voice, direction, text), path)
+            return
+        except Exception as exc:
+            if attempt == args.retries:
+                raise
+            print(f"Retrying {path.name}: {exc}", flush=True)
+            time.sleep(2 ** attempt)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--language", choices=["en", "fr"])
+    parser.add_argument("--model", default="gpt-realtime-2.1-mini")
+    parser.add_argument("--voice", default="marin")
+    parser.add_argument("--recording", action="append", help="e.g. breathing/in (repeatable)")
+    parser.add_argument("--audition", action="store_true")
+    parser.add_argument("--regenerate", action="store_true")
+    parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--jobs", type=int, default=4, choices=range(1, 13))
+    parser.add_argument("--retries", type=int, default=3, choices=range(6))
+    parser.add_argument("--output", type=Path, default=ASSETS)
+    args = parser.parse_args()
+    clips = {}
+    for name in ("clips", "shuffle"):
+        with (DATA / f"{name}.tsv").open() as source:
+            for row in csv.DictReader(source, delimiter="\t"):
+                key = ("shuffle/" if name == "shuffle" else "") + row["id"]
+                if key in clips:
+                    parser.error(f"duplicate recording: {key}")
+                clips[key] = row
+    if missing := set(args.recording or []) - clips.keys():
+        parser.error(f"unknown recording: {missing}")
+    tasks = {}
+    for language in ([args.language] if args.language else ["fr", "en"]):
+        direction = (DATA / f"{language}.txt").read_text().strip()
+        for key in args.recording or clips:
+            if args.audition and key not in AUDITION:
+                continue
+            path = args.output / language / f"{key}.ogg"
+            if args.regenerate or not path.exists():
+                tasks[path] = (clips[key][language], direction)
+    # Approximate 200 input tokens, 50 text output and 2 s (40 audio tokens).
+    cost = len(tasks) * (200 * .60 + 50 * 2.40 + 40 * 20) / 1e6
+    print(f"{len(tasks)} recordings, ~${cost:.3f} at Realtime 2.1 mini rates before retries")
+    if args.dry_run:
+        for path, (text, _) in tasks.items():
+            print(path.relative_to(args.output), text)
+        return
+    if tasks and not os.getenv("OPENAI_API_KEY"):
+        parser.error("set OPENAI_API_KEY")
+    failures = 0
+    with ThreadPoolExecutor(args.jobs) as pool:
+        pending = {pool.submit(generate, args, p, *params): p for p, params in tasks.items()}
+        for i, done in enumerate(as_completed(pending), 1):
+            error = done.exception()
+            failures += error is not None
+            print(f"[{i}/{len(tasks)}] {pending[done].relative_to(args.output)} {error or ''}", flush=True)
+    if failures:
+        raise SystemExit(f"{failures} failed. Rerun to resume.")
+
+
+if __name__ == "__main__":
+    main()
