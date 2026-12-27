@@ -1,14 +1,14 @@
-Noise Timer is a simple, private companion for sleep, focus, and quiet moments.
+Play white, pink or brown noise while you rest, read or fall asleep. Your phone generates the sound as it plays, so there’s no loop to hear repeating.
 
-Choose white, pink, or brown noise, adjust the volume, and let the sound play in the background. Set a sleep timer from a quick preset or choose your own duration. An optional fade-out gently lowers the volume during the final 20 seconds.
+Leave the sound running with the screen off or set a sleep timer. Choose a preset or enter your own duration. If you like, the sound can fade out over the last 20 seconds.
 
-Features:
+For the first few minutes, you can add a sleep guide. When the guide ends, the noise keeps playing until you stop it or the timer runs out.
 
-• White, pink, and brown noise generated in real time
-• Adjustable playback volume
-• Sleep timer with presets and custom durations
-• Optional fade-out before the timer ends
-• Background playback controls in the notification
-• Remembers your preferred settings
+• Breathing — Breathe in as the sound rises and out as it falls. Choose 1, 2 or 5 minutes, with optional spoken cues for the first few breaths.
+• Word shuffle — Picture a wooden chair, a lemon, a lighthouse. Listen for 5, 10 or 15 minutes as the words come farther apart and the voice fades away.
 
-Noise Timer has no ads, accounts, trackers, or network access.
+Choose a voice in English, French, Spanish, Brazilian Portuguese, German, Italian or Hindi. Preview it and adjust its volume to suit you.
+
+Pause and resume the sound, guide and timer together from your lock screen or headphones. You can turn system media controls off. Noise Timer remembers your settings.
+
+Noise Timer is free and open source. All sounds and voices work offline, with no ads, accounts or tracking.

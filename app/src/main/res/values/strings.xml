@@ -71,7 +71,7 @@
     <string name="back">Back</string>
     <string name="close">Close</string>
     <string name="about_tagline">White, pink and brown noise for rest and sleep.</string>
-    <string name="about_description">Generated on your device, with a sleep timer and optional fade-out. No ads, tracking or network access.</string>
+    <string name="about_description">Set a timer to fade out the noise, follow a breathing rhythm or try Word shuffle. Both sleep guides offer spoken cues in seven languages.\n\nEverything works offline, with no ads or tracking.</string>
     <string name="about_author">Made with \u2763\ufe0f by Chmouel Boudjnah</string>
     <string name="about_sponsor">Support development</string>
     <string name="about_source">Source code</string>
