@@ -89,8 +89,10 @@ Changing the duration keeps the elapsed guide time.
 
 A native MediaPlayer prepares one bundled clip at a time on the main looper
 with prepareAsync. Both audio paths use the same master volume and timer fade.
-The noise stays lower while the guide speaks, including the gaps between
-words, then returns to its usual level over 30 seconds.
+The Noise and Voice sliders scale their channels independently. A spoken
+guide keeps the same background level even when the voice is muted or
+has finished. Preview keeps that balance until the sheet closes or the
+preview settings change.
 
 ### Regenerating voices (optional)
 

@@ -56,20 +56,54 @@ class GuideSessionTest {
     }
 
     @Test
-    fun `spoken guides leave room for speech without pumping between words`() {
-        val state = NoisePlayerState(guide = SleepGuide.WORD_SHUFFLE, durations = GuideDurations(shuffle = 10))
+    fun `ending speech or muting the voice never raises the background`() {
+        val shuffle = NoisePlayerState(
+            status = PlaybackStatus.PLAYING,
+            guide = SleepGuide.WORD_SHUFFLE,
+            durations = GuideDurations(shuffle = 10),
+            noiseVolume = 0.45f,
+        )
+        val breathing = shuffle.copy(guide = SleepGuide.BREATHING, voice = VoiceSettings(cues = true))
         for (type in NoiseType.entries) {
-            val mix = backgroundGain(type, state, 0.0, false)
-            assertTrue(mix in 0.05..0.15)
-            assertEquals(mix, backgroundGain(type, state, 8.0, false), 0.0)
-            assertEquals(mix, backgroundGain(type, state, 600.0, false), 0.0)
-            assertEquals((1 + mix) / 2, backgroundGain(type, state, 615.0, false), 1e-6)
-            assertEquals(1.0, backgroundGain(type, state, 630.0, false), 0.0)
-            val plain = state.copy(guide = SleepGuide.BREATHING)
-            assertEquals(1.0, backgroundGain(type, plain, 0.0, false), 0.0)
-            assertEquals(mix, backgroundGain(type, plain, 0.0, true), 0.0)
-            val muted = state.copy(voice = VoiceSettings(volume = 0f))
-            assertEquals(1.0, backgroundGain(type, muted, 0.0, false), 0.0)
+            for (state in listOf(shuffle, breathing)) {
+                val mix = backgroundGain(type, state, false)
+                assertTrue(mix in 0.05..0.15)
+                val muted = state.copy(voice = state.voice.copy(volume = 0f))
+                assertEquals(mix, backgroundGain(type, muted, false), 0.0)
+                assertEquals(mix, backgroundGain(type, state, true), 0.0)
+                val resumed = state.withStatus(PlaybackStatus.PAUSED).withStatus(PlaybackStatus.PLAYING)
+                assertEquals(mix, backgroundGain(type, resumed, false), 0.0)
+            }
+        }
+    }
+
+    @Test
+    fun `plain noise and unspoken breathing only use the quieter mix during preview`() {
+        for (type in NoiseType.entries) {
+            val spoken = NoisePlayerState(guide = SleepGuide.WORD_SHUFFLE)
+            for (guide in listOf(SleepGuide.OFF, SleepGuide.BREATHING)) {
+                val state = NoisePlayerState(guide = guide)
+                assertEquals(1.0, backgroundGain(type, state, false), 0.0)
+                assertEquals(backgroundGain(type, spoken, false), backgroundGain(type, state, true), 0.0)
+            }
+        }
+    }
+
+    @Test
+    fun `leaving a spoken guide returns to plain noise gradually without overshooting`() {
+        val spoken = NoisePlayerState(guide = SleepGuide.WORD_SHUFFLE)
+        for (type in NoiseType.entries) {
+            val initial = backgroundGain(type, spoken, false)
+            var gain = initial
+            repeat(400) { buffer ->
+                val step = backgroundStep(gain, 1.0, frames = 1200, sampleRate = 48000)
+                val next = gain + 1200 * step
+                assertTrue(next in gain..1.0)
+                gain = next
+                if (buffer == 39) assertTrue(gain in initial..initial * 1.42)
+            }
+            assertEquals(1.0, gain, 1e-6)
+            assertEquals(0.0, backgroundStep(gain, gain, 1200, 48000), 0.0)
         }
     }
 }

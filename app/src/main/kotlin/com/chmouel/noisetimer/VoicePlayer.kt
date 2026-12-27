@@ -14,8 +14,9 @@ internal class VoicePlayer(private val assets: AssetManager, private val scope: 
     private var player: MediaPlayer? = null
     private var prepared = false
     private var busy = false
-    @Volatile private var preview: VoiceSettings? = null
-    val previewAudible get() = (preview?.volume ?: 0f) > 0f
+    private var preview: VoiceSettings? = null
+    @Volatile var previewMix = false
+        private set
     private var session: GuideSession? = null
     private var schedule = VoiceSchedule(SleepGuide.OFF)
     private var job: Job? = null
@@ -65,6 +66,8 @@ internal class VoicePlayer(private val assets: AssetManager, private val scope: 
 
     fun preview(settings: VoiceSettings) {
         release()
+        // Keep the same balance between samples until the sheet closes.
+        previewMix = true
         preview = settings
         play("breathing/shoulders", settings.language)
     }
@@ -75,6 +78,7 @@ internal class VoicePlayer(private val assets: AssetManager, private val scope: 
     }
 
     fun stopPreview() {
+        previewMix = false
         if (preview != null) release()
     }
 

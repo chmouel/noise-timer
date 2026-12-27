@@ -340,7 +340,7 @@ object NoiseEngine {
         val sampleRate = track.sampleRate
         var modulation = guideSession.gain
         var level = _state.value.noiseGain.toDouble()
-        var background = backgroundGain(noiseType, _state.value, guideSession.seconds, voices.previewAudible)
+        var background = backgroundGain(noiseType, _state.value, voices.previewMix)
         track.play()
         try {
             while (running) {
@@ -357,9 +357,8 @@ object NoiseEngine {
                 val state = _state.value
                 val targetLevel = state.noiseGain.toDouble()
                 val levelStep = (targetLevel - level) / framesPerBuffer
-                val mix = backgroundGain(type, state, session.seconds, voices.previewAudible)
-                val mixStep = ((mix - background) / framesPerBuffer)
-                    .coerceIn(-8.0 / sampleRate, 0.5 / sampleRate)
+                val mix = backgroundGain(type, state, voices.previewMix)
+                val mixStep = backgroundStep(background, mix, framesPerBuffer, sampleRate)
                 for (i in 0 until framesPerBuffer) {
                     val white = Random.nextDouble(-1.0, 1.0)
                     val sample = when (type) {

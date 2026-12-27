@@ -71,22 +71,14 @@ internal fun breathingGain(seconds: Double, minutes: Int = 5): Double {
 }
 
 /**
- * Keep the noise below speech throughout the spoken part, including the
- * pauses between words. White noise has about 6 dB more energy in the
- * speech band than pink or brown. Ease back to full level after the voice.
+ * The selected guide sets the balance for the whole session, even after
+ * the last word. White noise needs about 6 dB more room for speech.
  */
-internal fun backgroundGain(
-    type: NoiseType,
-    state: NoisePlayerState,
-    seconds: Double,
-    preview: Boolean,
-): Double {
-    val underVoice = if (type == NoiseType.WHITE) 0.065 else 0.13
-    if (preview) return underVoice
-    if (state.voice.volume == 0f || !state.voice.enabled(state.guide)) return 1.0
-    val end = if (state.guide == SleepGuide.BREATHING) 58.0 else state.durations.shuffle * 60.0
-    if (seconds < end) return underVoice
-    if (seconds >= end + 30) return 1.0
-    val progress = (seconds - end) / 30
-    return underVoice + (1 - underVoice) * (1 - kotlin.math.cos(Math.PI * progress)) / 2
+internal fun backgroundGain(type: NoiseType, state: NoisePlayerState, preview: Boolean): Double {
+    if (!preview && !state.voice.enabled(state.guide)) return 1.0
+    return if (type == NoiseType.WHITE) 0.065 else 0.13
 }
+
+// Make room for speech quickly, but limit the return to plain noise to about 3 dB/s.
+internal fun backgroundStep(current: Double, target: Double, frames: Int, sampleRate: Int): Double =
+    ((target - current) / frames).coerceIn(-8.0 / sampleRate, current * 0.35 / sampleRate)
