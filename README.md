@@ -18,8 +18,9 @@ Everything works offline, with no ads, accounts or tracking.
   duration, with an optional 20-second fade-out before it stops.
 - An optional sleep guide. Follow the rise and fall of the noise as you
   breathe, or try Word shuffle and picture each word you hear. Both guides
-  offer an AI-generated voice in French or English. Set the guide to end
-  before the sleep timer if you want to fall asleep to noise alone.
+  offer AI-generated speech in English, French, Spanish, Brazilian Portuguese,
+  German, Italian and Hindi. Set the guide to end before the sleep timer
+  if you want to fall asleep to noise alone.
 - Pause and resume the noise and sleep timer from your lock screen or
   headphones. System media controls are on by default and can be turned off.
 - Playback continues in the background, and the app remembers your settings

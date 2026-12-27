@@ -1,17 +1,30 @@
 package com.chmouel.noisetimer
 
 import java.io.File
+import java.util.Locale
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class VoiceAssetsTest {
     @Test
+    fun `voice defaults match the device language regardless of region`() {
+        assertEquals(VoiceLanguage.PORTUGUESE, VoiceLanguage.deviceDefault(Locale.forLanguageTag("pt-BR")))
+        assertEquals(VoiceLanguage.FRENCH, VoiceLanguage.deviceDefault(Locale.CANADA_FRENCH))
+        assertEquals(VoiceLanguage.ENGLISH, VoiceLanguage.deviceDefault(Locale.JAPAN))
+    }
+
+    @Test
     fun `every recording has text and a bundled mono Opus file for each language`() {
+        val languages = VoiceLanguage.entries.map { it.code }
+        val sources = File("../hack/voices")
+        for (code in languages) assertTrue(File(sources, "$code.txt").readText().isNotBlank())
         val clips = listOf("clips", "shuffle").flatMap { name ->
-            File("../hack/voices/$name.tsv").readLines().drop(1).map { line ->
+            val rows = File(sources, "$name.tsv").readLines()
+            assertEquals(listOf("id") + languages, rows.first().split('\t'))
+            rows.drop(1).map { line ->
                 val fields = line.split('\t')
-                assertEquals(3, fields.size)
+                assertEquals(languages.size + 1, fields.size)
                 assertTrue(fields.all { it.isNotBlank() })
                 if (name == "shuffle") "shuffle/${fields.first()}" else fields.first()
             }

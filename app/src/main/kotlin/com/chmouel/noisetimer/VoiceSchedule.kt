@@ -4,10 +4,12 @@ import java.util.Locale
 import kotlin.random.Random
 
 enum class VoiceLanguage(val code: String) {
-    ENGLISH("en"), FRENCH("fr");
+    ENGLISH("en"), FRENCH("fr"), SPANISH("es"), PORTUGUESE("pt"),
+    GERMAN("de"), ITALIAN("it"), HINDI("hi");
 
     companion object {
-        fun deviceDefault() = if (Locale.getDefault().language == "fr") FRENCH else ENGLISH
+        fun deviceDefault(locale: Locale = Locale.getDefault()) =
+            entries.find { it.code == locale.language } ?: ENGLISH
     }
 }
 

@@ -252,5 +252,13 @@ private fun VoiceControls(
 
 @Composable
 private fun VoiceLanguage.label() = stringResource(
-    if (this == VoiceLanguage.FRENCH) R.string.french else R.string.english,
+    when (this) {
+        VoiceLanguage.ENGLISH -> R.string.english
+        VoiceLanguage.FRENCH -> R.string.french
+        VoiceLanguage.SPANISH -> R.string.spanish
+        VoiceLanguage.PORTUGUESE -> R.string.portuguese
+        VoiceLanguage.GERMAN -> R.string.german
+        VoiceLanguage.ITALIAN -> R.string.italian
+        VoiceLanguage.HINDI -> R.string.hindi
+    },
 )

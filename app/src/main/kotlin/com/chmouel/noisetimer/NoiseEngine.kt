@@ -111,6 +111,7 @@ object NoiseEngine {
         val savedFade = prefs.getBoolean(KEY_FADE_OUT, true)
         val savedControls = prefs.getBoolean(KEY_MEDIA_CONTROLS, true)
         val mode = prefs.getString(KEY_GUIDE, null)
+        val language = prefs.getString(KEY_LANGUAGE, null)
         val durations = GuideDurations(
             breathing = prefs.getInt(KEY_BREATHING_MINUTES, 5),
             shuffle = prefs.getInt(KEY_SHUFFLE_MINUTES, 15),
@@ -126,7 +127,7 @@ object NoiseEngine {
                 durations = durations,
                 voice = VoiceSettings(
                     cues = prefs.getBoolean(KEY_CUES, false),
-                    language = VoiceLanguage.entries.find { it.code == prefs.getString(KEY_LANGUAGE, null) }
+                    language = VoiceLanguage.entries.find { it.code == language }
                         ?: VoiceLanguage.deviceDefault(),
                     volume = prefs.getFloat(KEY_VOICE_VOLUME, 0.4f),
                 ),

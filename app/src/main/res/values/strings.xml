@@ -27,6 +27,11 @@
     <string name="voice_volume">Voice volume</string>
     <string name="english" translatable="false">English</string>
     <string name="french" translatable="false">Français</string>
+    <string name="spanish" translatable="false">Español</string>
+    <string name="portuguese" translatable="false">Português</string>
+    <string name="german" translatable="false">Deutsch</string>
+    <string name="italian" translatable="false">Italiano</string>
+    <string name="hindi" translatable="false">हिंदी</string>
     <string name="preview">Preview</string>
     <string name="ai_voice">AI-generated voice</string>
     <string name="sleep_timer">Sleep timer</string>

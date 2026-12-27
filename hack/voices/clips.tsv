@@ -1,16 +1,16 @@
-id	en	fr
-breathing/in	Breathe in.	Inspirez.
-breathing/out	Breathe out.	Expirez.
-breathing/slow_in	Slowly breathe in.	Inspirez doucement.
-breathing/slow_out	Slowly breathe out.	Expirez lentement.
-breathing/shoulders	Relax your shoulders.	Relâchez vos épaules.
-breathing/settle	Let your breathing settle.	Laissez votre respiration se poser.
-breathing/tension	Let go of the tension.	Relâchez les tensions.
-breathing/rest	Let your body rest.	Laissez votre corps se reposer.
-breathing/time	Take your time.	Prenez votre temps.
-breathing/follow	Just follow the sound.	Suivez simplement le son.
-introductions/picture	Picture each word as you hear it.	Imaginez chaque mot que vous entendez.
-introductions/pass	Let each image come and go.	Laissez chaque image apparaître puis disparaître.
-introductions/object	Imagine each object for a moment, then let it disappear.	Imaginez chaque objet un instant, puis laissez-le disparaître.
-introductions/imagine	There is nothing to remember. Just imagine.	Vous n'avez rien à retenir. Imaginez simplement.
-introductions/wander	Let your mind wander from one image to the next.	Laissez votre esprit passer doucement d'une image à l'autre.
+id	en	fr	es	pt	de	it	hi
+breathing/in	Breathe in.	Inspirez.	Inspira.	Inspire.	Atme ein.	Inspira.	साँस अंदर लें।
+breathing/out	Breathe out.	Expirez.	Espira.	Expire.	Atme aus.	Espira.	साँस छोड़ें।
+breathing/slow_in	Slowly breathe in.	Inspirez doucement.	Inspira despacio.	Inspire devagar.	Atme langsam ein.	Inspira lentamente.	धीरे से साँस अंदर लें।
+breathing/slow_out	Slowly breathe out.	Expirez lentement.	Espira despacio.	Expire devagar.	Atme langsam aus.	Espira lentamente.	धीरे से साँस छोड़ें।
+breathing/shoulders	Relax your shoulders.	Relâchez vos épaules.	Relaja los hombros.	Relaxe os ombros.	Lass die Schultern locker.	Rilassa le spalle.	कंधों को ढीला छोड़ दें।
+breathing/settle	Let your breathing settle.	Laissez votre respiration se poser.	Deja que tu respiración se calme.	Deixe a respiração se acalmar.	Lass deinen Atem zur Ruhe kommen.	Lascia che il respiro si calmi.	साँस को सहज होने दें।
+breathing/tension	Let go of the tension.	Relâchez les tensions.	Suelta la tensión.	Solte a tensão.	Lass die Anspannung los.	Lascia andare la tensione.	तनाव को जाने दें।
+breathing/rest	Let your body rest.	Laissez votre corps se reposer.	Deja que tu cuerpo descanse.	Deixe seu corpo descansar.	Lass deinen Körper ruhen.	Lascia riposare il corpo.	शरीर को आराम करने दें।
+breathing/time	Take your time.	Prenez votre temps.	Tómate tu tiempo.	Vá no seu ritmo.	Lass dir Zeit.	Prenditi il tuo tempo.	आराम से, कोई जल्दी नहीं है।
+breathing/follow	Just follow the sound.	Suivez simplement le son.	Solo sigue el sonido.	É só acompanhar o som.	Folge einfach dem Klang.	Segui soltanto il suono.	बस आवाज़ के साथ चलें।
+introductions/picture	Picture each word as you hear it.	Imaginez chaque mot que vous entendez.	Imagina cada palabra al oírla.	Imagine cada palavra que ouvir.	Stell dir jedes Wort vor, das du hörst.	Immagina ogni parola che senti.	हर शब्द को सुनते ही उसकी कल्पना करें।
+introductions/pass	Let each image come and go.	Laissez chaque image apparaître puis disparaître.	Deja que cada imagen aparezca y se vaya.	Deixe cada imagem vir e ir embora.	Lass jedes Bild kommen und gehen.	Lascia che ogni immagine appaia e svanisca.	हर तस्वीर को आने और जाने दें।
+introductions/object	Imagine each object for a moment, then let it disappear.	Imaginez chaque objet un instant, puis laissez-le disparaître.	Imagina cada objeto un momento y deja que desaparezca.	Imagine cada objeto por um instante e deixe que desapareça.	Stell dir jeden Gegenstand kurz vor und lass ihn dann wieder verschwinden.	Immagina ogni oggetto per un istante, poi lascialo svanire.	हर चीज़ की पल भर के लिए कल्पना करें, फिर उसे ओझल होने दें।
+introductions/imagine	There is nothing to remember. Just imagine.	Vous n'avez rien à retenir. Imaginez simplement.	No tienes que recordar nada. Solo imagina.	Não precisa lembrar de nada. Apenas imagine.	Du musst dir nichts merken. Stell es dir einfach vor.	Non devi ricordare nulla. Immagina e basta.	कुछ याद रखने की ज़रूरत नहीं है। बस कल्पना करें।
+introductions/wander	Let your mind wander from one image to the next.	Laissez votre esprit passer doucement d'une image à l'autre.	Deja que tu mente pase de una imagen a otra.	Deixe a mente passear de uma imagem para outra.	Lass deine Gedanken von einem Bild zum nächsten wandern.	Lascia che la mente vaghi da un'immagine all'altra.	मन को एक तस्वीर से दूसरी तस्वीर की ओर जाने दें।

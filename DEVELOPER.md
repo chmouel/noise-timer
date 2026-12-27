@@ -98,9 +98,10 @@ Gradle packages the checked-in Ogg Opus files as they are. Builds and
 playback need no API key or voice service.
 
 For new recordings, install FFmpeg with libopus and the Python package
-`websocket-client`. Export `OPENAI_API_KEY` in your shell. Edit the paired
-English and French texts in `hack/voices/*.tsv` and the voice direction in
-`hack/voices/{en,fr}.txt`. Keep IDs stable across languages.
+`websocket-client`. Export `OPENAI_API_KEY` in your shell. Each language has a
+column in both `hack/voices/*.tsv` files and a matching direction file
+such as `hack/voices/pt.txt`. The generator reads the language codes from
+the header of `clips.tsv`. Keep IDs stable across languages.
 
 ```sh
 hack/generate-voices --dry-run
@@ -120,7 +121,7 @@ pronunciation by ear. FFmpeg trims silence, normalises loudness and encodes
 24 kHz mono source audio at 24 kbps. Rerun after interruption to fill missing
 files. Use `--regenerate` when changing text or delivery for an existing ID.
 
-Each row of `shuffle.tsv` pairs one image across both languages. The prefix
+Each row of `shuffle.tsv` describes the same image in every language. The prefix
 identifies its category. Keep the counts in `WordShuffle.categories` in sync
 with the file. The player shuffles these IDs once per session and skips
 past entries in the previous category. Changing language keeps the same

@@ -1,501 +1,501 @@
-id	en	fr
-object_001	A wooden chair	Une chaise en bois
-object_002	A blue umbrella	Un parapluie bleu
-object_003	A bicycle	Un vélo
-object_004	A paper envelope	Une enveloppe en papier
-object_005	A ceramic bowl	Un bol en céramique
-object_006	A garden gate	Un portail de jardin
-object_007	A small wooden boat	Une petite barque
-object_008	A cotton blanket	Une couverture en coton
-object_009	A wicker basket	Un panier en osier
-object_010	A round mirror	Un miroir rond
-object_011	A striped sock	Une chaussette rayée
-object_012	A teapot	Une théière
-object_013	A brass bell	Une clochette en laiton
-object_014	A straw hat	Un chapeau de paille
-object_015	An open book	Un livre ouvert
-object_016	A rocking chair	Un fauteuil à bascule
-object_017	A glass vase	Un vase en verre
-object_018	A red kite	Un cerf-volant rouge
-object_019	A cushion	Un coussin
-object_020	A postcard	Une carte postale
-object_021	A yellow pencil	Un crayon jaune
-object_022	A watering can	Un arrosoir
-object_023	A silver spoon	Une cuillère en argent
-object_024	A wooden spoon	Une cuillère en bois
-object_025	A tiny button	Un petit bouton
-object_026	A spool of thread	Une bobine de fil
-object_027	A woolly scarf	Une écharpe en laine
-object_028	A toy train	Un petit train en bois
-object_029	A blue mug	Une tasse bleue
-object_030	A picture frame	Un cadre photo
-object_031	A pair of slippers	Une paire de chaussons
-object_032	A white curtain	Un rideau blanc
-object_033	A lantern	Une lanterne
-object_034	A rolling pin	Un rouleau à pâtisserie
-object_035	A picnic rug	Une nappe de pique-nique
-object_036	A sketchbook	Un carnet de croquis
-object_037	A paintbrush	Un pinceau
-object_038	A guitar	Une guitare
-object_039	A little drum	Un petit tambour
-object_040	A piano	Un piano
-object_041	A linen napkin	Une serviette en lin
-object_042	A soap bubble	Une bulle de savon
-object_043	A comb	Un peigne
-object_044	A wooden stool	Un tabouret en bois
-object_045	A garden bench	Un banc de jardin
-object_046	A red balloon	Un ballon rouge
-object_047	A paper fan	Un éventail en papier
-object_048	A canvas bag	Un sac en toile
-object_049	A chessboard	Un échiquier
-object_050	A sandcastle	Un château de sable
-object_051	A bucket	Un seau
-object_052	A sun hat	Un chapeau de soleil
-object_053	A deckchair	Un transat
-object_054	A hammock	Un hamac
-object_055	A wooden oar	Une rame en bois
-object_056	A pair of mittens	Des moufles
-object_057	A postcard album	Un album de cartes postales
-object_058	A fountain pen	Un stylo plume
-object_059	A lampshade	Un abat-jour
-object_060	A patchwork quilt	Un édredon en patchwork
-object_061	A saucer	Une soucoupe
-object_062	A sugar bowl	Un sucrier
-object_063	A milk jug	Un pot à lait
-object_064	A fruit bowl	Une coupe à fruits
-object_065	A green bottle	Une bouteille verte
-object_066	A jam jar	Un pot de confiture
-object_067	A cork	Un bouchon de liège
-object_068	A copper pan	Une casserole en cuivre
-object_069	A striped apron	Un tablier rayé
-object_070	A mixing bowl	Un saladier
-object_071	A cake tin	Un moule à gâteau
-object_072	An egg cup	Un coquetier
-object_073	A glass marble	Une bille en verre
-object_074	A spinning top	Une toupie
-object_075	A teddy bear	Un ours en peluche
-object_076	A rocking horse	Un cheval à bascule
-object_077	A jigsaw piece	Une pièce de puzzle
-object_078	A beach ball	Un ballon de plage
-object_079	A paper aeroplane	Un avion en papier
-object_080	A model ship	Une maquette de bateau
-object_081	A kite string	Une ficelle de cerf-volant
-object_082	A tennis racket	Une raquette de tennis
-object_083	A paddle	Une pagaie
-object_084	A canoe	Un canoë
-object_085	A sailboat	Un voilier
-object_086	A blue sail	Une voile bleue
-object_087	A hot air balloon	Une montgolfière
-object_088	A telescope	Un télescope
-object_089	A pair of binoculars	Des jumelles
-object_090	A magnifying glass	Une loupe
-object_091	A compass	Une boussole
-object_092	A globe	Un globe terrestre
-object_093	A folded map	Une carte pliée
-object_094	A camera	Un appareil photo
-object_095	A bookmark	Un marque-page
-object_096	A paper lantern	Un lampion
-object_097	A music box	Une boîte à musique
-object_098	A tambourine	Un tambourin
-object_099	A violin	Un violon
-object_100	A silver flute	Une flûte argentée
-object_101	A harp	Une harpe
-object_102	A hair ribbon	Un ruban pour les cheveux
-object_103	A straw basket	Une corbeille de paille
-object_104	A coat hanger	Un cintre
-object_105	A pair of sandals	Des sandales
-object_106	A knitted jumper	Un pull en tricot
-object_107	A sun umbrella	Un parasol
-object_108	A rocking cradle	Un berceau à bascule
-object_109	A floor lamp	Un lampadaire
-object_110	A round table	Une table ronde
-object_111	A bookshelf	Une étagère de livres
-object_112	An armchair	Un fauteuil
-object_113	A striped rug	Un tapis rayé
-object_114	A flowerpot	Un pot de fleurs
-object_115	A bird bath	Un abreuvoir à oiseaux
-object_116	A birdhouse	Un nichoir
-object_117	A wind chime	Un carillon à vent
-object_118	A weather vane	Une girouette
-object_119	A window box	Une jardinière
-object_120	A garden swing	Une balançoire
-object_121	A wooden wheel	Une roue en bois
-object_122	A clay pot	Un pot en terre cuite
-object_123	A sundial	Un cadran solaire
-object_124	A porcelain plate	Une assiette en porcelaine
-object_125	A yellow towel	Une serviette jaune
-nature_001	A sunflower	Un tournesol
-nature_002	A feather	Une plume
-nature_003	A cloud	Un nuage
-nature_004	A smooth pebble	Un galet lisse
-nature_005	A maple leaf	Une feuille d'érable
-nature_006	A pine cone	Une pomme de pin
-nature_007	A fern	Une fougère
-nature_008	A daisy	Une marguerite
-nature_009	A tall oak	Un grand chêne
-nature_010	A weeping willow	Un saule pleureur
-nature_011	A birch tree	Un bouleau
-nature_012	A cedar	Un cèdre
-nature_013	A chestnut tree	Un châtaignier
-nature_014	An olive tree	Un olivier
-nature_015	A palm tree	Un palmier
-nature_016	An apple tree	Un pommier
-nature_017	Cherry blossom	Des fleurs de cerisier
-nature_018	An orange tree	Un oranger
-nature_019	A magnolia	Un magnolia
-nature_020	A fig tree	Un figuier
-nature_021	A pine tree	Un pin
-nature_022	A silver fir	Un sapin blanc
-nature_023	A redwood	Un séquoia
-nature_024	A beech tree	Un hêtre
-nature_025	A cypress	Un cyprès
-nature_026	A poplar	Un peuplier
-nature_027	A lemon tree	Un citronnier
-nature_028	A lilac bush	Un lilas
-nature_029	A climbing rose	Un rosier grimpant
-nature_030	White jasmine	Du jasmin blanc
-nature_031	A purple iris	Un iris violet
-nature_032	A dandelion	Un pissenlit
-nature_033	A yellow tulip	Une tulipe jaune
-nature_034	A poppy	Un coquelicot
-nature_035	A daffodil	Une jonquille
-nature_036	A bluebell	Une jacinthe des bois
-nature_037	A violet	Une violette
-nature_038	A pink peony	Une pivoine rose
-nature_039	A water lily	Un nénuphar
-nature_040	A lotus flower	Une fleur de lotus
-nature_041	A buttercup	Un bouton d'or
-nature_042	A snowdrop	Un perce-neige
-nature_043	A primrose	Une primevère
-nature_044	A hydrangea	Un hortensia
-nature_045	A sprig of lavender	Un brin de lavande
-nature_046	A cornflower	Un bleuet
-nature_047	A white orchid	Une orchidée blanche
-nature_048	A geranium	Un géranium
-nature_049	A pansy	Une pensée violette
-nature_050	A pink camellia	Un camélia rose
-nature_051	A marigold	Un œillet d'Inde
-nature_052	A hibiscus flower	Une fleur d'hibiscus
-nature_053	A crocus	Un crocus
-nature_054	A blue forget-me-not	Un myosotis bleu
-nature_055	A sprig of mint	Un brin de menthe
-nature_056	A basil leaf	Une feuille de basilic
-nature_057	A sprig of thyme	Une branche de thym
-nature_058	Rosemary	Du romarin
-nature_059	A clover leaf	Une feuille de trèfle
-nature_060	A blade of grass	Un brin d'herbe
-nature_061	An ear of wheat	Un épi de blé
-nature_062	A bamboo stem	Une tige de bambou
-nature_063	A reed	Un roseau
-nature_064	Green moss	De la mousse verte
-nature_065	A trail of ivy	Une branche de lierre
-nature_066	A vine leaf	Une feuille de vigne
-nature_067	A seedling	Une jeune pousse
-nature_068	A flower bud	Un bouton de fleur
-nature_069	A pink petal	Un pétale rose
-nature_070	A little acorn	Un petit gland
-nature_071	A sycamore seed	Une graine d'érable
-nature_072	A handful of seeds	Une poignée de graines
-nature_073	A piece of bark	Un morceau d'écorce
-nature_074	A curved branch	Une branche courbée
-nature_075	A hollow tree	Un arbre creux
-nature_076	An autumn leaf	Une feuille d'automne
-nature_077	A seashell	Un coquillage
-nature_078	A spiral shell	Une coquille en spirale
-nature_079	A piece of driftwood	Un morceau de bois flotté
-nature_080	Green seaweed	Des algues vertes
-nature_081	A drop of dew	Une goutte de rosée
-nature_082	A snowflake	Un flocon de neige
-nature_083	A raindrop	Une goutte de pluie
-nature_084	A rainbow	Un arc-en-ciel
-nature_085	A crescent moon	Un croissant de lune
-nature_086	A bright star	Une étoile brillante
-nature_087	A ray of sunlight	Un rayon de soleil
-nature_088	Soft morning mist	Une légère brume matinale
-nature_089	A ripple on the water	Une ride à la surface de l'eau
-nature_090	Sea foam	De l'écume
-nature_091	A small wave	Une petite vague
-nature_092	A shallow pool	Une flaque d'eau
-nature_093	A sunbeam on a leaf	Un rayon de soleil sur une feuille
-nature_094	A ring of mushrooms	Un cercle de champignons
-nature_095	A tree stump	Une souche d'arbre
-nature_096	A cluster of berries	Une grappe de baies
-nature_097	A tuft of heather	Une touffe de bruyère
-nature_098	A mossy stone	Une pierre couverte de mousse
-nature_099	A sprig of holly	Une branche de houx
-nature_100	A bunch of wildflowers	Un bouquet de fleurs sauvages
-landscape_001	A sandy beach	Une plage de sable
-landscape_002	A mountain	Une montagne
-landscape_003	A green meadow	Une prairie verdoyante
-landscape_004	A stone bridge	Un pont en pierre
-landscape_005	A lighthouse	Un phare
-landscape_006	A quiet bay	Une baie tranquille
-landscape_007	A winding river	Une rivière sinueuse
-landscape_008	A still lake	Un lac paisible
-landscape_009	A forest path	Un sentier en forêt
-landscape_010	A hillside	Une colline
-landscape_011	A valley in the mist	Une vallée dans la brume
-landscape_012	A field of flowers	Un champ de fleurs
-landscape_013	A lavender field	Un champ de lavande
-landscape_014	Rolling hills	Des collines ondulantes
-landscape_015	A woodland clearing	Une clairière
-landscape_016	A grove of trees	Un bosquet
-landscape_017	A pine forest	Une forêt de pins
-landscape_018	A row of poplars	Une rangée de peupliers
-landscape_019	A woodland pond	Un étang en forêt
-landscape_020	A mountain stream	Un ruisseau de montagne
-landscape_021	A little waterfall	Une petite cascade
-landscape_022	A spring in the woods	Une source dans les bois
-landscape_023	A riverbank	Une berge
-landscape_024	A grassy slope	Une pente herbeuse
-landscape_025	A shaded lane	Un chemin ombragé
-landscape_026	A country road	Une route de campagne
-landscape_027	A stone wall	Un muret en pierre
-landscape_028	A vineyard	Un vignoble
-landscape_029	An orchard	Un verger
-landscape_030	A wheat field	Un champ de blé
-landscape_031	A haystack	Une meule de foin
-landscape_032	An open pasture	Un grand pâturage
-landscape_033	A windmill	Un moulin à vent
-landscape_034	A watermill	Un moulin à eau
-landscape_035	A wooden footbridge	Une passerelle en bois
-landscape_036	A towpath	Un chemin de halage
-landscape_037	A canal	Un canal
-landscape_038	A sheltered harbour	Un port abrité
-landscape_039	A wooden jetty	Un ponton en bois
-landscape_040	A pebbly shore	Une plage de galets
-landscape_041	A sand dune	Une dune de sable
-landscape_042	An island	Une île
-landscape_043	A coral reef	Un récif de corail
-landscape_044	A turquoise lagoon	Un lagon turquoise
-landscape_045	A palm grove	Une palmeraie
-landscape_046	A rocky cove	Une crique rocheuse
-landscape_047	A line of fishing boats	Une rangée de bateaux de pêche
-landscape_048	The sea at sunset	La mer au coucher du soleil
-landscape_049	A distant headland	Un cap au loin
-landscape_050	A stretch of golden sand	Une étendue de sable doré
-landscape_051	A rock pool	Une petite mare entre les rochers
-landscape_052	A blue horizon	Un horizon bleu
-landscape_053	A snowy peak	Un sommet enneigé
-landscape_054	A mountain pass	Un col de montagne
-landscape_055	A mountain lake	Un lac de montagne
-landscape_056	A high plateau	Un haut plateau
-landscape_057	A snowy forest	Une forêt enneigée
-landscape_058	A hillside village	Un village à flanc de colline
-landscape_059	A field at dawn	Un champ à l'aube
-landscape_060	A path through the ferns	Un sentier parmi les fougères
-landscape_061	A valley of wildflowers	Une vallée de fleurs sauvages
-landscape_062	A bamboo forest	Une forêt de bambous
-landscape_063	A sandy trail	Un chemin de sable
-landscape_064	A patch of reeds	Une roselière
-landscape_065	A bend in the river	Un méandre
-landscape_066	A small sandbank	Un petit banc de sable
-landscape_067	A field of sunflowers	Un champ de tournesols
-landscape_068	An olive grove	Une oliveraie
-landscape_069	A desert oasis	Une oasis dans le désert
-landscape_070	A long hedgerow	Une longue haie
-landscape_071	A meadow in bloom	Une prairie fleurie
-landscape_072	A lake in moonlight	Un lac au clair de lune
-landscape_073	A starry sky	Un ciel étoilé
-landscape_074	A line of clouds	Une rangée de nuages
-landscape_075	A garden in the snow	Un jardin sous la neige
-animal_001	A rabbit	Un lapin
-animal_002	A kitten	Un chaton
-animal_003	A little dog	Un petit chien
-animal_004	A pony	Un poney
-animal_005	A donkey	Un âne
-animal_006	A lamb	Un agneau
-animal_007	A calf	Un veau
-animal_008	A goat	Une chèvre
-animal_009	A brown cow	Une vache brune
-animal_010	A woolly sheep	Un mouton laineux
-animal_011	A duckling	Un caneton
-animal_012	A white swan	Un cygne blanc
-animal_013	A yellow chick	Un poussin jaune
-animal_014	A robin	Un rouge-gorge
-animal_015	A sparrow	Un moineau
-animal_016	A blue tit	Une mésange bleue
-animal_017	A blackbird	Un merle
-animal_018	A dove	Une colombe
-animal_019	A swallow	Une hirondelle
-animal_020	A little owl	Une petite chouette
-animal_021	A hummingbird	Un colibri
-animal_022	A puffin	Un macareux
-animal_023	A penguin	Un manchot
-animal_024	A pink flamingo	Un flamant rose
-animal_025	A heron	Un héron
-animal_026	A peacock	Un paon
-animal_027	A parrot	Un perroquet
-animal_028	A squirrel	Un écureuil
-animal_029	A field mouse	Un mulot
-animal_030	A hamster	Un hamster
-animal_031	A guinea pig	Un cochon d'Inde
-animal_032	A hedgehog	Un hérisson
-animal_033	A fawn	Un faon
-animal_034	A red panda	Un panda roux
-animal_035	A koala	Un koala
-animal_036	An alpaca	Un alpaga
-animal_037	A giraffe	Une girafe
-animal_038	A zebra	Un zèbre
-animal_039	An otter	Une loutre
-animal_040	A seal	Un phoque
-animal_041	A dolphin	Un dauphin
-animal_042	A seahorse	Un hippocampe
-animal_043	A goldfish	Un poisson rouge
-animal_044	A sea turtle	Une tortue de mer
-animal_045	A starfish	Une étoile de mer
-animal_046	A green frog	Une grenouille verte
-animal_047	A snail	Un escargot
-animal_048	A ladybird	Une coccinelle
-animal_049	A butterfly	Un papillon
-animal_050	A dragonfly	Une libellule
-food_001	A lemon	Un citron
-food_002	A red apple	Une pomme rouge
-food_003	A glass of water	Un verre d'eau
-food_004	A ripe pear	Une poire mûre
-food_005	A peach	Une pêche
-food_006	An apricot	Un abricot
-food_007	A purple plum	Une prune violette
-food_008	A bowl of cherries	Un bol de cerises
-food_009	A strawberry	Une fraise
-food_010	A raspberry	Une framboise
-food_011	A handful of blueberries	Une poignée de myrtilles
-food_012	A bunch of grapes	Une grappe de raisin
-food_013	An orange	Une orange
-food_014	A clementine	Une clémentine
-food_015	A grapefruit	Un pamplemousse
-food_016	A slice of melon	Une tranche de melon
-food_017	A watermelon	Une pastèque
-food_018	A pineapple	Un ananas
-food_019	A mango	Une mangue
-food_020	A banana	Une banane
-food_021	A kiwi fruit	Un kiwi
-food_022	A coconut	Une noix de coco
-food_023	A fresh fig	Une figue fraîche
-food_024	A walnut	Une noix
-food_025	A hazelnut	Une noisette
-food_026	An almond	Une amande
-food_027	A carrot	Une carotte
-food_028	A tomato	Une tomate
-food_029	A cucumber	Un concombre
-food_030	A pumpkin	Une citrouille
-food_031	A green pepper	Un poivron vert
-food_032	A radish	Un radis
-food_033	A pea pod	Une cosse de petits pois
-food_034	An ear of sweetcorn	Un épi de maïs
-food_035	A loaf of bread	Une miche de pain
-food_036	A croissant	Un croissant
-food_037	A bread roll	Un petit pain
-food_038	A slice of toast	Une tartine grillée
-food_039	A pot of honey	Un pot de miel
-food_040	A bowl of rice	Un bol de riz
-food_041	A slice of cheese	Une tranche de fromage
-food_042	A bowl of soup	Un bol de soupe
-food_043	A pancake	Une crêpe
-food_044	A waffle	Une gaufre
-food_045	A vanilla pod	Une gousse de vanille
-food_046	A cinnamon stick	Un bâton de cannelle
-food_047	A square of chocolate	Un carré de chocolat
-food_048	An apple tart	Une tarte aux pommes
-food_049	A cup of tea	Une tasse de thé
-food_050	A glass of milk	Un verre de lait
-place_001	A cottage	Une chaumière
-place_002	A garden shed	Un cabanon de jardin
-place_003	A greenhouse	Une serre
-place_004	A village square	Une place de village
-place_005	A bakery	Une boulangerie
-place_006	A bookshop	Une librairie
-place_007	A library	Une bibliothèque
-place_008	A small café	Un petit café
-place_009	A flower shop	Une boutique de fleurs
-place_010	A fruit stall	Un étal de fruits
-place_011	A covered market	Un marché couvert
-place_012	A fountain	Une fontaine
-place_013	A cobbled street	Une rue pavée
-place_014	A courtyard	Une cour intérieure
-place_015	A balcony	Un balcon
-place_016	A sunny terrace	Une terrasse ensoleillée
-place_017	A veranda	Une véranda
-place_018	A kitchen	Une cuisine
-place_019	A sitting room	Un salon
-place_020	A reading nook	Un coin lecture
-place_021	A window seat	Une banquette près de la fenêtre
-place_022	An attic	Un grenier
-place_023	A spiral staircase	Un escalier en colimaçon
-place_024	A blue doorway	Une porte bleue
-place_025	A garden arch	Une arche de jardin
-place_026	A rose garden	Une roseraie
-place_027	A vegetable patch	Un potager
-place_028	A botanical garden	Un jardin botanique
-place_029	A city park	Un parc en ville
-place_030	A bandstand	Un kiosque à musique
-place_031	A gazebo	Une gloriette
-place_032	A picnic spot	Un coin de pique-nique
-place_033	A playground	Une aire de jeux
-place_034	A carousel	Un manège
-place_035	A puppet theatre	Un théâtre de marionnettes
-place_036	A cinema	Un cinéma
-place_037	A museum	Un musée
-place_038	An art gallery	Une galerie d'art
-place_039	An aquarium	Un aquarium
-place_040	A swimming pool	Une piscine
-place_041	A tennis court	Un court de tennis
-place_042	A seaside promenade	Une promenade en bord de mer
-place_043	A beach hut	Une cabine de plage
-place_044	A boathouse	Un hangar à bateaux
-place_045	A campsite	Un camping
-place_046	A wooden chalet	Un chalet en bois
-place_047	A tree house	Une cabane dans un arbre
-place_048	A red barn	Une grange rouge
-place_049	A farmhouse	Une ferme
-place_050	A little village station	Une petite gare de village
-texture_001	Soft velvet	Du velours doux
-texture_002	White cotton	Du coton blanc
-texture_003	Blue linen	Du lin bleu
-texture_004	A silk ribbon	Un ruban de soie
-texture_005	A ball of wool	Une pelote de laine
-texture_006	A piece of felt	Un morceau de feutre
-texture_007	Fine lace	De la dentelle fine
-texture_008	Cream satin	Du satin couleur crème
-texture_009	A square of denim	Un carré de jean
-texture_010	Striped fabric	Du tissu rayé
-texture_011	Red gingham	Du vichy rouge
-texture_012	A floral pattern	Un motif fleuri
-texture_013	Blue polka dots	Des pois bleus
-texture_014	Golden threads	Des fils dorés
-texture_015	A woven mat	Une natte tressée
-texture_016	Smooth wood	Du bois lisse
-texture_017	Pale oak	Du chêne clair
-texture_018	Polished bamboo	Du bambou poli
-texture_019	A slice of cork	Une rondelle de liège
-texture_020	A coil of rope	Une corde enroulée
-texture_021	A sheet of paper	Une feuille de papier
-texture_022	Folded cardboard	Du carton plié
-texture_023	A wax seal	Un cachet de cire
-texture_024	Soft clay	De l'argile souple
-texture_025	A glazed tile	Un carreau émaillé
-texture_026	A blue mosaic	Une mosaïque bleue
-texture_027	White marble	Du marbre blanc
-texture_028	A slab of slate	Une plaque d'ardoise
-texture_029	Speckled granite	Du granit moucheté
-texture_030	Pink sandstone	Du grès rose
-texture_031	A piece of chalk	Un morceau de craie
-texture_032	Fine sand	Du sable fin
-texture_033	A quartz crystal	Un cristal de quartz
-texture_034	A pearl	Une perle
-texture_035	Mother of pearl	De la nacre
-texture_036	A piece of amber	Un morceau d'ambre
-texture_037	Frosted glass	Du verre dépoli
-texture_038	Coloured glass	Du verre coloré
-texture_039	Polished copper	Du cuivre poli
-texture_040	A bronze disc	Un disque en bronze
-texture_041	A silver bead	Une perle argentée
-texture_042	A golden circle	Un cercle doré
-texture_043	A pale blue square	Un carré bleu pâle
-texture_044	A green stripe	Une bande verte
-texture_045	A lavender ribbon	Un ruban couleur lavande
-texture_046	A pink spiral	Une spirale rose
-texture_047	An orange triangle	Un triangle orange
-texture_048	A tiny red dot	Un petit point rouge
-texture_049	A turquoise oval	Un ovale turquoise
-texture_050	A yellow crescent	Un croissant jaune
+id	en	fr	es	pt	de	it	hi
+object_001	A wooden chair	Une chaise en bois	Una silla de madera	Uma cadeira de madeira	Ein Holzstuhl	Una sedia di legno	लकड़ी की कुर्सी
+object_002	A blue umbrella	Un parapluie bleu	Un paraguas azul	Um guarda-chuva azul	Ein blauer Regenschirm	Un ombrello blu	एक नीला छाता
+object_003	A bicycle	Un vélo	Una bicicleta	Uma bicicleta	Ein Fahrrad	Una bicicletta	एक साइकिल
+object_004	A paper envelope	Une enveloppe en papier	Un sobre de papel	Um envelope de papel	Ein Briefumschlag aus Papier	Una busta di carta	कागज़ का लिफ़ाफ़ा
+object_005	A ceramic bowl	Un bol en céramique	Un cuenco de cerámica	Uma tigela de cerâmica	Eine Keramikschale	Una ciotola di ceramica	चीनी मिट्टी की कटोरी
+object_006	A garden gate	Un portail de jardin	La puerta de un jardín	Um portão de jardim	Ein Gartentor	Un cancello da giardino	बगीचे का फाटक
+object_007	A small wooden boat	Une petite barque	Una barquita de madera	Um barquinho de madeira	Ein kleines Holzboot	Una barchetta di legno	लकड़ी की छोटी नाव
+object_008	A cotton blanket	Une couverture en coton	Una manta de algodón	Uma manta de algodão	Eine Baumwolldecke	Una coperta di cotone	सूती कंबल
+object_009	A wicker basket	Un panier en osier	Una cesta de mimbre	Uma cesta de vime	Ein Weidenkorb	Un cesto di vimini	बेंत की टोकरी
+object_010	A round mirror	Un miroir rond	Un espejo redondo	Um espelho redondo	Ein runder Spiegel	Uno specchio rotondo	गोल आईना
+object_011	A striped sock	Une chaussette rayée	Un calcetín de rayas	Uma meia listrada	Eine gestreifte Socke	Un calzino a righe	धारीदार मोज़ा
+object_012	A teapot	Une théière	Una tetera	Um bule de chá	Eine Teekanne	Una teiera	चाय की केतली
+object_013	A brass bell	Une clochette en laiton	Una campanilla de latón	Um sino de latão	Eine Messingglocke	Una campanella di ottone	पीतल की घंटी
+object_014	A straw hat	Un chapeau de paille	Un sombrero de paja	Um chapéu de palha	Ein Strohhut	Un cappello di paglia	फूस की टोपी
+object_015	An open book	Un livre ouvert	Un libro abierto	Um livro aberto	Ein aufgeschlagenes Buch	Un libro aperto	खुली किताब
+object_016	A rocking chair	Un fauteuil à bascule	Una mecedora	Uma cadeira de balanço	Ein Schaukelstuhl	Una sedia a dondolo	झूलने वाली कुर्सी
+object_017	A glass vase	Un vase en verre	Un jarrón de cristal	Um vaso de vidro	Eine Glasvase	Un vaso di vetro	काँच का फूलदान
+object_018	A red kite	Un cerf-volant rouge	Una cometa roja	Uma pipa vermelha	Ein roter Papierdrachen	Un aquilone rosso	लाल पतंग
+object_019	A cushion	Un coussin	Un cojín	Uma almofada	Ein Kissen	Un cuscino	एक गद्दी
+object_020	A postcard	Une carte postale	Una postal	Um cartão-postal	Eine Postkarte	Una cartolina	एक पोस्टकार्ड
+object_021	A yellow pencil	Un crayon jaune	Un lápiz amarillo	Um lápis amarelo	Ein gelber Bleistift	Una matita gialla	पीली पेंसिल
+object_022	A watering can	Un arrosoir	Una regadera	Um regador	Eine Gießkanne	Un annaffiatoio	पौधों को पानी देने का झारा
+object_023	A silver spoon	Une cuillère en argent	Una cuchara de plata	Uma colher de prata	Ein Silberlöffel	Un cucchiaio d'argento	चाँदी का चम्मच
+object_024	A wooden spoon	Une cuillère en bois	Una cuchara de madera	Uma colher de pau	Ein Holzlöffel	Un cucchiaio di legno	लकड़ी का चम्मच
+object_025	A tiny button	Un petit bouton	Un botón diminuto	Um botão pequenino	Ein winziger Knopf	Un bottoncino	एक छोटा बटन
+object_026	A spool of thread	Une bobine de fil	Un carrete de hilo	Um carretel de linha	Eine Garnrolle	Un rocchetto di filo	धागे की रील
+object_027	A woolly scarf	Une écharpe en laine	Una bufanda de lana	Um cachecol de lã	Ein Wollschal	Una sciarpa di lana	ऊनी मफ़लर
+object_028	A toy train	Un petit train en bois	Un tren de juguete	Um trem de brinquedo	Eine Spielzeugeisenbahn	Un trenino giocattolo	खिलौने की रेलगाड़ी
+object_029	A blue mug	Une tasse bleue	Una taza azul	Uma caneca azul	Ein blauer Becher	Una tazza blu	नीला मग
+object_030	A picture frame	Un cadre photo	Un marco de fotos	Um porta-retrato	Ein Bilderrahmen	Una cornice	तस्वीर का फ़्रेम
+object_031	A pair of slippers	Une paire de chaussons	Unas zapatillas de casa	Um par de pantufas	Ein Paar Hausschuhe	Un paio di pantofole	मुलायम चप्पलें
+object_032	A white curtain	Un rideau blanc	Una cortina blanca	Uma cortina branca	Ein weißer Vorhang	Una tenda bianca	सफ़ेद परदा
+object_033	A lantern	Une lanterne	Un farol	Uma lanterna	Eine Laterne	Una lanterna	एक लालटेन
+object_034	A rolling pin	Un rouleau à pâtisserie	Un rodillo de cocina	Um rolo de massa	Ein Nudelholz	Un mattarello	एक बेलन
+object_035	A picnic rug	Une nappe de pique-nique	Una manta de pícnic	Uma toalha de piquenique	Eine Picknickdecke	Una coperta da picnic	पिकनिक की चादर
+object_036	A sketchbook	Un carnet de croquis	Un cuaderno de dibujo	Um caderno de desenho	Ein Skizzenbuch	Un album da disegno	चित्र बनाने की कॉपी
+object_037	A paintbrush	Un pinceau	Un pincel	Um pincel	Ein Pinsel	Un pennello	रंग भरने की कूची
+object_038	A guitar	Une guitare	Una guitarra	Um violão	Eine Gitarre	Una chitarra	एक गिटार
+object_039	A little drum	Un petit tambour	Un tamborcito	Um tamborzinho	Eine kleine Trommel	Un piccolo tamburo	छोटी ढोलक
+object_040	A piano	Un piano	Un piano	Um piano	Ein Klavier	Un pianoforte	एक पियानो
+object_041	A linen napkin	Une serviette en lin	Una servilleta de lino	Um guardanapo de linho	Eine Leinenserviette	Un tovagliolo di lino	सन का रूमाल
+object_042	A soap bubble	Une bulle de savon	Una pompa de jabón	Uma bolha de sabão	Eine Seifenblase	Una bolla di sapone	साबुन का बुलबुला
+object_043	A comb	Un peigne	Un peine	Um pente	Ein Kamm	Un pettine	एक कंघी
+object_044	A wooden stool	Un tabouret en bois	Un taburete de madera	Um banquinho de madeira	Ein Holzhocker	Uno sgabello di legno	लकड़ी का स्टूल
+object_045	A garden bench	Un banc de jardin	Un banco de jardín	Um banco de jardim	Eine Gartenbank	Una panchina da giardino	बगीचे की बेंच
+object_046	A red balloon	Un ballon rouge	Un globo rojo	Um balão vermelho	Ein roter Luftballon	Un palloncino rosso	लाल गुब्बारा
+object_047	A paper fan	Un éventail en papier	Un abanico de papel	Um leque de papel	Ein Papierfächer	Un ventaglio di carta	कागज़ का पंखा
+object_048	A canvas bag	Un sac en toile	Una bolsa de lona	Uma bolsa de lona	Eine Stofftasche	Una borsa di tela	कपड़े का थैला
+object_049	A chessboard	Un échiquier	Un tablero de ajedrez	Um tabuleiro de xadrez	Ein Schachbrett	Una scacchiera	शतरंज की बिसात
+object_050	A sandcastle	Un château de sable	Un castillo de arena	Um castelo de areia	Eine Sandburg	Un castello di sabbia	रेत का महल
+object_051	A bucket	Un seau	Un cubo	Um balde	Ein Eimer	Un secchiello	एक बाल्टी
+object_052	A sun hat	Un chapeau de soleil	Un sombrero de ala ancha	Um chapéu de sol	Ein Sonnenhut	Un cappello da sole	धूप की टोपी
+object_053	A deckchair	Un transat	Una tumbona	Uma espreguiçadeira	Ein Liegestuhl	Una sedia a sdraio	आराम से लेटने की कुर्सी
+object_054	A hammock	Un hamac	Una hamaca	Uma rede de descanso	Eine Hängematte	Un'amaca	कपड़े का झूला
+object_055	A wooden oar	Une rame en bois	Un remo de madera	Um remo de madeira	Ein Ruder aus Holz	Un remo di legno	लकड़ी का चप्पू
+object_056	A pair of mittens	Des moufles	Unas manoplas	Um par de luvas de lã	Ein Paar Fäustlinge	Un paio di muffole	ऊनी दस्ताने
+object_057	A postcard album	Un album de cartes postales	Un álbum de postales	Um álbum de cartões-postais	Ein Postkartenalbum	Un album di cartoline	पोस्टकार्ड का एल्बम
+object_058	A fountain pen	Un stylo plume	Una pluma estilográfica	Uma caneta-tinteiro	Ein Füller	Una penna stilografica	स्याही वाला पेन
+object_059	A lampshade	Un abat-jour	Una pantalla de lámpara	Uma cúpula de abajur	Ein Lampenschirm	Un paralume	लैंप का शेड
+object_060	A patchwork quilt	Un édredon en patchwork	Una colcha de retales	Uma colcha de retalhos	Eine Flickendecke	Una trapunta a riquadri	रंगीन टुकड़ों से बनी रजाई
+object_061	A saucer	Une soucoupe	Un platillo	Um pires	Eine Untertasse	Un piattino	एक तश्तरी
+object_062	A sugar bowl	Un sucrier	Un azucarero	Um açucareiro	Eine Zuckerdose	Una zuccheriera	चीनी का डिब्बा
+object_063	A milk jug	Un pot à lait	Una jarrita de leche	Uma leiteira	Ein Milchkännchen	Una lattiera	दूध का जग
+object_064	A fruit bowl	Une coupe à fruits	Un frutero	Uma fruteira	Eine Obstschale	Una fruttiera	फलों की टोकरी
+object_065	A green bottle	Une bouteille verte	Una botella verde	Uma garrafa verde	Eine grüne Flasche	Una bottiglia verde	हरी बोतल
+object_066	A jam jar	Un pot de confiture	Un tarro de mermelada	Um pote de geleia	Ein Marmeladenglas	Un vasetto di marmellata	जैम की बरनी
+object_067	A cork	Un bouchon de liège	Un tapón de corcho	Uma rolha	Ein Korken	Un tappo di sughero	कॉर्क का ढक्कन
+object_068	A copper pan	Une casserole en cuivre	Una cazuela de cobre	Uma panela de cobre	Ein Kupfertopf	Una pentola di rame	ताँबे की कड़ाही
+object_069	A striped apron	Un tablier rayé	Un delantal de rayas	Um avental listrado	Eine gestreifte Schürze	Un grembiule a righe	धारीदार एप्रन
+object_070	A mixing bowl	Un saladier	Un bol de cocina	Uma tigela de cozinha	Eine Rührschüssel	Una terrina	एक बड़ा कटोरा
+object_071	A cake tin	Un moule à gâteau	Un molde de bizcocho	Uma forma de bolo	Eine Kuchenform	Uno stampo per dolci	केक का साँचा
+object_072	An egg cup	Un coquetier	Una huevera	Um suporte para ovo	Ein Eierbecher	Un portauovo	अंडा रखने की प्याली
+object_073	A glass marble	Une bille en verre	Una canica de cristal	Uma bolinha de gude	Eine Glasmurmel	Una biglia di vetro	काँच की गोली
+object_074	A spinning top	Une toupie	Una peonza	Um pião	Ein Kreisel	Una trottola	एक लट्टू
+object_075	A teddy bear	Un ours en peluche	Un osito de peluche	Um ursinho de pelúcia	Ein Teddybär	Un orsacchiotto di peluche	खिलौने का भालू
+object_076	A rocking horse	Un cheval à bascule	Un caballito de madera	Um cavalinho de balanço	Ein Schaukelpferd	Un cavallo a dondolo	झूलने वाला घोड़ा
+object_077	A jigsaw piece	Une pièce de puzzle	Una pieza de puzle	Uma peça de quebra-cabeça	Ein Puzzleteil	Un pezzo di puzzle	पहेली का एक टुकड़ा
+object_078	A beach ball	Un ballon de plage	Una pelota de playa	Uma bola de praia	Ein Wasserball	Un pallone da spiaggia	समुद्र किनारे खेलने की गेंद
+object_079	A paper aeroplane	Un avion en papier	Un avión de papel	Um avião de papel	Ein Papierflieger	Un aeroplanino di carta	कागज़ का हवाई जहाज़
+object_080	A model ship	Une maquette de bateau	Una maqueta de barco	Uma miniatura de navio	Ein Modellschiff	Un modellino di nave	जहाज़ का छोटा मॉडल
+object_081	A kite string	Une ficelle de cerf-volant	El hilo de una cometa	Uma linha de pipa	Eine Drachenschnur	Il filo di un aquilone	पतंग की डोर
+object_082	A tennis racket	Une raquette de tennis	Una raqueta de tenis	Uma raquete de tênis	Ein Tennisschläger	Una racchetta da tennis	टेनिस का रैकेट
+object_083	A paddle	Une pagaie	Una pala de remo	Um remo de canoa	Ein Paddel	Una pagaia	नाव की पतवार
+object_084	A canoe	Un canoë	Una canoa	Uma canoa	Ein Kanu	Una canoa	एक डोंगी
+object_085	A sailboat	Un voilier	Un velero	Um veleiro	Ein Segelboot	Una barca a vela	पाल वाली नाव
+object_086	A blue sail	Une voile bleue	Una vela azul	Uma vela azul	Ein blaues Segel	Una vela blu	नीला पाल
+object_087	A hot air balloon	Une montgolfière	Un globo aerostático	Um balão de ar quente	Ein Heißluftballon	Una mongolfiera	गर्म हवा का गुब्बारा
+object_088	A telescope	Un télescope	Un telescopio	Um telescópio	Ein Fernrohr	Un telescopio	तारे देखने की दूरबीन
+object_089	A pair of binoculars	Des jumelles	Unos prismáticos	Um binóculo	Ein Fernglas	Un binocolo	एक दूरबीन
+object_090	A magnifying glass	Une loupe	Una lupa	Uma lupa	Eine Lupe	Una lente d'ingrandimento	आवर्धक शीशा
+object_091	A compass	Une boussole	Una brújula	Uma bússola	Ein Kompass	Una bussola	एक कंपास
+object_092	A globe	Un globe terrestre	Un globo terráqueo	Um globo terrestre	Ein Globus	Un mappamondo	पृथ्वी का ग्लोब
+object_093	A folded map	Une carte pliée	Un mapa doblado	Um mapa dobrado	Eine gefaltete Landkarte	Una mappa piegata	मुड़ा हुआ नक्शा
+object_094	A camera	Un appareil photo	Una cámara de fotos	Uma câmera fotográfica	Eine Kamera	Una macchina fotografica	एक कैमरा
+object_095	A bookmark	Un marque-page	Un marcapáginas	Um marcador de páginas	Ein Lesezeichen	Un segnalibro	किताब का बुकमार्क
+object_096	A paper lantern	Un lampion	Un farolillo de papel	Uma lanterna de papel	Ein Lampion	Una lanterna di carta	कागज़ की कंदील
+object_097	A music box	Une boîte à musique	Una caja de música	Uma caixinha de música	Eine Spieluhr	Un carillon	संगीत की डिबिया
+object_098	A tambourine	Un tambourin	Una pandereta	Um pandeiro	Ein Tamburin	Un tamburello	एक डफली
+object_099	A violin	Un violon	Un violín	Um violino	Eine Geige	Un violino	एक वायलिन
+object_100	A silver flute	Une flûte argentée	Una flauta de plata	Uma flauta prateada	Eine silberne Flöte	Un flauto d'argento	चाँदी की बाँसुरी
+object_101	A harp	Une harpe	Un arpa	Uma harpa	Eine Harfe	Un'arpa	एक वीणा
+object_102	A hair ribbon	Un ruban pour les cheveux	Un lazo para el pelo	Uma fita de cabelo	Ein Haarband	Un nastro per capelli	बालों का रिबन
+object_103	A straw basket	Une corbeille de paille	Una cesta de paja	Uma cesta de palha	Ein Strohkorb	Un cestino di paglia	तिनकों की टोकरी
+object_104	A coat hanger	Un cintre	Una percha	Um cabide	Ein Kleiderbügel	Una gruccia	कपड़ों का हैंगर
+object_105	A pair of sandals	Des sandales	Unas sandalias	Um par de sandálias	Ein Paar Sandalen	Un paio di sandali	एक जोड़ी सैंडल
+object_106	A knitted jumper	Un pull en tricot	Un jersey de punto	Um suéter de tricô	Ein Strickpullover	Un maglione di lana	बुना हुआ स्वेटर
+object_107	A sun umbrella	Un parasol	Una sombrilla	Um guarda-sol	Ein Sonnenschirm	Un ombrellone	धूप की छतरी
+object_108	A rocking cradle	Un berceau à bascule	Una cuna mecedora	Um berço de balanço	Eine Wiege	Una culla a dondolo	झूलता पालना
+object_109	A floor lamp	Un lampadaire	Una lámpara de pie	Uma luminária de chão	Eine Stehlampe	Una lampada da terra	लंबा लैंप
+object_110	A round table	Une table ronde	Una mesa redonda	Uma mesa redonda	Ein runder Tisch	Un tavolo rotondo	गोल मेज़
+object_111	A bookshelf	Une étagère de livres	Una estantería de libros	Uma estante de livros	Ein Bücherregal	Uno scaffale di libri	किताबों की अलमारी
+object_112	An armchair	Un fauteuil	Un sillón	Uma poltrona	Ein Sessel	Una poltrona	एक आरामकुर्सी
+object_113	A striped rug	Un tapis rayé	Una alfombra de rayas	Um tapete listrado	Ein gestreifter Teppich	Un tappeto a righe	धारीदार गलीचा
+object_114	A flowerpot	Un pot de fleurs	Una maceta	Um vaso de flores	Ein Blumentopf	Un vaso di fiori	फूलों का गमला
+object_115	A bird bath	Un abreuvoir à oiseaux	Un bebedero para pájaros	Um bebedouro de pássaros	Eine Vogeltränke	Una vaschetta per gli uccelli	चिड़ियों के पानी का कटोरा
+object_116	A birdhouse	Un nichoir	Una casita para pájaros	Uma casinha de passarinho	Ein Vogelhäuschen	Una casetta per gli uccelli	चिड़िया का छोटा घर
+object_117	A wind chime	Un carillon à vent	Un carrillón de viento	Um sino dos ventos	Ein Windspiel	Delle campanelle al vento	हवा में बजती घंटियाँ
+object_118	A weather vane	Une girouette	Una veleta	Um cata-vento	Eine Wetterfahne	Una banderuola	हवा की दिशा बताने वाला तीर
+object_119	A window box	Une jardinière	Una jardinera en la ventana	Uma floreira na janela	Ein Blumenkasten am Fenster	Una fioriera alla finestra	खिड़की पर फूलों की क्यारी
+object_120	A garden swing	Une balançoire	Un columpio de jardín	Um balanço de jardim	Eine Gartenschaukel	Un'altalena in giardino	बगीचे का झूला
+object_121	A wooden wheel	Une roue en bois	Una rueda de madera	Uma roda de madeira	Ein Holzrad	Una ruota di legno	लकड़ी का पहिया
+object_122	A clay pot	Un pot en terre cuite	Una vasija de barro	Um pote de barro	Ein Tontopf	Un vaso di terracotta	मिट्टी का घड़ा
+object_123	A sundial	Un cadran solaire	Un reloj de sol	Um relógio de sol	Eine Sonnenuhr	Una meridiana	धूप घड़ी
+object_124	A porcelain plate	Une assiette en porcelaine	Un plato de porcelana	Um prato de porcelana	Ein Porzellanteller	Un piatto di porcellana	चीनी मिट्टी की प्लेट
+object_125	A yellow towel	Une serviette jaune	Una toalla amarilla	Uma toalha amarela	Ein gelbes Handtuch	Un asciugamano giallo	पीला तौलिया
+nature_001	A sunflower	Un tournesol	Un girasol	Um girassol	Eine Sonnenblume	Un girasole	सूरजमुखी का फूल
+nature_002	A feather	Une plume	Una pluma	Uma pena	Eine Feder	Una piuma	एक पंख
+nature_003	A cloud	Un nuage	Una nube	Uma nuvem	Eine Wolke	Una nuvola	एक बादल
+nature_004	A smooth pebble	Un galet lisse	Un guijarro redondeado	Uma pedrinha lisa	Ein glatter Kieselstein	Un ciottolo liscio	चिकना कंकड़
+nature_005	A maple leaf	Une feuille d'érable	Una hoja de arce	Uma folha de bordo	Ein Ahornblatt	Una foglia d'acero	मेपल का पत्ता
+nature_006	A pine cone	Une pomme de pin	Una piña de pino	Uma pinha	Ein Kiefernzapfen	Una pigna	चीड़ का शंकु
+nature_007	A fern	Une fougère	Un helecho	Uma samambaia	Ein Farn	Una felce	फ़र्न का पौधा
+nature_008	A daisy	Une marguerite	Una margarita	Uma margarida	Ein Gänseblümchen	Una margherita	गुलबहार का फूल
+nature_009	A tall oak	Un grand chêne	Un roble alto	Um carvalho alto	Eine hohe Eiche	Una quercia alta	बलूत का ऊँचा पेड़
+nature_010	A weeping willow	Un saule pleureur	Un sauce llorón	Um salgueiro-chorão	Eine Trauerweide	Un salice piangente	झुकी डालियों वाला विलो
+nature_011	A birch tree	Un bouleau	Un abedul	Uma bétula	Eine Birke	Una betulla	भोजपत्र का पेड़
+nature_012	A cedar	Un cèdre	Un cedro	Um cedro	Eine Zeder	Un cedro	एक देवदार
+nature_013	A chestnut tree	Un châtaignier	Un castaño	Uma castanheira	Ein Kastanienbaum	Un castagno	शाहबलूत का पेड़
+nature_014	An olive tree	Un olivier	Un olivo	Uma oliveira	Ein Olivenbaum	Un ulivo	जैतून का पेड़
+nature_015	A palm tree	Un palmier	Una palmera	Uma palmeira	Eine Palme	Una palma	एक ताड़ का पेड़
+nature_016	An apple tree	Un pommier	Un manzano	Uma macieira	Ein Apfelbaum	Un melo	सेब का पेड़
+nature_017	Cherry blossom	Des fleurs de cerisier	Flores de cerezo	Flores de cerejeira	Kirschblüten	Fiori di ciliegio	चेरी के फूल
+nature_018	An orange tree	Un oranger	Un naranjo	Uma laranjeira	Ein Orangenbaum	Un arancio	संतरे का पेड़
+nature_019	A magnolia	Un magnolia	Una magnolia	Uma magnólia	Eine Magnolie	Una magnolia	चंपा का फूल
+nature_020	A fig tree	Un figuier	Una higuera	Uma figueira	Ein Feigenbaum	Un fico	अंजीर का पेड़
+nature_021	A pine tree	Un pin	Un pino	Um pinheiro	Eine Kiefer	Un pino	चीड़ का पेड़
+nature_022	A silver fir	Un sapin blanc	Un abeto blanco	Um abeto prateado	Eine Weißtanne	Un abete bianco	सिल्वर फ़र का पेड़
+nature_023	A redwood	Un séquoia	Una secuoya	Uma sequoia	Ein Mammutbaum	Una sequoia	विशाल रेडवुड का पेड़
+nature_024	A beech tree	Un hêtre	Un haya	Uma faia	Eine Buche	Un faggio	बीच का पेड़
+nature_025	A cypress	Un cyprès	Un ciprés	Um cipreste	Eine Zypresse	Un cipresso	सरू का पेड़
+nature_026	A poplar	Un peuplier	Un álamo	Um álamo	Eine Pappel	Un pioppo	पॉपलर का पेड़
+nature_027	A lemon tree	Un citronnier	Un limonero	Um limoeiro	Ein Zitronenbaum	Un albero di limoni	नींबू का पेड़
+nature_028	A lilac bush	Un lilas	Un arbusto de lilas	Um arbusto de lilases	Ein Fliederbusch	Un cespuglio di lillà	बकाइन की झाड़ी
+nature_029	A climbing rose	Un rosier grimpant	Un rosal trepador	Uma roseira trepadeira	Eine Kletterrose	Una rosa rampicante	गुलाब की बेल
+nature_030	White jasmine	Du jasmin blanc	Jazmín blanco	Jasmim branco	Weißer Jasmin	Gelsomino bianco	सफ़ेद चमेली
+nature_031	A purple iris	Un iris violet	Un lirio morado	Uma íris roxa	Eine violette Schwertlilie	Un iris viola	बैंगनी आइरिस
+nature_032	A dandelion	Un pissenlit	Un diente de león	Um dente-de-leão	Ein Löwenzahn	Un dente di leone	सिंहपर्णी का फूल
+nature_033	A yellow tulip	Une tulipe jaune	Un tulipán amarillo	Uma tulipa amarela	Eine gelbe Tulpe	Un tulipano giallo	पीला ट्यूलिप
+nature_034	A poppy	Un coquelicot	Una amapola	Uma papoula	Eine Mohnblume	Un papavero	पोस्त का फूल
+nature_035	A daffodil	Une jonquille	Un narciso	Um narciso	Eine Narzisse	Un narciso	नरगिस का फूल
+nature_036	A bluebell	Une jacinthe des bois	Una campanilla azul	Uma campânula azul	Ein blaues Glockenblümchen	Una campanula azzurra	नीली घंटी जैसा फूल
+nature_037	A violet	Une violette	Una violeta	Uma violeta	Ein Veilchen	Una violetta	बनफ़शा का फूल
+nature_038	A pink peony	Une pivoine rose	Una peonía rosa	Uma peônia rosa	Eine rosa Pfingstrose	Una peonia rosa	गुलाबी पियोनी
+nature_039	A water lily	Un nénuphar	Un nenúfar	Uma vitória-régia	Eine Seerose	Una ninfea	एक कुमुदिनी
+nature_040	A lotus flower	Une fleur de lotus	Una flor de loto	Uma flor de lótus	Eine Lotusblüte	Un fiore di loto	कमल का फूल
+nature_041	A buttercup	Un bouton d'or	Un botón de oro	Um botão-de-ouro	Eine Butterblume	Un ranuncolo	पीला बटरकप
+nature_042	A snowdrop	Un perce-neige	Una campanilla de invierno	Uma flor de inverno	Ein Schneeglöckchen	Un bucaneve	बर्फ़ जैसा सफ़ेद फूल
+nature_043	A primrose	Une primevère	Una prímula	Uma prímula	Eine Primel	Una primula	बसंत का पहला फूल
+nature_044	A hydrangea	Un hortensia	Una hortensia	Uma hortênsia	Eine Hortensie	Un'ortensia	हाइड्रेंजिया का गुच्छा
+nature_045	A sprig of lavender	Un brin de lavande	Una ramita de lavanda	Um ramo de lavanda	Ein Lavendelzweig	Un rametto di lavanda	लैवेंडर की टहनी
+nature_046	A cornflower	Un bleuet	Un aciano	Uma centáurea azul	Eine Kornblume	Un fiordaliso	नीला कॉर्नफ़्लावर
+nature_047	A white orchid	Une orchidée blanche	Una orquídea blanca	Uma orquídea branca	Eine weiße Orchidee	Un'orchidea bianca	सफ़ेद ऑर्किड
+nature_048	A geranium	Un géranium	Un geranio	Um gerânio	Eine Geranie	Un geranio	जेरेनियम का फूल
+nature_049	A pansy	Une pensée violette	Un pensamiento violeta	Um amor-perfeito	Ein Stiefmütterchen	Una viola del pensiero	पैंज़ी का फूल
+nature_050	A pink camellia	Un camélia rose	Una camelia rosa	Uma camélia rosa	Eine rosa Kamelie	Una camelia rosa	गुलाबी कैमेलिया
+nature_051	A marigold	Un œillet d'Inde	Una caléndula	Uma calêndula	Eine Ringelblume	Una calendula	गेंदे का फूल
+nature_052	A hibiscus flower	Une fleur d'hibiscus	Una flor de hibisco	Uma flor de hibisco	Eine Hibiskusblüte	Un fiore di ibisco	गुड़हल का फूल
+nature_053	A crocus	Un crocus	Una flor de azafrán	Uma flor de açafrão	Ein Krokus	Un croco	केसर का फूल
+nature_054	A blue forget-me-not	Un myosotis bleu	Un nomeolvides azul	Um miosótis azul	Ein blaues Vergissmeinnicht	Un nontiscordardimé azzurro	छोटे नीले फूल
+nature_055	A sprig of mint	Un brin de menthe	Una ramita de menta	Um raminho de hortelã	Ein Minzzweig	Un rametto di menta	पुदीने की टहनी
+nature_056	A basil leaf	Une feuille de basilic	Una hoja de albahaca	Uma folha de manjericão	Ein Basilikumblatt	Una foglia di basilico	तुलसी का पत्ता
+nature_057	A sprig of thyme	Une branche de thym	Una ramita de tomillo	Um ramo de tomilho	Ein Zweig Thymian	Un rametto di timo	थाइम की टहनी
+nature_058	Rosemary	Du romarin	Romero	Alecrim	Rosmarin	Rosmarino	रोज़मेरी
+nature_059	A clover leaf	Une feuille de trèfle	Una hoja de trébol	Uma folha de trevo	Ein Kleeblatt	Una foglia di trifoglio	तिपतिया घास का पत्ता
+nature_060	A blade of grass	Un brin d'herbe	Una brizna de hierba	Uma folha de grama	Ein Grashalm	Un filo d'erba	घास का तिनका
+nature_061	An ear of wheat	Un épi de blé	Una espiga de trigo	Uma espiga de trigo	Eine Weizenähre	Una spiga di grano	गेहूँ की बाली
+nature_062	A bamboo stem	Une tige de bambou	Una caña de bambú	Um caule de bambu	Ein Bambushalm	Una canna di bambù	बाँस का तना
+nature_063	A reed	Un roseau	Un junco	Um junco	Ein Schilfrohr	Una canna di palude	एक सरकंडा
+nature_064	Green moss	De la mousse verte	Musgo verde	Musgo verde	Grünes Moos	Muschio verde	हरी काई
+nature_065	A trail of ivy	Une branche de lierre	Una rama de hiedra	Um ramo de hera	Eine Efeuranke	Un tralcio d'edera	आइवी की लता
+nature_066	A vine leaf	Une feuille de vigne	Una hoja de parra	Uma folha de parreira	Ein Weinblatt	Una foglia di vite	अंगूर का पत्ता
+nature_067	A seedling	Une jeune pousse	Un brote tierno	Um brotinho	Ein Keimling	Un germoglio	एक नन्हा अंकुर
+nature_068	A flower bud	Un bouton de fleur	Un capullo de flor	Um botão de flor	Eine Blütenknospe	Un bocciolo	फूल की कली
+nature_069	A pink petal	Un pétale rose	Un pétalo rosa	Uma pétala rosa	Ein rosa Blütenblatt	Un petalo rosa	गुलाबी पंखुड़ी
+nature_070	A little acorn	Un petit gland	Una pequeña bellota	Uma bolota de carvalho	Eine kleine Eichel	Una piccola ghianda	बलूत का छोटा फल
+nature_071	A sycamore seed	Une graine d'érable	Una semilla de arce	Uma semente de bordo	Ein Ahornsamen	Un seme d'acero	मेपल का बीज
+nature_072	A handful of seeds	Une poignée de graines	Un puñado de semillas	Um punhado de sementes	Eine Handvoll Samen	Una manciata di semi	मुट्ठी भर बीज
+nature_073	A piece of bark	Un morceau d'écorce	Un trozo de corteza	Um pedaço de casca de árvore	Ein Stück Baumrinde	Un pezzo di corteccia	पेड़ की छाल का टुकड़ा
+nature_074	A curved branch	Une branche courbée	Una rama curva	Um galho curvo	Ein gebogener Ast	Un ramo curvo	मुड़ी हुई डाल
+nature_075	A hollow tree	Un arbre creux	Un árbol hueco	Uma árvore oca	Ein hohler Baum	Un albero cavo	खोखला पेड़
+nature_076	An autumn leaf	Une feuille d'automne	Una hoja de otoño	Uma folha de outono	Ein Herbstblatt	Una foglia autunnale	पतझड़ का पत्ता
+nature_077	A seashell	Un coquillage	Una concha de mar	Uma concha do mar	Eine Muschel	Una conchiglia	समुद्री सीपी
+nature_078	A spiral shell	Une coquille en spirale	Una caracola	Uma concha em espiral	Ein Schneckenhaus	Una conchiglia a spirale	घुमावदार शंख
+nature_079	A piece of driftwood	Un morceau de bois flotté	Un trozo de madera a la deriva	Um pedaço de madeira flutuando	Ein Stück Treibholz	Un legnetto portato dal mare	पानी में बहती लकड़ी
+nature_080	Green seaweed	Des algues vertes	Algas verdes	Algas verdes	Grüne Algen	Alghe verdi	हरी समुद्री घास
+nature_081	A drop of dew	Une goutte de rosée	Una gota de rocío	Uma gota de orvalho	Ein Tautropfen	Una goccia di rugiada	ओस की बूँद
+nature_082	A snowflake	Un flocon de neige	Un copo de nieve	Um floco de neve	Eine Schneeflocke	Un fiocco di neve	बर्फ़ का फाहा
+nature_083	A raindrop	Une goutte de pluie	Una gota de lluvia	Uma gota de chuva	Ein Regentropfen	Una goccia di pioggia	बारिश की बूँद
+nature_084	A rainbow	Un arc-en-ciel	Un arcoíris	Um arco-íris	Ein Regenbogen	Un arcobaleno	एक इंद्रधनुष
+nature_085	A crescent moon	Un croissant de lune	La luna creciente	Uma lua crescente	Eine Mondsichel	Una falce di luna	पतला सा चाँद
+nature_086	A bright star	Une étoile brillante	Una estrella brillante	Uma estrela brilhante	Ein heller Stern	Una stella luminosa	एक चमकीला तारा
+nature_087	A ray of sunlight	Un rayon de soleil	Un rayo de sol	Um raio de sol	Ein Sonnenstrahl	Un raggio di sole	सूरज की किरण
+nature_088	Soft morning mist	Une légère brume matinale	Una suave niebla matinal	Uma névoa suave pela manhã	Zarter Morgennebel	Una leggera foschia mattutina	सुबह की हल्की धुंध
+nature_089	A ripple on the water	Une ride à la surface de l'eau	Una onda en el agua	Uma ondulação na água	Eine Welle auf dem Wasser	Un'increspatura sull'acqua	पानी में हल्की लहर
+nature_090	Sea foam	De l'écume	Espuma de mar	Espuma do mar	Meeresschaum	La schiuma del mare	समुद्र का झाग
+nature_091	A small wave	Une petite vague	Una pequeña ola	Uma pequena onda	Eine kleine Welle	Una piccola onda	एक छोटी लहर
+nature_092	A shallow pool	Une flaque d'eau	Un charco de agua	Uma poça de água	Eine flache Pfütze	Una pozza d'acqua	पानी का उथला गड्ढा
+nature_093	A sunbeam on a leaf	Un rayon de soleil sur une feuille	Un rayo de sol sobre una hoja	Um raio de sol numa folha	Ein Sonnenstrahl auf einem Blatt	Un raggio di sole su una foglia	पत्ते पर धूप की किरण
+nature_094	A ring of mushrooms	Un cercle de champignons	Un círculo de setas	Um círculo de cogumelos	Ein Kreis aus Pilzen	Un cerchio di funghi	गोल घेरे में उगे मशरूम
+nature_095	A tree stump	Une souche d'arbre	Un tocón	Um toco de árvore	Ein Baumstumpf	Un ceppo d'albero	पेड़ का ठूँठ
+nature_096	A cluster of berries	Une grappe de baies	Un racimo de bayas	Um cacho de frutinhas	Eine Rispe mit Beeren	Un grappolo di bacche	जामुन का गुच्छा
+nature_097	A tuft of heather	Une touffe de bruyère	Una mata de brezo	Um ramo de urze	Ein Büschel Heidekraut	Un ciuffo di erica	हीदर की झाड़ी
+nature_098	A mossy stone	Une pierre couverte de mousse	Una piedra cubierta de musgo	Uma pedra coberta de musgo	Ein bemooster Stein	Un sasso coperto di muschio	काई लगा पत्थर
+nature_099	A sprig of holly	Une branche de houx	Una ramita de acebo	Um ramo de azevinho	Ein Zweig Stechpalme	Un rametto di agrifoglio	हॉली की टहनी
+nature_100	A bunch of wildflowers	Un bouquet de fleurs sauvages	Un ramo de flores silvestres	Um buquê de flores do campo	Ein Strauß Wildblumen	Un mazzo di fiori di campo	जंगली फूलों का गुलदस्ता
+landscape_001	A sandy beach	Une plage de sable	Una playa de arena	Uma praia de areia	Ein Sandstrand	Una spiaggia di sabbia	रेतीला समुद्र तट
+landscape_002	A mountain	Une montagne	Una montaña	Uma montanha	Ein Berg	Una montagna	एक पहाड़
+landscape_003	A green meadow	Une prairie verdoyante	Un prado verde	Um campo verde	Eine grüne Wiese	Un prato verde	हरा घास का मैदान
+landscape_004	A stone bridge	Un pont en pierre	Un puente de piedra	Uma ponte de pedra	Eine Steinbrücke	Un ponte di pietra	पत्थर का पुल
+landscape_005	A lighthouse	Un phare	Un faro	Um farol	Ein Leuchtturm	Un faro	एक प्रकाश स्तंभ
+landscape_006	A quiet bay	Une baie tranquille	Una bahía tranquila	Uma baía tranquila	Eine stille Bucht	Una baia tranquilla	शांत खाड़ी
+landscape_007	A winding river	Une rivière sinueuse	Un río sinuoso	Um rio cheio de curvas	Ein gewundener Fluss	Un fiume sinuoso	बलखाती नदी
+landscape_008	A still lake	Un lac paisible	Un lago en calma	Um lago sereno	Ein ruhiger See	Un lago calmo	शांत झील
+landscape_009	A forest path	Un sentier en forêt	Un sendero en el bosque	Uma trilha na floresta	Ein Waldweg	Un sentiero nel bosco	जंगल की पगडंडी
+landscape_010	A hillside	Une colline	La ladera de una colina	A encosta de uma colina	Ein Hügelhang	Il fianco di una collina	पहाड़ी की ढलान
+landscape_011	A valley in the mist	Une vallée dans la brume	Un valle entre la niebla	Um vale na neblina	Ein Tal im Nebel	Una valle nella nebbia	धुंध में ढकी घाटी
+landscape_012	A field of flowers	Un champ de fleurs	Un campo de flores	Um campo de flores	Ein Blumenfeld	Un campo di fiori	फूलों का खेत
+landscape_013	A lavender field	Un champ de lavande	Un campo de lavanda	Um campo de lavanda	Ein Lavendelfeld	Un campo di lavanda	लैवेंडर का खेत
+landscape_014	Rolling hills	Des collines ondulantes	Colinas onduladas	Colinas onduladas	Sanfte Hügel	Dolci colline	लहरदार पहाड़ियाँ
+landscape_015	A woodland clearing	Une clairière	Un claro en el bosque	Uma clareira na mata	Eine Waldlichtung	Una radura nel bosco	जंगल में खुली जगह
+landscape_016	A grove of trees	Un bosquet	Una arboleda	Um bosque	Ein kleiner Hain	Un boschetto	पेड़ों का झुरमुट
+landscape_017	A pine forest	Une forêt de pins	Un pinar	Um pinheiral	Ein Kiefernwald	Una pineta	चीड़ का जंगल
+landscape_018	A row of poplars	Une rangée de peupliers	Una hilera de álamos	Uma fileira de álamos	Eine Reihe Pappeln	Un filare di pioppi	पॉपलर के पेड़ों की कतार
+landscape_019	A woodland pond	Un étang en forêt	Un estanque en el bosque	Uma lagoa na mata	Ein Waldteich	Uno stagno nel bosco	जंगल में तालाब
+landscape_020	A mountain stream	Un ruisseau de montagne	Un arroyo de montaña	Um riacho na montanha	Ein Bergbach	Un ruscello di montagna	पहाड़ी धारा
+landscape_021	A little waterfall	Une petite cascade	Una pequeña cascada	Uma pequena cachoeira	Ein kleiner Wasserfall	Una piccola cascata	छोटा सा झरना
+landscape_022	A spring in the woods	Une source dans les bois	Un manantial en el bosque	Uma nascente na floresta	Eine Quelle im Wald	Una sorgente nel bosco	जंगल में पानी का सोता
+landscape_023	A riverbank	Une berge	La orilla de un río	A margem de um rio	Ein Flussufer	La riva di un fiume	नदी का किनारा
+landscape_024	A grassy slope	Une pente herbeuse	Una ladera cubierta de hierba	Uma encosta gramada	Ein begraster Hang	Un pendio erboso	घास वाली ढलान
+landscape_025	A shaded lane	Un chemin ombragé	Un camino a la sombra	Um caminho sombreado	Ein schattiger Weg	Un vialetto ombreggiato	छायादार रास्ता
+landscape_026	A country road	Une route de campagne	Una carretera rural	Uma estrada de terra	Eine Landstraße	Una strada di campagna	गाँव की सड़क
+landscape_027	A stone wall	Un muret en pierre	Un muro de piedra	Um muro de pedra	Eine Steinmauer	Un muretto di pietra	पत्थर की दीवार
+landscape_028	A vineyard	Un vignoble	Un viñedo	Um vinhedo	Ein Weinberg	Un vigneto	अंगूर का बाग़
+landscape_029	An orchard	Un verger	Un huerto de frutales	Um pomar	Ein Obstgarten	Un frutteto	फलों का बाग़
+landscape_030	A wheat field	Un champ de blé	Un campo de trigo	Um campo de trigo	Ein Weizenfeld	Un campo di grano	गेहूँ का खेत
+landscape_031	A haystack	Une meule de foin	Un montón de heno	Uma pilha de feno	Ein Heuhaufen	Un covone di fieno	सूखी घास का ढेर
+landscape_032	An open pasture	Un grand pâturage	Un pastizal abierto	Um pasto aberto	Eine weite Weide	Un ampio pascolo	खुला चरागाह
+landscape_033	A windmill	Un moulin à vent	Un molino de viento	Um moinho de vento	Eine Windmühle	Un mulino a vento	एक पवनचक्की
+landscape_034	A watermill	Un moulin à eau	Un molino de agua	Um moinho de água	Eine Wassermühle	Un mulino ad acqua	एक पनचक्की
+landscape_035	A wooden footbridge	Une passerelle en bois	Una pasarela de madera	Uma passarela de madeira	Eine kleine Holzbrücke	Una passerella di legno	लकड़ी का छोटा पुल
+landscape_036	A towpath	Un chemin de halage	Un camino junto al canal	Um caminho à beira do canal	Ein Weg am Kanal	Un sentiero lungo il canale	नहर के किनारे का रास्ता
+landscape_037	A canal	Un canal	Un canal	Um canal	Ein Kanal	Un canale	एक नहर
+landscape_038	A sheltered harbour	Un port abrité	Un puerto resguardado	Um porto abrigado	Ein geschützter Hafen	Un porto riparato	शांत बंदरगाह
+landscape_039	A wooden jetty	Un ponton en bois	Un embarcadero de madera	Um píer de madeira	Ein Holzsteg	Un pontile di legno	लकड़ी का घाट
+landscape_040	A pebbly shore	Une plage de galets	Una playa de guijarros	Uma praia de pedrinhas	Ein Kiesstrand	Una spiaggia di ciottoli	कंकड़ वाला किनारा
+landscape_041	A sand dune	Une dune de sable	Una duna de arena	Uma duna de areia	Eine Sanddüne	Una duna di sabbia	रेत का टीला
+landscape_042	An island	Une île	Una isla	Uma ilha	Eine Insel	Un'isola	एक द्वीप
+landscape_043	A coral reef	Un récif de corail	Un arrecife de coral	Um recife de coral	Ein Korallenriff	Una barriera corallina	मूँगे की चट्टान
+landscape_044	A turquoise lagoon	Un lagon turquoise	Una laguna turquesa	Uma lagoa azul-turquesa	Eine türkisfarbene Lagune	Una laguna turchese	फ़िरोज़ी पानी की झील
+landscape_045	A palm grove	Une palmeraie	Un palmeral	Um bosque de palmeiras	Ein Palmenhain	Un palmeto	ताड़ के पेड़ों का झुरमुट
+landscape_046	A rocky cove	Une crique rocheuse	Una cala rocosa	Uma enseada rochosa	Eine felsige Bucht	Una caletta rocciosa	चट्टानों से घिरी खाड़ी
+landscape_047	A line of fishing boats	Une rangée de bateaux de pêche	Una fila de barcos de pesca	Uma fileira de barcos de pesca	Eine Reihe Fischerboote	Una fila di barche da pesca	मछुआरों की नावों की कतार
+landscape_048	The sea at sunset	La mer au coucher du soleil	El mar al atardecer	O mar ao pôr do sol	Das Meer bei Sonnenuntergang	Il mare al tramonto	सूर्यास्त के समय समुद्र
+landscape_049	A distant headland	Un cap au loin	Un cabo a lo lejos	Um cabo ao longe	Ein Kap in der Ferne	Un promontorio lontano	दूर दिखता चट्टानी किनारा
+landscape_050	A stretch of golden sand	Une étendue de sable doré	Una franja de arena dorada	Uma faixa de areia dourada	Ein Streifen goldener Sand	Una distesa di sabbia dorata	सुनहरी रेत की पट्टी
+landscape_051	A rock pool	Une petite mare entre les rochers	Una poza entre las rocas	Uma piscina natural entre as pedras	Ein Wasserbecken zwischen Felsen	Una pozza tra gli scogli	चट्टानों के बीच पानी का कुंड
+landscape_052	A blue horizon	Un horizon bleu	Un horizonte azul	Um horizonte azul	Ein blauer Horizont	Un orizzonte azzurro	नीला क्षितिज
+landscape_053	A snowy peak	Un sommet enneigé	Una cumbre nevada	Um pico nevado	Ein verschneiter Gipfel	Una cima innevata	बर्फ़ से ढकी चोटी
+landscape_054	A mountain pass	Un col de montagne	Un puerto de montaña	Uma passagem entre montanhas	Ein Bergpass	Un passo di montagna	पहाड़ी दर्रा
+landscape_055	A mountain lake	Un lac de montagne	Un lago de montaña	Um lago na montanha	Ein Bergsee	Un lago di montagna	पहाड़ों में झील
+landscape_056	A high plateau	Un haut plateau	Una meseta elevada	Um planalto	Eine Hochebene	Un altopiano	ऊँचा पठार
+landscape_057	A snowy forest	Une forêt enneigée	Un bosque nevado	Uma floresta nevada	Ein verschneiter Wald	Un bosco innevato	बर्फ़ से ढका जंगल
+landscape_058	A hillside village	Un village à flanc de colline	Un pueblo en la ladera	Uma vila na encosta	Ein Dorf am Hang	Un paese in collina	पहाड़ी पर बसा गाँव
+landscape_059	A field at dawn	Un champ à l'aube	Un campo al amanecer	Um campo ao amanhecer	Ein Feld im Morgengrauen	Un campo all'alba	भोर में एक खेत
+landscape_060	A path through the ferns	Un sentier parmi les fougères	Un sendero entre helechos	Uma trilha entre samambaias	Ein Pfad zwischen Farnen	Un sentiero tra le felci	फ़र्न के बीच पगडंडी
+landscape_061	A valley of wildflowers	Une vallée de fleurs sauvages	Un valle de flores silvestres	Um vale de flores silvestres	Ein Tal voller Wildblumen	Una valle di fiori selvatici	जंगली फूलों की घाटी
+landscape_062	A bamboo forest	Une forêt de bambous	Un bosque de bambú	Um bambuzal	Ein Bambuswald	Un bosco di bambù	बाँस का जंगल
+landscape_063	A sandy trail	Un chemin de sable	Un camino de arena	Uma trilha de areia	Ein sandiger Pfad	Un sentiero sabbioso	रेतीला रास्ता
+landscape_064	A patch of reeds	Une roselière	Un juncal	Um grupo de juncos	Ein Schilfgürtel	Un canneto	सरकंडों का झुरमुट
+landscape_065	A bend in the river	Un méandre	Un meandro del río	Uma curva do rio	Eine Flussbiegung	Un'ansa del fiume	नदी का मोड़
+landscape_066	A small sandbank	Un petit banc de sable	Un pequeño banco de arena	Um pequeno banco de areia	Eine kleine Sandbank	Un piccolo banco di sabbia	रेत की छोटी पट्टी
+landscape_067	A field of sunflowers	Un champ de tournesols	Un campo de girasoles	Um campo de girassóis	Ein Sonnenblumenfeld	Un campo di girasoli	सूरजमुखी का खेत
+landscape_068	An olive grove	Une oliveraie	Un olivar	Um olival	Ein Olivenhain	Un uliveto	जैतून का बाग़
+landscape_069	A desert oasis	Une oasis dans le désert	Un oasis en el desierto	Um oásis no deserto	Eine Oase in der Wüste	Un'oasi nel deserto	रेगिस्तान में नखलिस्तान
+landscape_070	A long hedgerow	Une longue haie	Un seto largo	Uma longa cerca viva	Eine lange Hecke	Una lunga siepe	झाड़ियों की लंबी बाड़
+landscape_071	A meadow in bloom	Une prairie fleurie	Un prado en flor	Um prado florido	Eine blühende Wiese	Un prato fiorito	फूलों से भरा मैदान
+landscape_072	A lake in moonlight	Un lac au clair de lune	Un lago a la luz de la luna	Um lago ao luar	Ein See im Mondlicht	Un lago al chiaro di luna	चाँदनी में झील
+landscape_073	A starry sky	Un ciel étoilé	Un cielo estrellado	Um céu estrelado	Ein Sternenhimmel	Un cielo stellato	तारों भरा आसमान
+landscape_074	A line of clouds	Une rangée de nuages	Una fila de nubes	Uma fileira de nuvens	Eine Reihe Wolken	Una fila di nuvole	बादलों की कतार
+landscape_075	A garden in the snow	Un jardin sous la neige	Un jardín nevado	Um jardim coberto de neve	Ein Garten im Schnee	Un giardino sotto la neve	बर्फ़ से ढका बगीचा
+animal_001	A rabbit	Un lapin	Un conejo	Um coelho	Ein Kaninchen	Un coniglio	एक खरगोश
+animal_002	A kitten	Un chaton	Un gatito	Um gatinho	Ein Kätzchen	Un gattino	बिल्ली का बच्चा
+animal_003	A little dog	Un petit chien	Un perro pequeño	Um cachorrinho	Ein kleiner Hund	Un cagnolino	छोटा कुत्ता
+animal_004	A pony	Un poney	Un poni	Um pônei	Ein Pony	Un pony	एक टट्टू
+animal_005	A donkey	Un âne	Un burro	Um burrinho	Ein Esel	Un asino	एक गधा
+animal_006	A lamb	Un agneau	Un cordero	Um cordeiro	Ein Lamm	Un agnello	एक मेमना
+animal_007	A calf	Un veau	Un ternero	Um bezerro	Ein Kalb	Un vitello	एक बछड़ा
+animal_008	A goat	Une chèvre	Una cabra	Uma cabra	Eine Ziege	Una capra	एक बकरी
+animal_009	A brown cow	Une vache brune	Una vaca marrón	Uma vaca marrom	Eine braune Kuh	Una mucca marrone	भूरी गाय
+animal_010	A woolly sheep	Un mouton laineux	Una oveja lanuda	Uma ovelha felpuda	Ein wolliges Schaf	Una pecora dal pelo folto	ऊन वाली भेड़
+animal_011	A duckling	Un caneton	Un patito	Um patinho	Ein Entenküken	Un anatroccolo	बत्तख का बच्चा
+animal_012	A white swan	Un cygne blanc	Un cisne blanco	Um cisne branco	Ein weißer Schwan	Un cigno bianco	सफ़ेद हंस
+animal_013	A yellow chick	Un poussin jaune	Un pollito amarillo	Um pintinho amarelo	Ein gelbes Küken	Un pulcino giallo	पीला चूज़ा
+animal_014	A robin	Un rouge-gorge	Un petirrojo	Um pisco-de-peito-ruivo	Ein Rotkehlchen	Un pettirosso	लाल सीने वाली चिड़िया
+animal_015	A sparrow	Un moineau	Un gorrión	Um pardal	Ein Spatz	Un passero	एक गौरैया
+animal_016	A blue tit	Une mésange bleue	Un herrerillo azul	Um chapim-azul	Eine Blaumeise	Una cinciarella	नीली टोपी वाली चिड़िया
+animal_017	A blackbird	Un merle	Un mirlo	Um melro	Eine Amsel	Un merlo	एक काली चिड़िया
+animal_018	A dove	Une colombe	Una paloma	Uma pomba	Eine Taube	Una colomba	एक फ़ाख्ता
+animal_019	A swallow	Une hirondelle	Una golondrina	Uma andorinha	Eine Schwalbe	Una rondine	एक अबाबील
+animal_020	A little owl	Une petite chouette	Un mochuelo	Uma corujinha	Eine kleine Eule	Una civetta	छोटा उल्लू
+animal_021	A hummingbird	Un colibri	Un colibrí	Um beija-flor	Ein Kolibri	Un colibrì	एक हमिंगबर्ड
+animal_022	A puffin	Un macareux	Un frailecillo	Um papagaio-do-mar	Ein Papageitaucher	Una pulcinella di mare	रंगीन चोंच वाला पफ़िन
+animal_023	A penguin	Un manchot	Un pingüino	Um pinguim	Ein Pinguin	Un pinguino	एक पेंगुइन
+animal_024	A pink flamingo	Un flamant rose	Un flamenco rosa	Um flamingo rosa	Ein rosa Flamingo	Un fenicottero rosa	गुलाबी फ़्लेमिंगो
+animal_025	A heron	Un héron	Una garza	Uma garça	Ein Reiher	Un airone	एक बगुला
+animal_026	A peacock	Un paon	Un pavo real	Um pavão	Ein Pfau	Un pavone	एक मोर
+animal_027	A parrot	Un perroquet	Un loro	Um papagaio	Ein Papagei	Un pappagallo	एक तोता
+animal_028	A squirrel	Un écureuil	Una ardilla	Um esquilo	Ein Eichhörnchen	Uno scoiattolo	एक गिलहरी
+animal_029	A field mouse	Un mulot	Un ratón de campo	Um ratinho do campo	Eine Feldmaus	Un topolino di campagna	मैदान का छोटा चूहा
+animal_030	A hamster	Un hamster	Un hámster	Um hamster	Ein Hamster	Un criceto	एक हैम्स्टर
+animal_031	A guinea pig	Un cochon d'Inde	Una cobaya	Um porquinho-da-índia	Ein Meerschweinchen	Un porcellino d'India	एक गिनी पिग
+animal_032	A hedgehog	Un hérisson	Un erizo	Um ouriço	Ein Igel	Un riccio	एक हेजहॉग
+animal_033	A fawn	Un faon	Un cervatillo	Um filhote de veado	Ein Rehkitz	Un cerbiatto	हिरन का बच्चा
+animal_034	A red panda	Un panda roux	Un panda rojo	Um panda vermelho	Ein roter Panda	Un panda rosso	लाल पांडा
+animal_035	A koala	Un koala	Un koala	Um coala	Ein Koala	Un koala	एक कोआला
+animal_036	An alpaca	Un alpaga	Una alpaca	Uma alpaca	Ein Alpaka	Un alpaca	एक अल्पाका
+animal_037	A giraffe	Une girafe	Una jirafa	Uma girafa	Eine Giraffe	Una giraffa	एक जिराफ़
+animal_038	A zebra	Un zèbre	Una cebra	Uma zebra	Ein Zebra	Una zebra	एक ज़ेब्रा
+animal_039	An otter	Une loutre	Una nutria	Uma lontra	Ein Fischotter	Una lontra	एक ऊदबिलाव
+animal_040	A seal	Un phoque	Una foca	Uma foca	Ein Seehund	Una foca	समुद्री सील
+animal_041	A dolphin	Un dauphin	Un delfín	Um golfinho	Ein Delfin	Un delfino	एक डॉल्फ़िन
+animal_042	A seahorse	Un hippocampe	Un caballito de mar	Um cavalo-marinho	Ein Seepferdchen	Un cavalluccio marino	समुद्री घोड़ा
+animal_043	A goldfish	Un poisson rouge	Un pez dorado	Um peixinho dourado	Ein Goldfisch	Un pesce rosso	सुनहरी मछली
+animal_044	A sea turtle	Une tortue de mer	Una tortuga marina	Uma tartaruga marinha	Eine Meeresschildkröte	Una tartaruga marina	समुद्री कछुआ
+animal_045	A starfish	Une étoile de mer	Una estrella de mar	Uma estrela-do-mar	Ein Seestern	Una stella marina	तारे जैसी मछली
+animal_046	A green frog	Une grenouille verte	Una rana verde	Uma rã verde	Ein grüner Frosch	Una rana verde	हरा मेंढक
+animal_047	A snail	Un escargot	Un caracol	Um caracol	Eine Schnecke	Una chiocciola	एक घोंघा
+animal_048	A ladybird	Une coccinelle	Una mariquita	Uma joaninha	Ein Marienkäfer	Una coccinella	काले धब्बों वाली लाल लेडीबर्ड
+animal_049	A butterfly	Un papillon	Una mariposa	Uma borboleta	Ein Schmetterling	Una farfalla	एक तितली
+animal_050	A dragonfly	Une libellule	Una libélula	Uma libélula	Eine Libelle	Una libellula	एक ड्रैगनफ़्लाई
+food_001	A lemon	Un citron	Un limón	Um limão	Eine Zitrone	Un limone	एक नींबू
+food_002	A red apple	Une pomme rouge	Una manzana roja	Uma maçã vermelha	Ein roter Apfel	Una mela rossa	लाल सेब
+food_003	A glass of water	Un verre d'eau	Un vaso de agua	Um copo de água	Ein Glas Wasser	Un bicchiere d'acqua	एक गिलास पानी
+food_004	A ripe pear	Une poire mûre	Una pera madura	Uma pera madura	Eine reife Birne	Una pera matura	पकी नाशपाती
+food_005	A peach	Une pêche	Un melocotón	Um pêssego	Ein Pfirsich	Una pesca	एक आड़ू
+food_006	An apricot	Un abricot	Un albaricoque	Um damasco	Eine Aprikose	Un'albicocca	एक खुबानी
+food_007	A purple plum	Une prune violette	Una ciruela morada	Uma ameixa roxa	Eine violette Pflaume	Una prugna viola	बैंगनी आलूबुखारा
+food_008	A bowl of cherries	Un bol de cerises	Un cuenco de cerezas	Uma tigela de cerejas	Eine Schale Kirschen	Una ciotola di ciliegie	एक कटोरी चेरी
+food_009	A strawberry	Une fraise	Una fresa	Um morango	Eine Erdbeere	Una fragola	एक स्ट्रॉबेरी
+food_010	A raspberry	Une framboise	Una frambuesa	Uma framboesa	Eine Himbeere	Un lampone	एक रसभरी
+food_011	A handful of blueberries	Une poignée de myrtilles	Un puñado de arándanos	Um punhado de mirtilos	Eine Handvoll Heidelbeeren	Una manciata di mirtilli	मुट्ठी भर ब्लूबेरी
+food_012	A bunch of grapes	Une grappe de raisin	Un racimo de uvas	Um cacho de uvas	Eine Rispe Weintrauben	Un grappolo d'uva	अंगूर का गुच्छा
+food_013	An orange	Une orange	Una naranja	Uma laranja	Eine Orange	Un'arancia	एक संतरा
+food_014	A clementine	Une clémentine	Una clementina	Uma tangerina	Eine Clementine	Una clementina	एक कीनू
+food_015	A grapefruit	Un pamplemousse	Un pomelo	Uma toranja	Eine Grapefruit	Un pompelmo	एक चकोतरा
+food_016	A slice of melon	Une tranche de melon	Una rodaja de melón	Uma fatia de melão	Eine Scheibe Melone	Una fetta di melone	खरबूजे की फाँक
+food_017	A watermelon	Une pastèque	Una sandía	Uma melancia	Eine Wassermelone	Un'anguria	एक तरबूज़
+food_018	A pineapple	Un ananas	Una piña tropical	Um abacaxi	Eine Ananas	Un ananas	एक अनानास
+food_019	A mango	Une mangue	Un mango	Uma manga	Eine Mango	Un mango	एक आम
+food_020	A banana	Une banane	Un plátano	Uma banana	Eine Banane	Una banana	एक केला
+food_021	A kiwi fruit	Un kiwi	Un kiwi	Um kiwi	Eine Kiwi	Un kiwi	एक कीवी फल
+food_022	A coconut	Une noix de coco	Un coco	Um coco	Eine Kokosnuss	Una noce di cocco	एक नारियल
+food_023	A fresh fig	Une figue fraîche	Un higo fresco	Um figo fresco	Eine frische Feige	Un fico fresco	ताज़ा अंजीर
+food_024	A walnut	Une noix	Una nuez	Uma noz	Eine Walnuss	Una noce	एक अखरोट
+food_025	A hazelnut	Une noisette	Una avellana	Uma avelã	Eine Haselnuss	Una nocciola	एक हेज़लनट
+food_026	An almond	Une amande	Una almendra	Uma amêndoa	Eine Mandel	Una mandorla	एक बादाम
+food_027	A carrot	Une carotte	Una zanahoria	Uma cenoura	Eine Karotte	Una carota	एक गाजर
+food_028	A tomato	Une tomate	Un tomate	Um tomate	Eine Tomate	Un pomodoro	एक टमाटर
+food_029	A cucumber	Un concombre	Un pepino	Um pepino	Eine Gurke	Un cetriolo	एक खीरा
+food_030	A pumpkin	Une citrouille	Una calabaza	Uma abóbora	Ein Kürbis	Una zucca	एक कद्दू
+food_031	A green pepper	Un poivron vert	Un pimiento verde	Um pimentão verde	Eine grüne Paprika	Un peperone verde	हरी शिमला मिर्च
+food_032	A radish	Un radis	Un rábano	Um rabanete	Ein Radieschen	Un ravanello	एक मूली
+food_033	A pea pod	Une cosse de petits pois	Una vaina de guisantes	Uma vagem de ervilha	Eine Erbsenschote	Un baccello di piselli	मटर की फली
+food_034	An ear of sweetcorn	Un épi de maïs	Una mazorca de maíz	Uma espiga de milho	Ein Maiskolben	Una pannocchia	मक्के का भुट्टा
+food_035	A loaf of bread	Une miche de pain	Una hogaza de pan	Um pão caseiro	Ein Laib Brot	Una pagnotta	एक पाव रोटी
+food_036	A croissant	Un croissant	Un cruasán	Um croissant	Ein Croissant	Un cornetto	एक क्रोइसाँ
+food_037	A bread roll	Un petit pain	Un panecillo	Um pãozinho	Ein Brötchen	Un panino	एक छोटा बन
+food_038	A slice of toast	Une tartine grillée	Una tostada	Uma torrada	Eine Scheibe Toast	Una fetta di pane tostato	एक टोस्ट
+food_039	A pot of honey	Un pot de miel	Un tarro de miel	Um pote de mel	Ein Glas Honig	Un vasetto di miele	शहद की शीशी
+food_040	A bowl of rice	Un bol de riz	Un cuenco de arroz	Uma tigela de arroz	Eine Schale Reis	Una ciotola di riso	एक कटोरी चावल
+food_041	A slice of cheese	Une tranche de fromage	Una loncha de queso	Uma fatia de queijo	Eine Scheibe Käse	Una fetta di formaggio	चीज़ का टुकड़ा
+food_042	A bowl of soup	Un bol de soupe	Un plato de sopa	Um prato de sopa	Eine Schale Suppe	Una scodella di zuppa	एक कटोरा सूप
+food_043	A pancake	Une crêpe	Una tortita	Uma panqueca	Ein Pfannkuchen	Una frittella	एक पैनकेक
+food_044	A waffle	Une gaufre	Un gofre	Um waffle	Eine Waffel	Una cialda a quadretti	एक वॉफ़ल
+food_045	A vanilla pod	Une gousse de vanille	Una vaina de vainilla	Uma fava de baunilha	Eine Vanilleschote	Un baccello di vaniglia	वनीला की फली
+food_046	A cinnamon stick	Un bâton de cannelle	Una rama de canela	Um pau de canela	Eine Zimtstange	Una stecca di cannella	दालचीनी की डंडी
+food_047	A square of chocolate	Un carré de chocolat	Una onza de chocolate	Um quadradinho de chocolate	Ein Stück Schokolade	Un quadratino di cioccolato	चॉकलेट का चौकोर टुकड़ा
+food_048	An apple tart	Une tarte aux pommes	Una tarta de manzana	Uma torta de maçã	Ein Apfelkuchen	Una crostata di mele	सेब की पाई
+food_049	A cup of tea	Une tasse de thé	Una taza de té	Uma xícara de chá	Eine Tasse Tee	Una tazza di tè	एक प्याली चाय
+food_050	A glass of milk	Un verre de lait	Un vaso de leche	Um copo de leite	Ein Glas Milch	Un bicchiere di latte	एक गिलास दूध
+place_001	A cottage	Une chaumière	Una casita de campo	Uma casinha de campo	Ein kleines Landhaus	Una casetta di campagna	एक छोटी कुटिया
+place_002	A garden shed	Un cabanon de jardin	Una caseta de jardín	Um galpão de jardim	Ein Gartenhäuschen	Un capanno da giardino	बगीचे में छोटी कोठरी
+place_003	A greenhouse	Une serre	Un invernadero	Uma estufa	Ein Gewächshaus	Una serra	एक ग्रीनहाउस
+place_004	A village square	Une place de village	La plaza de un pueblo	A praça de uma vila	Ein Dorfplatz	La piazza del paese	गाँव का चौक
+place_005	A bakery	Une boulangerie	Una panadería	Uma padaria	Eine Bäckerei	Una panetteria	एक बेकरी
+place_006	A bookshop	Une librairie	Una librería	Uma livraria	Eine Buchhandlung	Una libreria	किताबों की दुकान
+place_007	A library	Une bibliothèque	Una biblioteca	Uma biblioteca	Eine Bibliothek	Una biblioteca	एक पुस्तकालय
+place_008	A small café	Un petit café	Una pequeña cafetería	Uma pequena cafeteria	Ein kleines Café	Un piccolo caffè	एक छोटा कैफ़े
+place_009	A flower shop	Une boutique de fleurs	Una floristería	Uma floricultura	Ein Blumenladen	Un negozio di fiori	फूलों की दुकान
+place_010	A fruit stall	Un étal de fruits	Un puesto de fruta	Uma barraca de frutas	Ein Obststand	Una bancarella di frutta	फलों का ठेला
+place_011	A covered market	Un marché couvert	Un mercado cubierto	Um mercado coberto	Eine Markthalle	Un mercato coperto	छत वाला बाज़ार
+place_012	A fountain	Une fontaine	Una fuente	Uma fonte	Ein Brunnen	Una fontana	एक फ़व्वारा
+place_013	A cobbled street	Une rue pavée	Una calle empedrada	Uma rua de paralelepípedos	Eine gepflasterte Gasse	Una strada lastricata	पत्थर बिछी गली
+place_014	A courtyard	Une cour intérieure	Un patio interior	Um pátio	Ein Innenhof	Un cortile	एक आँगन
+place_015	A balcony	Un balcon	Un balcón	Uma sacada	Ein Balkon	Un balcone	एक बालकनी
+place_016	A sunny terrace	Une terrasse ensoleillée	Una terraza soleada	Um terraço ensolarado	Eine sonnige Terrasse	Una terrazza al sole	धूप से भरी छत
+place_017	A veranda	Une véranda	Un porche	Uma varanda	Eine Veranda	Una veranda	एक बरामदा
+place_018	A kitchen	Une cuisine	Una cocina	Uma cozinha	Eine Küche	Una cucina	एक रसोई
+place_019	A sitting room	Un salon	Un salón	Uma sala de estar	Ein Wohnzimmer	Un salotto	बैठक का कमरा
+place_020	A reading nook	Un coin lecture	Un rincón de lectura	Um cantinho de leitura	Eine Leseecke	Un angolo di lettura	पढ़ने का कोना
+place_021	A window seat	Une banquette près de la fenêtre	Un asiento junto a la ventana	Um banco junto à janela	Ein Sitzplatz am Fenster	Una panca alla finestra	खिड़की के पास की सीट
+place_022	An attic	Un grenier	Un desván	Um sótão	Ein Dachboden	Una soffitta	एक अटारी
+place_023	A spiral staircase	Un escalier en colimaçon	Una escalera de caracol	Uma escada em espiral	Eine Wendeltreppe	Una scala a chiocciola	घुमावदार सीढ़ियाँ
+place_024	A blue doorway	Une porte bleue	Una puerta azul	Uma porta azul	Eine blaue Tür	Una porta blu	नीला दरवाज़ा
+place_025	A garden arch	Une arche de jardin	Un arco de jardín	Um arco de jardim	Ein Gartenbogen	Un arco in giardino	बगीचे की मेहराब
+place_026	A rose garden	Une roseraie	Una rosaleda	Um roseiral	Ein Rosengarten	Un roseto	गुलाब का बाग़
+place_027	A vegetable patch	Un potager	Un huerto de verduras	Uma horta	Ein Gemüsebeet	Un orto	सब्ज़ियों की क्यारी
+place_028	A botanical garden	Un jardin botanique	Un jardín botánico	Um jardim botânico	Ein botanischer Garten	Un giardino botanico	एक वनस्पति उद्यान
+place_029	A city park	Un parc en ville	Un parque urbano	Um parque na cidade	Ein Stadtpark	Un parco cittadino	शहर का पार्क
+place_030	A bandstand	Un kiosque à musique	Un quiosco de música	Um coreto	Ein Musikpavillon	Un palco per la banda	बगीचे में संगीत का मंच
+place_031	A gazebo	Une gloriette	Un cenador	Um quiosque de jardim	Eine Gartenlaube	Un gazebo	बगीचे में छतरीदार मंडप
+place_032	A picnic spot	Un coin de pique-nique	Una zona de pícnic	Um lugar para piquenique	Ein Picknickplatz	Un'area da picnic	पिकनिक की जगह
+place_033	A playground	Une aire de jeux	Un parque infantil	Um parquinho	Ein Spielplatz	Un parco giochi	खेल का मैदान
+place_034	A carousel	Un manège	Un carrusel	Um carrossel	Ein Karussell	Una giostra	गोल घूमता झूला
+place_035	A puppet theatre	Un théâtre de marionnettes	Un teatro de marionetas	Um teatro de marionetes	Ein Puppentheater	Un teatrino di burattini	कठपुतली का मंच
+place_036	A cinema	Un cinéma	Un cine	Um cinema	Ein Kino	Un cinema	एक सिनेमाघर
+place_037	A museum	Un musée	Un museo	Um museu	Ein Museum	Un museo	एक संग्रहालय
+place_038	An art gallery	Une galerie d'art	Una galería de arte	Uma galeria de arte	Eine Kunstgalerie	Una galleria d'arte	एक चित्रशाला
+place_039	An aquarium	Un aquarium	Un acuario	Um aquário	Ein Aquarium	Un acquario	मछलियों का एक्वेरियम
+place_040	A swimming pool	Une piscine	Una piscina	Uma piscina	Ein Schwimmbad	Una piscina	एक स्विमिंग पूल
+place_041	A tennis court	Un court de tennis	Una pista de tenis	Uma quadra de tênis	Ein Tennisplatz	Un campo da tennis	टेनिस का कोर्ट
+place_042	A seaside promenade	Une promenade en bord de mer	Un paseo marítimo	Um calçadão à beira-mar	Eine Strandpromenade	Un lungomare	समुद्र किनारे सैर का रास्ता
+place_043	A beach hut	Une cabine de plage	Una caseta de playa	Uma cabana de praia	Eine Strandhütte	Una cabina sulla spiaggia	समुद्र तट की झोपड़ी
+place_044	A boathouse	Un hangar à bateaux	Un cobertizo para barcas	Um abrigo para barcos	Ein Bootshaus	Una rimessa per barche	नाव रखने का शेड
+place_045	A campsite	Un camping	Un camping	Um acampamento	Ein Campingplatz	Un campeggio	तंबुओं का डेरा
+place_046	A wooden chalet	Un chalet en bois	Un chalé de madera	Um chalé de madeira	Eine Holzhütte	Uno chalet di legno	लकड़ी की कुटिया
+place_047	A tree house	Une cabane dans un arbre	Una casa en un árbol	Uma casa na árvore	Ein Baumhaus	Una casa sull'albero	पेड़ पर बना घर
+place_048	A red barn	Une grange rouge	Un granero rojo	Um celeiro vermelho	Eine rote Scheune	Un fienile rosso	लाल खलिहान
+place_049	A farmhouse	Une ferme	Una casa de labranza	Uma casa de fazenda	Ein Bauernhaus	Una casa colonica	खेतों के बीच घर
+place_050	A little village station	Une petite gare de village	Una pequeña estación de pueblo	Uma estação de trem no interior	Ein kleiner Dorfbahnhof	Una piccola stazione di paese	गाँव का छोटा स्टेशन
+texture_001	Soft velvet	Du velours doux	Terciopelo suave	Veludo macio	Weicher Samt	Velluto morbido	मुलायम मखमल
+texture_002	White cotton	Du coton blanc	Algodón blanco	Algodão branco	Weiße Baumwolle	Cotone bianco	सफ़ेद रूई
+texture_003	Blue linen	Du lin bleu	Lino azul	Linho azul	Blaues Leinen	Lino azzurro	नीला लिनन
+texture_004	A silk ribbon	Un ruban de soie	Una cinta de seda	Uma fita de seda	Ein Seidenband	Un nastro di seta	रेशमी फ़ीता
+texture_005	A ball of wool	Une pelote de laine	Un ovillo de lana	Um novelo de lã	Ein Wollknäuel	Un gomitolo di lana	ऊन का गोला
+texture_006	A piece of felt	Un morceau de feutre	Un trozo de fieltro	Um pedaço de feltro	Ein Stück Filz	Un pezzo di feltro	नमदे का टुकड़ा
+texture_007	Fine lace	De la dentelle fine	Encaje fino	Renda delicada	Feine Spitze	Pizzo sottile	महीन लेस
+texture_008	Cream satin	Du satin couleur crème	Satén de color crema	Cetim cor de creme	Cremefarbener Satin	Raso color crema	क्रीम रंग का साटन
+texture_009	A square of denim	Un carré de jean	Un cuadrado de tela vaquera	Um quadrado de jeans	Ein Quadrat aus Jeansstoff	Un quadrato di jeans	डेनिम का चौकोर टुकड़ा
+texture_010	Striped fabric	Du tissu rayé	Una tela de rayas	Um tecido listrado	Gestreifter Stoff	Una stoffa a righe	धारीदार कपड़ा
+texture_011	Red gingham	Du vichy rouge	Una tela de cuadros rojos	Um tecido xadrez vermelho	Rot karierter Stoff	Un tessuto a quadretti rossi	लाल चौखानों वाला कपड़ा
+texture_012	A floral pattern	Un motif fleuri	Un estampado floral	Uma estampa floral	Ein Blumenmuster	Un motivo floreale	फूलों का डिज़ाइन
+texture_013	Blue polka dots	Des pois bleus	Lunares azules	Bolinhas azuis	Blaue Punkte	Pois blu	नीली बिंदियाँ
+texture_014	Golden threads	Des fils dorés	Hilos dorados	Fios dourados	Goldene Fäden	Fili dorati	सुनहरे धागे
+texture_015	A woven mat	Une natte tressée	Una esterilla tejida	Uma esteira trançada	Eine geflochtene Matte	Una stuoia intrecciata	बुनी हुई चटाई
+texture_016	Smooth wood	Du bois lisse	Madera lisa	Madeira lisa	Glattes Holz	Legno liscio	चिकनी लकड़ी
+texture_017	Pale oak	Du chêne clair	Roble claro	Carvalho claro	Helles Eichenholz	Rovere chiaro	हल्के रंग की बलूत की लकड़ी
+texture_018	Polished bamboo	Du bambou poli	Bambú pulido	Bambu polido	Polierter Bambus	Bambù levigato	चमकता बाँस
+texture_019	A slice of cork	Une rondelle de liège	Una rodaja de corcho	Uma rodela de cortiça	Eine Scheibe Kork	Una rondella di sughero	कॉर्क का गोल टुकड़ा
+texture_020	A coil of rope	Une corde enroulée	Una cuerda enrollada	Uma corda enrolada	Ein aufgerolltes Seil	Una corda arrotolata	लिपटी हुई रस्सी
+texture_021	A sheet of paper	Une feuille de papier	Una hoja de papel	Uma folha de papel	Ein Blatt Papier	Un foglio di carta	कागज़ की एक शीट
+texture_022	Folded cardboard	Du carton plié	Cartón doblado	Papelão dobrado	Gefaltete Pappe	Cartone piegato	मुड़ा हुआ गत्ता
+texture_023	A wax seal	Un cachet de cire	Un sello de lacre	Um selo de cera	Ein Wachssiegel	Un sigillo di ceralacca	मोम की मुहर
+texture_024	Soft clay	De l'argile souple	Arcilla blanda	Argila macia	Weicher Ton	Argilla morbida	नरम मिट्टी
+texture_025	A glazed tile	Un carreau émaillé	Un azulejo esmaltado	Um azulejo esmaltado	Eine glasierte Fliese	Una piastrella smaltata	चमकदार टाइल
+texture_026	A blue mosaic	Une mosaïque bleue	Un mosaico azul	Um mosaico azul	Ein blaues Mosaik	Un mosaico blu	नीली पच्चीकारी
+texture_027	White marble	Du marbre blanc	Mármol blanco	Mármore branco	Weißer Marmor	Marmo bianco	सफ़ेद संगमरमर
+texture_028	A slab of slate	Une plaque d'ardoise	Una losa de pizarra	Uma placa de ardósia	Eine Schieferplatte	Una lastra di ardesia	स्लेट की पटिया
+texture_029	Speckled granite	Du granit moucheté	Granito moteado	Granito salpicado	Gesprenkelter Granit	Granito screziato	चितकबरा ग्रेनाइट
+texture_030	Pink sandstone	Du grès rose	Arenisca rosa	Arenito rosa	Rosa Sandstein	Arenaria rosa	गुलाबी बलुआ पत्थर
+texture_031	A piece of chalk	Un morceau de craie	Un trozo de tiza	Um pedaço de giz	Ein Stück Kreide	Un pezzo di gesso	चॉक का टुकड़ा
+texture_032	Fine sand	Du sable fin	Arena fina	Areia fina	Feiner Sand	Sabbia fine	महीन रेत
+texture_033	A quartz crystal	Un cristal de quartz	Un cristal de cuarzo	Um cristal de quartzo	Ein Bergkristall	Un cristallo di quarzo	स्फटिक का टुकड़ा
+texture_034	A pearl	Une perle	Una perla	Uma pérola	Eine Perle	Una perla	एक मोती
+texture_035	Mother of pearl	De la nacre	Nácar	Madrepérola	Perlmutt	Madreperla	सीप की चमकती परत
+texture_036	A piece of amber	Un morceau d'ambre	Un trozo de ámbar	Um pedaço de âmbar	Ein Stück Bernstein	Un pezzo d'ambra	अंबर का टुकड़ा
+texture_037	Frosted glass	Du verre dépoli	Cristal esmerilado	Vidro fosco	Mattglas	Vetro smerigliato	धुँधला काँच
+texture_038	Coloured glass	Du verre coloré	Vidrio de colores	Vidro colorido	Buntes Glas	Vetro colorato	रंगीन काँच
+texture_039	Polished copper	Du cuivre poli	Cobre pulido	Cobre polido	Poliertes Kupfer	Rame lucido	चमकता ताँबा
+texture_040	A bronze disc	Un disque en bronze	Un disco de bronce	Um disco de bronze	Eine Bronzescheibe	Un disco di bronzo	काँसे की गोल तश्तरी
+texture_041	A silver bead	Une perle argentée	Una cuenta de plata	Uma conta prateada	Eine silberne Perle	Una perlina d'argento	चाँदी का मनका
+texture_042	A golden circle	Un cercle doré	Un círculo dorado	Um círculo dourado	Ein goldener Kreis	Un cerchio dorato	सुनहरा घेरा
+texture_043	A pale blue square	Un carré bleu pâle	Un cuadrado azul claro	Um quadrado azul-claro	Ein hellblaues Quadrat	Un quadrato azzurro chiaro	हल्का नीला वर्ग
+texture_044	A green stripe	Une bande verte	Una franja verde	Uma faixa verde	Ein grüner Streifen	Una striscia verde	हरी पट्टी
+texture_045	A lavender ribbon	Un ruban couleur lavande	Una cinta de color lavanda	Uma fita cor de lavanda	Ein lavendelfarbenes Band	Un nastro color lavanda	हल्के बैंगनी रंग का रिबन
+texture_046	A pink spiral	Une spirale rose	Una espiral rosa	Uma espiral rosa	Eine rosa Spirale	Una spirale rosa	गुलाबी घुमावदार आकृति
+texture_047	An orange triangle	Un triangle orange	Un triángulo naranja	Um triângulo laranja	Ein oranges Dreieck	Un triangolo arancione	नारंगी त्रिकोण
+texture_048	A tiny red dot	Un petit point rouge	Un puntito rojo	Um pontinho vermelho	Ein kleiner roter Punkt	Un puntino rosso	छोटी लाल बिंदी
+texture_049	A turquoise oval	Un ovale turquoise	Un óvalo turquesa	Uma oval turquesa	Ein türkisfarbenes Oval	Un ovale turchese	फ़िरोज़ी अंडाकार आकृति
+texture_050	A yellow crescent	Un croissant jaune	Una media luna amarilla	Uma meia-lua amarela	Ein gelber Halbmond	Una mezzaluna gialla	पीला अर्धचंद्र

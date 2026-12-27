@@ -13,6 +13,7 @@ import re
 import subprocess
 import tempfile
 import time
+import unicodedata
 from urllib.parse import urlencode
 
 HERE = Path(__file__).resolve().parent
@@ -23,7 +24,9 @@ AUDITION = {"breathing/slow_in", "breathing/shoulders", "introductions/picture",
 
 
 def words(text):
-    return re.findall(r"\w+", text.casefold())
+    # Keep combining marks, including the vowels in Hindi.
+    text = unicodedata.normalize("NFC", text.casefold())
+    return "".join(c if unicodedata.category(c)[0] in "LMN" else " " for c in text).split()
 
 
 def speak(model, voice, direction, text):
@@ -96,7 +99,9 @@ def generate(args, path, text, direction):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--language", choices=["en", "fr"])
+    with (DATA / "clips.tsv").open() as source:
+        languages = source.readline().strip().split("\t")[1:]
+    parser.add_argument("--language", choices=languages)
     parser.add_argument("--model", default="gpt-realtime-2.1-mini")
     parser.add_argument("--voice", default="marin")
     parser.add_argument("--recording", action="append", help="e.g. breathing/in (repeatable)")
@@ -118,14 +123,17 @@ def main():
     if missing := set(args.recording or []) - clips.keys():
         parser.error(f"unknown recording: {missing}")
     tasks = {}
-    for language in ([args.language] if args.language else ["fr", "en"]):
+    for language in ([args.language] if args.language else languages):
         direction = (DATA / f"{language}.txt").read_text().strip()
         for key in args.recording or clips:
             if args.audition and key not in AUDITION:
                 continue
             path = args.output / language / f"{key}.ogg"
             if args.regenerate or not path.exists():
-                tasks[path] = (clips[key][language], direction)
+                text = clips[key].get(language)
+                if not text or not text.strip():
+                    parser.error(f"missing {language} text for {key}")
+                tasks[path] = (text, direction)
     # Approximate 200 input tokens, 50 text output and 2 s (40 audio tokens).
     cost = len(tasks) * (200 * .60 + 50 * 2.40 + 40 * 20) / 1e6
     print(f"{len(tasks)} recordings, ~${cost:.3f} at Realtime 2.1 mini rates before retries")

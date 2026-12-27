@@ -40,10 +40,12 @@ class WordShuffleTest {
     }
 
     @Test
-    fun `vocabulary matches category sizes and has unique phrases in both languages`() {
+    fun `vocabulary matches category sizes and has unique phrases in every language`() {
         val rows = File("../hack/voices/shuffle.tsv").readLines().drop(1).map { it.split('\t') }
         assertEquals(WordShuffle.ids().sorted(), rows.map { it.first() }.sorted())
-        for (column in 1..2) assertEquals(500, rows.map { it[column].lowercase() }.distinct().size)
+        for (column in 1..VoiceLanguage.entries.size) {
+            assertEquals(500, rows.map { it[column].lowercase() }.distinct().size)
+        }
     }
 
     @Test
