@@ -29,6 +29,7 @@ data class NoisePlayerState(
     val status: PlaybackStatus = PlaybackStatus.STOPPED,
     val noiseType: NoiseType = NoiseType.WHITE,
     val volume: Float = 0.6f,
+    val noiseVolume: Float = 1f,
     val guide: SleepGuide = SleepGuide.OFF,
     val durations: GuideDurations = GuideDurations(),
     val voice: VoiceSettings = VoiceSettings(),
@@ -38,6 +39,7 @@ data class NoisePlayerState(
     val remainingMillis: Long = timerMinutes * 60_000L,
 ) {
     val isPlaying get() = status == PlaybackStatus.PLAYING
+    internal val noiseGain get() = volume * noiseVolume
 
     internal fun voiceGain(seconds: Double, preview: VoiceSettings? = null): Float {
         if (preview == null && (!isPlaying || !voice.enabled(guide))) return 0f
@@ -70,6 +72,7 @@ object NoiseEngine {
     private const val KEY_NOISE_TYPE = "noise_type"
     private const val KEY_GUIDE = "sleep_guide"
     private const val KEY_VOLUME = "volume"
+    private const val KEY_NOISE_VOLUME = "noise_volume"
     private const val KEY_TIMER_MINUTES = "timer_minutes"
     private const val KEY_FADE_OUT = "fade_out"
     private const val KEY_MEDIA_CONTROLS = "media_controls"
@@ -92,7 +95,6 @@ object NoiseEngine {
     private val lock = Any()
 
     @Volatile private var guideSession = GuideSession(SleepGuide.OFF)
-    @Volatile private var masterVolume = 0.6f
     @Volatile private var fadeGain = 1f
     @Volatile private var noiseType = NoiseType.WHITE
 
@@ -118,11 +120,11 @@ object NoiseEngine {
         )
         guideSession = GuideSession(SleepGuide.entries.find { it.name == mode } ?: SleepGuide.OFF, durations)
         noiseType = savedType
-        masterVolume = savedVolume
         _state.update {
             it.withTimer(savedTimer).copy(
                 noiseType = savedType,
                 volume = savedVolume,
+                noiseVolume = prefs.getFloat(KEY_NOISE_VOLUME, 1f),
                 guide = guideSession.mode,
                 durations = durations,
                 voice = VoiceSettings(
@@ -173,9 +175,20 @@ object NoiseEngine {
 
     fun setVolume(volume: Float) {
         val clamped = volume.coerceIn(0f, 1f)
-        masterVolume = clamped
         _state.update { it.copy(volume = clamped) }
         prefs().edit { putFloat(KEY_VOLUME, clamped) }
+    }
+
+    fun setNoiseVolume(volume: Float) {
+        val clamped = volume.coerceIn(0f, 1f)
+        _state.update { it.copy(noiseVolume = clamped) }
+        prefs().edit { putFloat(KEY_NOISE_VOLUME, clamped) }
+    }
+
+    fun setVoiceVolume(volume: Float) {
+        val clamped = volume.coerceIn(0f, 1f)
+        _state.update { it.copy(voice = it.voice.copy(volume = clamped)) }
+        prefs().edit { putFloat(KEY_VOICE_VOLUME, clamped) }
     }
 
     fun setFadeOutEnabled(enabled: Boolean) {
@@ -326,6 +339,7 @@ object NoiseEngine {
 
         val sampleRate = track.sampleRate
         var modulation = guideSession.gain
+        var level = _state.value.noiseGain.toDouble()
         var background = backgroundGain(noiseType, _state.value, guideSession.seconds, voices.previewAudible)
         track.play()
         try {
@@ -340,7 +354,10 @@ object NoiseEngine {
                 val target = session.advance(framesPerBuffer, sampleRate)
                 val step = ((target - modulation) / framesPerBuffer)
                     .coerceIn(-1.0 / sampleRate, 1.0 / sampleRate)
-                val mix = backgroundGain(type, _state.value, session.seconds, voices.previewAudible)
+                val state = _state.value
+                val targetLevel = state.noiseGain.toDouble()
+                val levelStep = (targetLevel - level) / framesPerBuffer
+                val mix = backgroundGain(type, state, session.seconds, voices.previewAudible)
                 val mixStep = ((mix - background) / framesPerBuffer)
                     .coerceIn(-8.0 / sampleRate, 0.5 / sampleRate)
                 for (i in 0 until framesPerBuffer) {
@@ -355,10 +372,12 @@ object NoiseEngine {
                     }
                     modulation += step
                     background += mixStep
-                    val gain = masterVolume * fadeGain * modulation * background
+                    level += levelStep
+                    val gain = level * fadeGain * modulation * background
                     val clamped = (sample * gain).coerceIn(-1.0, 1.0)
                     shortBuffer[i] = (clamped * Short.MAX_VALUE).toInt().toShort()
                 }
+                level = targetLevel
                 val written = track.write(shortBuffer, 0, framesPerBuffer)
                 if (written <= 0) {
                     stopPlayback(expectedGeneration = generation)

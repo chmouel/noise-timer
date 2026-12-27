@@ -30,6 +30,8 @@ import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.selection.toggleable
@@ -40,6 +42,8 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ChevronRight
+import androidx.compose.material.icons.filled.ExpandLess
+import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.outlined.Info
@@ -62,9 +66,11 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -73,6 +79,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -155,10 +162,6 @@ fun NoiseTimerScreen(onOpenAbout: () -> Unit) {
     var showGuideSheet by rememberSaveable { mutableStateOf(false) }
     var showTimerSheet by rememberSaveable { mutableStateOf(false) }
     val accent = state.noiseType.accent()
-    val volumeLabel = stringResource(
-        if (state.voice.enabled(state.guide)) R.string.master_volume else R.string.volume,
-    )
-    val volumePercent = NumberFormat.getPercentInstance().format(state.volume)
     val editTimerLabel = stringResource(R.string.edit_timer)
     val timerMillis = state.remainingMillis
     val timerDescription = if (state.timerMinutes == 0) {
@@ -172,6 +175,7 @@ fun NoiseTimerScreen(onOpenAbout: () -> Unit) {
 
     BoxWithConstraints(Modifier.fillMaxSize().safeDrawingPadding(), contentAlignment = Alignment.TopCenter) {
         val contentWidth = minOf(maxWidth, 480.dp) - 48.dp
+        val compactHeight = maxHeight < 700.dp
         val heroSize = minOf(contentWidth * 0.56f, maxHeight * 0.26f)
             .coerceIn(164.dp, 220.dp)
             .coerceAtMost(contentWidth)
@@ -181,7 +185,7 @@ fun NoiseTimerScreen(onOpenAbout: () -> Unit) {
                 .fillMaxSize()
                 .verticalScroll(rememberScrollState())
                 .heightIn(min = maxHeight)
-                .padding(horizontal = 20.dp, vertical = 16.dp),
+                .padding(horizontal = 20.dp, vertical = if (compactHeight) 8.dp else 16.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.SpaceBetween,
         ) {
@@ -253,7 +257,7 @@ fun NoiseTimerScreen(onOpenAbout: () -> Unit) {
                 }
             }
             Column(
-                modifier = Modifier.fillMaxWidth().padding(vertical = 14.dp),
+                modifier = Modifier.fillMaxWidth().padding(vertical = if (compactHeight) 8.dp else 14.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
                 Button(
@@ -325,43 +329,24 @@ fun NoiseTimerScreen(onOpenAbout: () -> Unit) {
                             )
                         }
                         HorizontalDivider(Modifier.padding(horizontal = 20.dp), color = MaterialTheme.colorScheme.outline.copy(alpha = 0.4f))
-                        Row(
+                        FlowRow(
                             Modifier.fillMaxWidth().clickable { showGuideSheet = true }
                                 .heightIn(min = 52.dp).padding(horizontal = 20.dp, vertical = 8.dp),
-                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalArrangement = Arrangement.Center,
+                            itemVerticalAlignment = Alignment.CenterVertically,
                         ) {
-                            Text(
-                                stringResource(R.string.sleep_guide),
-                                modifier = Modifier.weight(1f).padding(end = 8.dp),
-                            )
-                            Text(state.guide.label(), color = accent, style = MaterialTheme.typography.titleMedium)
-                            Icon(Icons.Filled.ChevronRight, contentDescription = null, modifier = Modifier.size(20.dp))
+                            Text(stringResource(R.string.sleep_guide), Modifier.padding(end = 8.dp))
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Text(state.guide.label(), color = accent, style = MaterialTheme.typography.titleMedium)
+                                Icon(Icons.Filled.ChevronRight, contentDescription = null, modifier = Modifier.size(20.dp))
+                            }
                         }
                     }
                 }
             }
             Column {
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                    Text(volumeLabel, style = MaterialTheme.typography.bodyMedium)
-                    Text(
-                        volumePercent,
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
-                Slider(
-                    value = state.volume,
-                    onValueChange = NoiseEngine::setVolume,
-                    colors = SliderDefaults.colors(
-                        thumbColor = accent,
-                        activeTrackColor = accent,
-                        inactiveTrackColor = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.55f),
-                    ),
-                    modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).semantics {
-                        contentDescription = volumeLabel
-                        stateDescription = volumePercent
-                    },
-                )
+                AudioMixer(state, accent)
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(16.dp),
@@ -404,6 +389,98 @@ fun NoiseTimerScreen(onOpenAbout: () -> Unit) {
             },
         )
     }
+}
+
+@Composable
+private fun AudioMixer(state: NoisePlayerState, accent: Color) {
+    var expanded by rememberSaveable { mutableStateOf(false) }
+    var revealMixer by remember { mutableStateOf(false) }
+    val requester = remember { BringIntoViewRequester() }
+    val label = stringResource(R.string.master_volume)
+    val action = stringResource(if (expanded) R.string.hide_mixer else R.string.show_mixer)
+    val percent = NumberFormat.getPercentInstance().format(state.volume)
+    Column(Modifier.fillMaxWidth().bringIntoViewRequester(requester)) {
+        Row(
+            Modifier.fillMaxWidth().clickable(role = Role.Button, onClickLabel = action) {
+                expanded = !expanded
+                revealMixer = expanded
+            }.heightIn(min = 48.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text(label, Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
+            Text(percent, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Icon(
+                if (expanded) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore,
+                contentDescription = null,
+                tint = accent,
+                modifier = Modifier.padding(start = 8.dp),
+            )
+        }
+        VolumeSlider(label, percent, state.volume, NoiseEngine::setVolume, accent, Modifier.fillMaxWidth())
+        if (expanded) {
+            ChannelRow(stringResource(R.string.mixer_noise), state.noiseVolume, NoiseEngine::setNoiseVolume, accent)
+            ChannelRow(stringResource(R.string.mixer_voice), state.voice.volume, NoiseEngine::setVoiceVolume, accent)
+            if (revealMixer) {
+                LaunchedEffect(Unit) {
+                    requester.bringIntoView()
+                    revealMixer = false
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun ChannelRow(label: String, value: Float, onChange: (Float) -> Unit, accent: Color) {
+    val percent = NumberFormat.getPercentInstance().format(value)
+    // Reserve room for 100% so the track stays put as the thumb moves.
+    val style = MaterialTheme.typography.bodyMedium
+    val columnWidth = with(LocalDensity.current) { style.fontSize.toDp() * 3 }
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        val stacked = maxWidth - columnWidth * 2 - 16.dp < 176.dp
+        Column {
+            Row(
+                Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                Text(label, if (stacked) Modifier.weight(1f) else Modifier.widthIn(min = columnWidth), style = style)
+                if (!stacked) VolumeSlider(label, percent, value, onChange, accent, Modifier.weight(1f))
+                Text(
+                    percent,
+                    modifier = Modifier.widthIn(min = columnWidth),
+                    style = style,
+                    textAlign = TextAlign.End,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            if (stacked) VolumeSlider(label, percent, value, onChange, accent, Modifier.fillMaxWidth())
+        }
+    }
+}
+
+@Composable
+private fun VolumeSlider(
+    label: String,
+    percent: String,
+    value: Float,
+    onChange: (Float) -> Unit,
+    accent: Color,
+    modifier: Modifier,
+) {
+    Slider(
+        value = value,
+        onValueChange = onChange,
+        colors = SliderDefaults.colors(
+            thumbColor = accent,
+            activeTrackColor = accent,
+            inactiveTrackColor = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.55f),
+        ),
+        modifier = modifier.heightIn(min = 48.dp).semantics {
+            contentDescription = label
+            stateDescription = percent
+        },
+    )
 }
 
 @Composable

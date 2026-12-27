@@ -11,8 +11,11 @@
     <string name="stop">Stop</string>
 
     <string name="media_controls">System media controls</string>
-    <string name="volume">Volume</string>
     <string name="master_volume">Master volume</string>
+    <string name="show_mixer">Show audio mixer</string>
+    <string name="hide_mixer">Hide audio mixer</string>
+    <string name="mixer_noise">Noise</string>
+    <string name="mixer_voice">Voice</string>
     <string name="master_muted">Master volume is muted.</string>
     <string name="sleep_guide">Sleep guide</string>
     <string name="guide_duration">Guide duration</string>
