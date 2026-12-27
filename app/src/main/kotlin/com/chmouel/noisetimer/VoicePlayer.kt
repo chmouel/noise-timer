@@ -14,19 +14,25 @@ internal class VoicePlayer(private val assets: AssetManager, private val scope: 
     private var player: MediaPlayer? = null
     private var prepared = false
     private var busy = false
-    private var preview: VoiceSettings? = null
+    @Volatile private var preview: VoiceSettings? = null
+    val previewAudible get() = (preview?.volume ?: 0f) > 0f
     private var session: GuideSession? = null
-    private var schedule = VoiceSchedule()
+    private var schedule = VoiceSchedule(SleepGuide.OFF)
     private var job: Job? = null
     private var state = NoisePlayerState()
 
     fun sync(current: NoisePlayerState, guide: GuideSession) {
         val changed = session !== guide
         val wasPlaying = state.isPlaying
+        val resized = guide.mode == SleepGuide.WORD_SHUFFLE && state.durations.shuffle != current.durations.shuffle
         state = current
         if (changed) {
             session = guide
-            schedule = VoiceSchedule()
+            schedule = VoiceSchedule(guide.mode, shuffleMinutes = current.durations.shuffle)
+        } else if (resized) {
+            job?.cancel()
+            job = null
+            schedule.resizeShuffle(current.durations.shuffle, guide.seconds)
         }
         val enabled = state.voice.enabled(guide.mode)
         if (changed || !enabled || !state.isPlaying) {
@@ -52,6 +58,7 @@ internal class VoicePlayer(private val assets: AssetManager, private val scope: 
                     val clip = schedule.next(elapsed)
                     if (clip != null && !busy) play(clip, state.voice.language)
                 }
+                if (!busy) release()
             }
         }
     }
@@ -62,14 +69,18 @@ internal class VoicePlayer(private val assets: AssetManager, private val scope: 
         play("breathing/shoulders", settings.language)
     }
 
+    fun setPreviewVolume(volume: Float) {
+        preview = preview?.copy(volume = volume) ?: return
+        updateVolume()
+    }
+
     fun stopPreview() {
         if (preview != null) release()
     }
 
     private fun updateVolume() {
         if (!prepared) return
-        val fade = fadeGainFor(state.remainingMillis, FADE_SECONDS, state.fadeOutEnabled)
-        val level = state.volume * (preview ?: state.voice).volume * fade
+        val level = state.voiceGain(session?.seconds ?: 0.0, preview)
         player?.setVolume(level, level)
     }
 

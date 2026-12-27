@@ -61,10 +61,32 @@ fun fadeGainFor(remainingMillis: Long, fadeSeconds: Int, fadeEnabled: Boolean): 
 }
 
 /** One four-second rise and six-second fall, from -6.5 dB up to unity. */
-internal fun breathingGain(seconds: Double): Double {
-    if (seconds >= 300.0) return 1.0
+internal fun breathingGain(seconds: Double, minutes: Int = 5): Double {
+    val end = minutes * 60.0
+    if (seconds >= end) return 1.0
     val cycle = seconds % 10
     val phase = if (cycle < 4) cycle / 4 else (10 - cycle) / 6
-    val depth = 0.527 * minOf(1.0, (300 - seconds) / 180)
+    val depth = 0.527 * minOf(1.0, (end - seconds) / (end * 0.6))
     return 1 - depth * (1 + kotlin.math.cos(Math.PI * phase)) / 2
+}
+
+/**
+ * Keep the noise below speech throughout the spoken part, including the
+ * pauses between words. White noise has about 6 dB more energy in the
+ * speech band than pink or brown. Ease back to full level after the voice.
+ */
+internal fun backgroundGain(
+    type: NoiseType,
+    state: NoisePlayerState,
+    seconds: Double,
+    preview: Boolean,
+): Double {
+    val underVoice = if (type == NoiseType.WHITE) 0.065 else 0.13
+    if (preview) return underVoice
+    if (state.voice.volume == 0f || !state.voice.enabled(state.guide)) return 1.0
+    val end = if (state.guide == SleepGuide.BREATHING) 58.0 else state.durations.shuffle * 60.0
+    if (seconds < end) return underVoice
+    if (seconds >= end + 30) return 1.0
+    val progress = (seconds - end) / 30
+    return underVoice + (1 - underVoice) * (1 - kotlin.math.cos(Math.PI * progress)) / 2
 }

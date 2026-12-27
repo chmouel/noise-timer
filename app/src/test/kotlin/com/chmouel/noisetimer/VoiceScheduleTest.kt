@@ -12,7 +12,7 @@ class VoiceScheduleTest {
     fun `breathing starts silently by default and optional cues follow the first minute`() {
         assertFalse(VoiceSettings().enabled(SleepGuide.BREATHING))
         assertEquals(0.4f, VoiceSettings().volume)
-        val schedule = VoiceSchedule(Random(12))
+        val schedule = VoiceSchedule(SleepGuide.BREATHING, Random(12))
         assertTrue(schedule.next(0.1)!!.startsWith("breathing/"))
         assertNull(schedule.next(0.1))
         for (start in 10..50 step 10) {
@@ -26,7 +26,7 @@ class VoiceScheduleTest {
 
     @Test
     fun `late starts skip missed cues without replaying the introduction`() {
-        val schedule = VoiceSchedule()
+        val schedule = VoiceSchedule(SleepGuide.BREATHING)
         assertNull(schedule.next(13.9))
         assertNull(schedule.next(13.9))
         assertTrue(schedule.next(14.1)!!.endsWith("out"))

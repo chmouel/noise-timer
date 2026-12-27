@@ -26,6 +26,18 @@ class GuideSessionTest {
     }
 
     @Test
+    fun `shorter breathing keeps ten second cycles and tapers to the selected limit`() {
+        val session = GuideSession(SleepGuide.BREATHING, GuideDurations(breathing = 2))
+        assertEquals(1.0, session.advance(4 * 48000, 48000), 1e-6)
+        assertEquals(0.473, session.advance(36 * 48000, 48000), 1e-6)
+        assertTrue(session.advance(20 * 48000, 48000) in 0.48..0.99)
+        session.select(SleepGuide.BREATHING, GuideDurations(breathing = 1))
+        assertEquals(60.0, session.seconds, 0.0)
+        assertEquals(1.0, session.gain, 0.0)
+        assertEquals(1.0, session.advance(10 * 48000, 48000), 0.0)
+    }
+
+    @Test
     fun `only generated frames progress across a pause and sample rate change`() {
         val session = GuideSession(SleepGuide.BREATHING)
         val halfway = session.advance(2 * 44100, 44100)
@@ -41,5 +53,23 @@ class GuideSessionTest {
             assertTrue(level * session.advance(48, 48000) in 0.0..level)
         }
         assertEquals(1.0, GuideSession(SleepGuide.OFF).advance(48, 48000), 0.0)
+    }
+
+    @Test
+    fun `spoken guides leave room for speech without pumping between words`() {
+        val state = NoisePlayerState(guide = SleepGuide.WORD_SHUFFLE, durations = GuideDurations(shuffle = 10))
+        for (type in NoiseType.entries) {
+            val mix = backgroundGain(type, state, 0.0, false)
+            assertTrue(mix in 0.05..0.15)
+            assertEquals(mix, backgroundGain(type, state, 8.0, false), 0.0)
+            assertEquals(mix, backgroundGain(type, state, 600.0, false), 0.0)
+            assertEquals((1 + mix) / 2, backgroundGain(type, state, 615.0, false), 1e-6)
+            assertEquals(1.0, backgroundGain(type, state, 630.0, false), 0.0)
+            val plain = state.copy(guide = SleepGuide.BREATHING)
+            assertEquals(1.0, backgroundGain(type, plain, 0.0, false), 0.0)
+            assertEquals(mix, backgroundGain(type, plain, 0.0, true), 0.0)
+            val muted = state.copy(voice = VoiceSettings(volume = 0f))
+            assertEquals(1.0, backgroundGain(type, muted, 0.0, false), 0.0)
+        }
     }
 }

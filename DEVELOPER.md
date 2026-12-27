@@ -81,8 +81,16 @@ job, so the script does not create duplicate update merge requests. Use
 The noise thread advances the guide clock in audio frames. It interpolates
 between breathing gains for each buffer. Pausing keeps the clock, while
 stopping or switching guides starts a new one. The sleep timer is separate.
+Breathing defaults to five minutes, with spoken cues only during the first
+minute. Its four-second rise and six-second fall stay the same at shorter
+durations. Word shuffle defaults to 15 minutes. It spaces out the words
+during the middle third and fades the voice during the last third.
+Changing the duration keeps the elapsed guide time.
+
 A native MediaPlayer prepares one bundled clip at a time on the main looper
 with prepareAsync. Both audio paths use the same master volume and timer fade.
+The noise stays lower while the guide speaks, including the gaps between
+words, then returns to its usual level over 30 seconds.
 
 ### Regenerating voices (optional)
 
@@ -111,3 +119,9 @@ transcript with the requested words, ignoring case and punctuation. Review
 pronunciation by ear. FFmpeg trims silence, normalises loudness and encodes
 24 kHz mono source audio at 24 kbps. Rerun after interruption to fill missing
 files. Use `--regenerate` when changing text or delivery for an existing ID.
+
+Each row of `shuffle.tsv` pairs one image across both languages. The prefix
+identifies its category. Keep the counts in `WordShuffle.categories` in sync
+with the file. The player shuffles these IDs once per session and skips
+past entries in the previous category. Changing language keeps the same
+sequence. Run `./gradlew test` to check the vocabulary and packaged files.

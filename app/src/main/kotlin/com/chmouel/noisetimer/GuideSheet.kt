@@ -34,6 +34,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -58,8 +59,11 @@ internal fun SleepGuide.label() = stringResource(
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-internal fun GuideSheet(guide: SleepGuide, voice: VoiceSettings, accent: Color, onDismiss: () -> Unit) {
-    var selected by rememberSaveable { mutableStateOf(guide) }
+internal fun GuideSheet(state: NoisePlayerState, accent: Color, onDismiss: () -> Unit) {
+    val voice = state.voice
+    var selected by rememberSaveable { mutableStateOf(state.guide) }
+    var breathing by rememberSaveable { mutableIntStateOf(state.durations.breathing) }
+    var shuffle by rememberSaveable { mutableIntStateOf(state.durations.shuffle) }
     var cues by rememberSaveable { mutableStateOf(voice.cues) }
     var language by rememberSaveable { mutableStateOf(voice.language) }
     var volume by rememberSaveable { mutableFloatStateOf(voice.volume) }
@@ -118,6 +122,13 @@ internal fun GuideSheet(guide: SleepGuide, voice: VoiceSettings, accent: Color, 
                 }
                 if (selected != SleepGuide.OFF) {
                     HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.4f))
+                    GuideMenu(
+                        title = stringResource(R.string.guide_duration),
+                        options = selected.durations,
+                        value = if (selected == SleepGuide.BREATHING) breathing else shuffle,
+                        label = { stringResource(R.string.timer_minutes_short, it) },
+                        onSelect = { if (selected == SleepGuide.BREATHING) breathing = it else shuffle = it },
+                    )
                 }
                 if (selected == SleepGuide.BREATHING) {
                     Row(
@@ -136,12 +147,20 @@ internal fun GuideSheet(guide: SleepGuide, voice: VoiceSettings, accent: Color, 
                         Switch(checked = cues, onCheckedChange = null)
                     }
                 }
-                if (selected == SleepGuide.WORD_SHUFFLE || pending.enabled(selected)) {
-                    VoiceControls(pending, onLanguage = { language = it }, onVolume = { volume = it })
+                if (pending.enabled(selected)) {
+                    VoiceControls(
+                        pending,
+                        masterMuted = state.volume == 0f,
+                        onLanguage = { language = it },
+                        onVolume = {
+                            volume = it
+                            NoiseEngine.setPreviewVolume(it)
+                        },
+                    )
                 }
                 Button(
                     onClick = {
-                        NoiseEngine.setGuide(selected, pending)
+                        NoiseEngine.setGuide(selected, pending, GuideDurations(breathing, shuffle))
                         onDismiss()
                     },
                     modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
@@ -152,25 +171,27 @@ internal fun GuideSheet(guide: SleepGuide, voice: VoiceSettings, accent: Color, 
 }
 
 @Composable
-private fun VoiceControls(
-    settings: VoiceSettings,
-    onLanguage: (VoiceLanguage) -> Unit,
-    onVolume: (Float) -> Unit,
+private fun <T> GuideMenu(
+    title: String,
+    options: List<T>,
+    value: T,
+    label: @Composable (T) -> String,
+    onSelect: (T) -> Unit,
 ) {
     var expanded by rememberSaveable { mutableStateOf(false) }
     Row(verticalAlignment = Alignment.CenterVertically) {
-        Text(stringResource(R.string.voice_language), modifier = Modifier.weight(1f))
+        Text(title, modifier = Modifier.weight(1f))
         Box {
             TextButton(onClick = { expanded = true }) {
-                Text(settings.language.label())
+                Text(label(value))
                 Icon(Icons.Filled.ArrowDropDown, contentDescription = null)
             }
             DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {
-                VoiceLanguage.entries.forEach { language ->
+                options.forEach { option ->
                     DropdownMenuItem(
-                        text = { Text(language.label()) },
+                        text = { Text(label(option)) },
                         onClick = {
-                            onLanguage(language)
+                            onSelect(option)
                             expanded = false
                         },
                     )
@@ -178,6 +199,22 @@ private fun VoiceControls(
             }
         }
     }
+}
+
+@Composable
+private fun VoiceControls(
+    settings: VoiceSettings,
+    masterMuted: Boolean,
+    onLanguage: (VoiceLanguage) -> Unit,
+    onVolume: (Float) -> Unit,
+) {
+    GuideMenu(
+        title = stringResource(R.string.voice_language),
+        options = VoiceLanguage.entries,
+        value = settings.language,
+        label = { it.label() },
+        onSelect = onLanguage,
+    )
     Column {
         val label = stringResource(R.string.voice_volume)
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
@@ -190,12 +227,18 @@ private fun VoiceControls(
             modifier = Modifier.fillMaxWidth().semantics { contentDescription = label },
         )
     }
+    if (masterMuted) {
+        Text(stringResource(R.string.master_muted), style = MaterialTheme.typography.bodySmall)
+    }
     FlowRow(
         Modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.SpaceBetween,
         itemVerticalAlignment = Alignment.CenterVertically,
     ) {
-        TextButton(onClick = { NoiseEngine.previewVoice(settings) }) {
+        TextButton(
+            onClick = { NoiseEngine.previewVoice(settings) },
+            enabled = !masterMuted && settings.volume > 0f,
+        ) {
             Icon(Icons.AutoMirrored.Filled.VolumeUp, contentDescription = null)
             Text(stringResource(R.string.preview), modifier = Modifier.padding(start = 8.dp))
         }

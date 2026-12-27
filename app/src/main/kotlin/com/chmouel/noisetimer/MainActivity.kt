@@ -155,7 +155,9 @@ fun NoiseTimerScreen(onOpenAbout: () -> Unit) {
     var showGuideSheet by rememberSaveable { mutableStateOf(false) }
     var showTimerSheet by rememberSaveable { mutableStateOf(false) }
     val accent = state.noiseType.accent()
-    val volumeLabel = stringResource(R.string.volume)
+    val volumeLabel = stringResource(
+        if (state.voice.enabled(state.guide)) R.string.master_volume else R.string.volume,
+    )
     val volumePercent = NumberFormat.getPercentInstance().format(state.volume)
     val editTimerLabel = stringResource(R.string.edit_timer)
     val timerMillis = state.remainingMillis
@@ -328,7 +330,10 @@ fun NoiseTimerScreen(onOpenAbout: () -> Unit) {
                                 .heightIn(min = 52.dp).padding(horizontal = 20.dp, vertical = 8.dp),
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
-                            Text(stringResource(R.string.sleep_guide), modifier = Modifier.weight(1f))
+                            Text(
+                                stringResource(R.string.sleep_guide),
+                                modifier = Modifier.weight(1f).padding(end = 8.dp),
+                            )
                             Text(state.guide.label(), color = accent, style = MaterialTheme.typography.titleMedium)
                             Icon(Icons.Filled.ChevronRight, contentDescription = null, modifier = Modifier.size(20.dp))
                         }
@@ -382,7 +387,7 @@ fun NoiseTimerScreen(onOpenAbout: () -> Unit) {
     }
 
     if (showGuideSheet) {
-        GuideSheet(state.guide, state.voice, accent, onDismiss = { showGuideSheet = false })
+        GuideSheet(state, accent, onDismiss = { showGuideSheet = false })
     }
 
     if (showTimerSheet) {

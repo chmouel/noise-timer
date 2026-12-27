@@ -45,7 +45,8 @@ def speak(model, voice, direction, text):
             event = json.loads(ws.recv())
             kind = event["type"]
             if kind == "error":
-                raise RuntimeError(event["error"]["code"])
+                error = event["error"]
+                raise RuntimeError(error.get("code") or error.get("type") or "Realtime request failed")
             if kind == "response.output_audio.delta":
                 pcm.extend(base64.b64decode(event["delta"]))
             if kind == "response.output_audio_transcript.done":

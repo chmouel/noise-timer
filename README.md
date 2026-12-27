@@ -1,14 +1,8 @@
-> [!WARNING]
-> This (super simple and designed like this) app is considered as feature complete, not planning to do any changes on it.
-
 # Noise Timer
 
-A small, open-source Android app that plays white / pink / brown noise
-with an optional sleep timer (with fade-out).
-
-A free alternative to the various paid "noise + sleep timer" apps on the Play Store. 
-No accounts, no ads, no network access, no tracking. It is by design, 
-super simple and will be kept it that way.
+Noise Timer is a free, open-source Android app that plays white, pink or
+brown noise. Leave it running or set a sleep timer to fade it out.
+Everything works offline, with no ads, accounts or tracking.
 
 <p align="center">
   <img src="docs/images/noise-timer-home.png" width="280" alt="Noise Timer ready to play white noise with a five-minute timer">
@@ -22,6 +16,10 @@ super simple and will be kept it that way.
 - Adjustable volume.
 - Sleep timer with presets (5/15/30/45/60/90/120 minutes) or a custom
   duration, with an optional 20-second fade-out before it stops.
+- An optional sleep guide. Follow the rise and fall of the noise as you
+  breathe, or try Word shuffle and picture each word you hear. Both guides
+  offer an AI-generated voice in French or English. Set the guide to end
+  before the sleep timer if you want to fall asleep to noise alone.
 - Pause and resume the noise and sleep timer from your lock screen or
   headphones. System media controls are on by default and can be turned off.
 - Playback continues in the background, and the app remembers your settings
